@@ -1,6 +1,7 @@
 import uuid
 
 from django.db import models
+from django.utils.translation import gettext_lazy as _
 
 from apps.common.managers import OrgScopedManager
 from apps.common.validators import validate_hex_color
@@ -8,10 +9,10 @@ from apps.common.validators import validate_hex_color
 
 class Workspace(models.Model):
     class ApprovalWorkflowMode(models.TextChoices):
-        NONE = "none", "None"
-        OPTIONAL = "optional", "Optional"
-        REQUIRED_INTERNAL = "required_internal", "Required (Internal)"
-        REQUIRED_INTERNAL_AND_CLIENT = "required_internal_and_client", "Required (Internal + Client)"
+        NONE = "none", _("None")
+        OPTIONAL = "optional", _("Optional")
+        REQUIRED_INTERNAL = "required_internal", _("Required (Internal)")
+        REQUIRED_INTERNAL_AND_CLIENT = "required_internal_and_client", _("Required (Internal + Client)")
 
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     organization = models.ForeignKey(

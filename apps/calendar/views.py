@@ -11,6 +11,9 @@ from django.core.exceptions import PermissionDenied
 from django.db.models import QuerySet
 from django.http import HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
+from django.utils import dateformat
+from django.utils.dates import WEEKDAYS
+from django.utils.translation import gettext
 from django.views.decorators.http import require_POST
 
 from apps.common.validators import is_valid_hex_color
@@ -417,7 +420,7 @@ def _get_publish_context(workspace, request):
     tz_options = [
         {
             "value": tz,
-            "label": tz.split("/")[-1] + (" (workspace)" if tz == ws_tz else ""),
+            "label": tz.split("/")[-1] + ((" (%s)" % gettext("workspace")) if tz == ws_tz else ""),
         }
         for tz in tz_list
     ]
@@ -872,11 +875,11 @@ def _month_view_data(request, workspace, target_date, context):
     context.update(
         {
             "calendar_weeks": calendar_weeks,
-            "period_label": date(year, month, 1).strftime("%B %Y"),
+            "period_label": dateformat.format(date(year, month, 1), gettext("F Y")),
             "prev_date": prev_month.isoformat(),
             "next_date": next_month.isoformat(),
             "unscheduled_drafts": drafts,
-            "day_names": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "day_names": [str(WEEKDAYS[i]) for i in range(7)],
         }
     )
 
@@ -955,7 +958,7 @@ def _week_view_data(request, workspace, target_date, context):
             "current_hour": now.hour,
             "prev_date": (monday - timedelta(weeks=1)).isoformat(),
             "next_date": (monday + timedelta(weeks=1)).isoformat(),
-            "period_label": f"{week_days[0].strftime('%b %d')} – {week_days[6].strftime('%b %d, %Y')}",
+            "period_label": f"{dateformat.format(week_days[0], gettext('M d'))} – {dateformat.format(week_days[6], gettext('M d, Y'))}",
         }
     )
 
@@ -1024,7 +1027,7 @@ def _day_view_data(request, workspace, target_date, context):
             "current_hour": now.hour,
             "prev_date": (target_date - timedelta(days=1)).isoformat(),
             "next_date": (target_date + timedelta(days=1)).isoformat(),
-            "period_label": target_date.strftime("%A, %B %d, %Y"),
+            "period_label": dateformat.format(target_date, gettext("l, F d, Y")),
         }
     )
 
@@ -1048,7 +1051,7 @@ def _list_view(request, workspace, target_date, context):
     context.update(
         {
             "posts": posts,
-            "period_label": "All Posts",
+            "period_label": gettext("All Posts"),
             "prev_date": target_date.isoformat(),
             "next_date": target_date.isoformat(),
             "has_connected_accounts": has_connected_accounts,

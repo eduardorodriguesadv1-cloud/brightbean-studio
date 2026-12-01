@@ -1,6 +1,7 @@
 from collections import defaultdict
 
 from django import template
+from django.utils.translation import gettext_lazy as _
 
 register = template.Library()
 
@@ -23,13 +24,13 @@ def format_number(value):
 # Sunday-first display order: model uses 0=Mon..6=Sun
 _DISPLAY_ORDER = [6, 0, 1, 2, 3, 4, 5]
 _DAY_NAMES = {
-    0: ("Monday", "Mon"),
-    1: ("Tuesday", "Tue"),
-    2: ("Wednesday", "Wed"),
-    3: ("Thursday", "Thu"),
-    4: ("Friday", "Fri"),
-    5: ("Saturday", "Sat"),
-    6: ("Sunday", "Sun"),
+    0: (_("Monday"), _("Mon")),
+    1: (_("Tuesday"), _("Tue")),
+    2: (_("Wednesday"), _("Wed")),
+    3: (_("Thursday"), _("Thu")),
+    4: (_("Friday"), _("Fri")),
+    5: (_("Saturday"), _("Sat")),
+    6: (_("Sunday"), _("Sun")),
 }
 
 

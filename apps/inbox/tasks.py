@@ -12,6 +12,7 @@ from django.db import transaction
 from django.db.models import Count
 from django.db.models.fields.json import KT
 from django.utils import timezone
+from django.utils.translation import gettext as _
 
 from apps.common import quota
 from apps.members.models import WorkspaceMembership
@@ -639,7 +640,8 @@ class InboxSyncEngine:
             notify(
                 user=user,
                 event_type=EventType.NEW_INBOX_MESSAGE,
-                title=f"New {message.get_message_type_display()} from {message.sender_name}",
+                title=_("New %(type)s from %(sender)s")
+                % {"type": message.get_message_type_display(), "sender": message.sender_name},
                 body=message.body[:200],
                 data={
                     "message_id": str(message.id),
@@ -681,8 +683,9 @@ class InboxSyncEngine:
             notify(
                 user=user,
                 event_type=EventType.INBOX_SLA_OVERDUE,
-                title=f"SLA overdue: {message.get_message_type_display()} from {message.sender_name}",
-                body=f"Response target of {config.target_response_minutes} minutes exceeded.",
+                title=_("SLA overdue: %(type)s from %(sender)s")
+                % {"type": message.get_message_type_display(), "sender": message.sender_name},
+                body=_("Response target of %(minutes)s minutes exceeded.") % {"minutes": config.target_response_minutes},
                 data={
                     "message_id": str(message.id),
                     "workspace_id": str(message.workspace_id),

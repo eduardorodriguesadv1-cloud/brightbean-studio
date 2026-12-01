@@ -1,0 +1,243 @@
+# Fragmento contas (templates/social_accounts), 01/12/2026.
+# Nas tags {% translate %} o texto traduzido é escapado: usar caractere direto (→, ·, e), nunca &amp; ou &rarr;.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "subscribers"
+msgstr "inscritos"
+
+msgid "followers"
+msgstr "seguidores"
+
+msgid "Disconnect"
+msgstr "Desconectar"
+
+msgid "Disconnect <strong>%(nome)s</strong>?"
+msgstr "Desconectar <strong>%(nome)s</strong>?"
+
+msgid "This revokes BrightBean's access to the account."
+msgstr "Isso tira o acesso do BrightBean a esta conta."
+
+msgid "This removes the account from BrightBean only. To revoke our access entirely, remove BrightBean in Facebook &rsaquo; Settings &rsaquo; Apps and Websites."
+msgstr "Isso tira a conta só do BrightBean. Pra cortar o acesso de vez, remova o BrightBean no Facebook em Configurações › Apps e sites."
+
+msgid "This removes the account from BrightBean only. To revoke our access entirely, remove BrightBean in your %(rede)s settings."
+msgstr "Isso tira a conta só do BrightBean. Pra cortar o acesso de vez, remova o BrightBean nas configurações do %(rede)s."
+
+msgid "YouTube data, analytics and copied comments are deleted immediately, including notification copies. Your original uploads and posts shared with other channels stay."
+msgstr "Os dados do YouTube, os resultados e os comentários copiados são apagados na hora, junto com as cópias nos avisos. Os vídeos originais e os posts que também foram pra outras contas ficam."
+
+msgid "Its analytics, inbox messages and posts made only for it are deleted from BrightBean. Posts shared with other channels stay."
+msgstr "Os resultados, as mensagens da caixa de entrada e os posts feitos só pra esta conta são apagados do BrightBean. Os posts que também foram pra outras contas ficam."
+
+msgid "Disconnecting…"
+msgstr "Desconectando…"
+
+msgid "Some features are unavailable."
+msgstr "Algumas funções não estão disponíveis."
+
+msgid "This account was connected without %(escopos)s."
+msgstr "Esta conta foi conectada sem %(escopos)s."
+
+msgid "Anything relying on them will fail until the permission is granted — reconnect to try again."
+msgstr "O que depende disso vai falhar até a permissão ser dada. Reconecte pra tentar de novo."
+
+msgid "Instagram DM access is unavailable for this connection. Contact your administrator to enable it."
+msgstr "As mensagens diretas do Instagram não estão liberadas nesta conexão. Fale com o administrador."
+
+msgid "DMs unavailable: grant messaging access on the linked Facebook Page, then reconnect this account."
+msgstr "Mensagens diretas indisponíveis. Libere as mensagens na página do Facebook ligada a esta conta e reconecte."
+
+msgid "Some real-time inbox updates are unavailable."
+msgstr "Parte das novidades da caixa de entrada não chega na hora."
+
+msgid "We couldn't set up real-time updates for this account."
+msgstr "Não deu pra ligar as novidades na hora nesta conta."
+
+msgid "Activity with the required permissions can still arrive through polling."
+msgstr "O que tem permissão continua chegando, só que com alguns minutos de atraso."
+
+msgid "Trying…"
+msgstr "Tentando…"
+
+msgid "Set recurring time slots for when queued posts are automatically published."
+msgstr "Marque os horários fixos em que os posts da fila são publicados."
+
+msgid "Disable %(dia)s"
+msgstr "Desligar %(dia)s"
+
+msgid "Enable %(dia)s"
+msgstr "Ligar %(dia)s"
+
+msgid "Click to edit"
+msgstr "Clique pra editar"
+
+msgid "Remove slot"
+msgstr "Tirar horário"
+
+msgid "Add time slot"
+msgstr "Pôr horário"
+
+msgid "Select Account"
+msgid_plural "Select Accounts"
+msgstr[0] "Escolha a conta"
+msgstr[1] "Escolha as contas"
+
+msgid "Your %(rede_nome)s login has access to multiple accounts. Select which one to connect."
+msgid_plural "Your %(rede_nome)s login has access to multiple accounts. Select which ones to connect."
+msgstr[0] "Seu login do %(rede_nome)s tem acesso a mais de uma conta. Escolha qual conectar."
+msgstr[1] "Seu login do %(rede_nome)s tem acesso a mais de uma conta. Escolha quais conectar."
+
+msgid "Select all publishable"
+msgstr "Marcar todas que publicam"
+
+msgid "Clear"
+msgstr "Limpar"
+
+msgid "Missing Facebook content publishing access"
+msgstr "Falta a permissão de publicar no Facebook"
+
+msgid "Already connected &middot; select to refresh"
+msgstr "Já conectada · marque pra atualizar"
+
+msgid "DMs unavailable: grant messaging access on the linked Facebook Page, then reconnect."
+msgstr "Mensagens diretas indisponíveis. Libere as mensagens na página do Facebook ligada e reconecte."
+
+msgid "Connect Selected"
+msgstr "Conectar as marcadas"
+
+msgid "Connecting…"
+msgstr "Conectando…"
+
+msgid "Back"
+msgstr "Voltar"
+
+msgid "Bluesky uses app passwords for authentication. You can create one in your Bluesky account settings."
+msgstr "O Bluesky entra com senha de app. Você cria uma nas configurações da sua conta do Bluesky."
+
+msgid "Your full Bluesky handle including domain"
+msgstr "Seu usuário do Bluesky completo, com o domínio"
+
+msgid "Generate one in Bluesky at Settings &rarr; Privacy and Security &rarr; App Passwords"
+msgstr "Crie uma no Bluesky em Configurações → Privacidade e segurança → Senhas de app"
+
+msgid "App passwords are separate from your main password. They can be revoked at any time without affecting your Bluesky account."
+msgstr "A senha de app é separada da senha principal. Dá pra cancelar a qualquer hora sem mexer na sua conta do Bluesky."
+
+msgid "Connect Social Account"
+msgstr "Conectar conta"
+
+msgid "Back to Social Accounts"
+msgstr "Voltar para contas"
+
+msgid "Connect a Platform"
+msgstr "Conectar uma rede"
+
+msgid "Select a platform to connect your social media account."
+msgstr "Escolha a rede que você quer conectar."
+
+msgid "Your Pages &amp; Groups"
+msgstr "Suas páginas e grupos"
+
+msgid "For accounts linked to a Facebook Page"
+msgstr "Pra conta ligada a uma página do Facebook"
+
+msgid "Sign in with Instagram &middot; no Facebook needed"
+msgstr "Entra pelo Instagram · sem Facebook"
+
+msgid "Videos &amp; Shorts"
+msgstr "Vídeos e Shorts"
+
+msgid "Pins &amp; Boards"
+msgstr "Pins e pastas"
+
+msgid "Text &amp; Media"
+msgstr "Texto e mídia"
+
+msgid "Articles &amp; posts"
+msgstr "Artigos e posts"
+
+msgid "Not Configured"
+msgstr "Não configurada"
+
+msgid "Platform credentials not configured. Contact your administrator."
+msgstr "Essa rede ainda não foi ligada no servidor. Fale com o administrador."
+
+msgid "Connect DEV.to"
+msgstr "Conectar DEV.to"
+
+msgid "DEV.to authenticates with a personal API key. Generate one under Settings &rarr; Extensions &rarr; DEV Community API Keys."
+msgstr "O DEV.to entra com uma chave da API pessoal. Crie uma em Settings → Extensions → DEV Community API Keys."
+
+msgid "API Key"
+msgstr "Chave da API"
+
+msgid "your DEV.to API key"
+msgstr "sua chave da API do DEV.to"
+
+msgid "Create one at DEV.to &rarr; Settings &rarr; Extensions &rarr; DEV Community API Keys."
+msgstr "Crie uma no DEV.to em Settings → Extensions → DEV Community API Keys."
+
+msgid "Posts publish as DEV.to articles (title + Markdown body). The API key can be revoked at any time from your DEV.to settings."
+msgstr "Os posts saem como artigos do DEV.to (título e texto em Markdown). Dá pra cancelar a chave a qualquer hora nas configurações do DEV.to."
+
+msgid "Manage connected social media accounts for this workspace."
+msgstr "As redes conectadas a este escritório."
+
+msgid "Connect Account"
+msgstr "Conectar conta"
+
+msgid "%(n)s account connected."
+msgid_plural "%(n)s accounts connected."
+msgstr[0] "%(n)s conta conectada."
+msgstr[1] "%(n)s contas conectadas."
+
+msgid "Health checks run automatically every 6 hours."
+msgstr "A conexão é conferida sozinha a cada 6 horas."
+
+msgid "No accounts connected yet"
+msgstr "Nenhuma conta conectada ainda"
+
+msgid "Connect your social media accounts to start publishing content, tracking engagement, and managing your inbox."
+msgstr "Conecte as redes do escritório pra publicar, ver os resultados e responder mensagens."
+
+msgid "Connect Your First Account"
+msgstr "Conectar a primeira conta"
+
+msgid "Mastodon is federated, enter your profile URL to begin the connection process."
+msgstr "O Mastodon é federado. Digite o endereço do seu perfil pra começar."
+
+msgid "Profile URL"
+msgstr "Endereço do perfil"
+
+msgid "The Mastodon instance where your account lives"
+msgstr "O servidor do Mastodon onde fica sua conta"
+
+msgid "After entering your instance URL, you'll be redirected to your Mastodon instance to authorize access. We request <strong>read</strong>, <strong>write</strong>, and <strong>follow</strong> permissions."
+msgstr "Depois de digitar o endereço, você vai pro seu servidor do Mastodon pra liberar o acesso. Pedimos permissão de <strong>ler</strong>, <strong>escrever</strong> e <strong>seguir</strong>."
+
+msgid "Continue to Mastodon"
+msgstr "Seguir pro Mastodon"
+
+msgid "Mon"
+msgstr "Seg"
+
+msgid "Tue"
+msgstr "Ter"
+
+msgid "Wed"
+msgstr "Qua"
+
+msgid "Thu"
+msgstr "Qui"
+
+msgid "Fri"
+msgstr "Sex"
+
+msgid "Sat"
+msgstr "Sáb"
+
+msgid "Sun"
+msgstr "Dom"

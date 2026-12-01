@@ -1,0 +1,802 @@
+# Fragmento python: textos de tela vindos dos .py de apps/ (Ciranda Jurídica, 01/12/2026).
+msgid ""
+msgstr ""
+"Project-Id-Version: brightbean-studio\n"
+"PO-Revision-Date: 2026-12-01 00:00-0300\n"
+"Last-Translator: Ciranda\n"
+"Language-Team: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Photo updated."
+msgstr "Foto atualizada."
+
+msgid "Name updated."
+msgstr "Nome atualizado."
+
+msgid "Password changed."
+msgstr "Senha alterada."
+
+msgid "Your account has been deleted."
+msgstr "Sua conta foi excluída."
+
+msgid "Photo removed."
+msgstr "Foto removida."
+
+msgid "Photo must be a JPEG, PNG, WebP, or GIF image."
+msgstr "A foto precisa ser JPEG, PNG, WebP ou GIF."
+
+msgid "Photo must be under 2 MB."
+msgstr "A foto precisa ter menos de 2 MB."
+
+msgid "Name cannot be empty."
+msgstr "O nome não pode ficar vazio."
+
+msgid "Current password is required."
+msgstr "Informe a senha atual."
+
+msgid "Current password is incorrect."
+msgstr "Senha atual incorreta."
+
+msgid "New password cannot be empty."
+msgstr "A nova senha não pode ficar vazia."
+
+msgid "New password must be at least 8 characters."
+msgstr "A nova senha precisa ter pelo menos 8 caracteres."
+
+msgid "New passwords do not match."
+msgstr "As duas senhas novas não batem."
+
+msgid "You must agree to the Terms of Service and Privacy Policy to continue."
+msgstr "Pra continuar, aceite os Termos de Uso e a Política de Privacidade."
+
+msgid "Photo must be at least 180×180 pixels."
+msgstr "A foto precisa ter pelo menos 180×180 pixels."
+
+msgid "Could not read image file."
+msgstr "Não foi possível ler a imagem."
+
+#, python-format
+msgid "You are the sole owner of: %(orgs)s. Transfer ownership or delete the organization before deleting your account."
+msgstr "Você é o único dono de %(orgs)s. Passe a organização pra outra pessoa ou exclua a organização antes de excluir sua conta."
+
+#, python-format
+msgid "%(author)s mentioned you"
+msgstr "%(author)s mencionou você"
+
+#, python-format
+msgid "In a comment on a post: \"%(body)s\""
+msgstr "Num comentário de post: \"%(body)s\""
+
+msgid "Submitted"
+msgstr "Enviado"
+
+msgid "Approved"
+msgstr "Aprovado"
+
+msgid "Changes Requested"
+msgstr "Ajuste pedido"
+
+msgid "Rejected"
+msgstr "Recusado"
+
+msgid "Resubmitted"
+msgstr "Reenviado"
+
+msgid "Hold Requested"
+msgstr "Espera pedida"
+
+msgid "Internal"
+msgstr "Equipe"
+
+msgid "External"
+msgstr "Cliente"
+
+msgid "Post submitted for review"
+msgstr "Post enviado pra revisão"
+
+msgid "Post resubmitted for review"
+msgstr "Post reenviado pra revisão"
+
+msgid "Client requested a hold"
+msgstr "Cliente pediu espera"
+
+#, python-format
+msgid "%(user)s submitted a post for your review: \"%(caption)s\""
+msgstr "%(user)s mandou um post pra você revisar: \"%(caption)s\""
+
+msgid "Post approved"
+msgstr "Post aprovado"
+
+msgid "Changes requested on your post"
+msgstr "Pediram ajuste no seu post"
+
+msgid "Post rejected"
+msgstr "Post recusado"
+
+#, python-format
+msgid "%(user)s resubmitted a post: \"%(caption)s\""
+msgstr "%(user)s reenviou um post: \"%(caption)s\""
+
+#, python-format
+msgid "%(user)s put a post on hold: \"%(comment)s\""
+msgstr "%(user)s pôs um post em espera: \"%(comment)s\""
+
+msgid "Posts ready for your review"
+msgstr "Posts prontos pra sua revisão"
+
+#, python-format
+msgid "Your post \"%(caption)s\" was approved by %(user)s."
+msgstr "Seu post \"%(caption)s\" foi aprovado por %(user)s."
+
+#, python-format
+msgid "%(user)s requested changes: \"%(comment)s\""
+msgstr "%(user)s pediu ajuste: \"%(comment)s\""
+
+#, python-format
+msgid "%(user)s rejected your post: \"%(comment)s\""
+msgstr "%(user)s recusou seu post: \"%(comment)s\""
+
+#, python-format
+msgid "A post in %(workspace)s is waiting for your approval."
+msgstr "Um post de %(workspace)s está esperando sua aprovação."
+
+msgid "internal review"
+msgstr "revisão da equipe"
+
+msgid "client approval"
+msgstr "aprovação do cliente"
+
+msgid "Posts waiting for your approval"
+msgstr "Posts esperando sua aprovação"
+
+msgid "Stalled post needs attention"
+msgstr "Post parado precisa de atenção"
+
+msgid "Post awaiting your review"
+msgstr "Post esperando sua revisão"
+
+#, python-format
+msgid "Content in %(workspace)s is waiting for your review."
+msgstr "Tem conteúdo de %(workspace)s esperando sua revisão."
+
+#, python-format
+msgid "A post in %(workspace)s has been stuck in %(stage)s after multiple reminders: \"%(caption)s\""
+msgstr "Um post de %(workspace)s continua parado em %(stage)s depois de vários lembretes: \"%(caption)s\""
+
+#, python-format
+msgid "A post in %(workspace)s has been waiting for review: \"%(caption)s\""
+msgstr "Um post de %(workspace)s está esperando revisão: \"%(caption)s\""
+
+msgid "Draft"
+msgstr "Rascunho"
+
+msgid "Pending Review"
+msgstr "Esperando revisão"
+
+msgid "Pending Client"
+msgstr "Esperando cliente"
+
+msgid "Scheduled"
+msgstr "Agendado"
+
+msgid "Publishing"
+msgstr "Publicando"
+
+msgid "Published"
+msgstr "Publicado"
+
+msgid "Partially Published"
+msgstr "Publicado em parte"
+
+msgid "Failed"
+msgstr "Falhou"
+
+msgid "Ready to publish"
+msgstr "Pronto pra publicar"
+
+msgid "Sent back for changes"
+msgstr "Devolvido pra ajuste"
+
+msgid "The author was notified"
+msgstr "O autor foi avisado"
+
+msgid "Hold lifted"
+msgstr "Espera liberada"
+
+msgid "Back to approved"
+msgstr "Voltou pra aprovado"
+
+msgid "Creators notified"
+msgstr "Autores avisados"
+
+msgid "Nothing to update"
+msgstr "Nada pra atualizar"
+
+msgid "This post was already actioned."
+msgstr "Alguém já tratou este post."
+
+msgid "Approved internally"
+msgstr "Aprovado pela equipe"
+
+msgid "Sent for client sign-off"
+msgstr "Foi pra aprovação do cliente"
+
+msgid "This post is not on hold."
+msgstr "Este post não está em espera."
+
+msgid "No posts selected"
+msgstr "Nenhum post selecionado"
+
+msgid "None were still pending."
+msgstr "Nenhum estava pendente."
+
+msgid "Moved to the next stage"
+msgstr "Foi pra próxima etapa"
+
+msgid "Couldn't approve"
+msgstr "Não deu pra aprovar"
+
+msgid "Couldn't send back"
+msgstr "Não deu pra devolver"
+
+msgid "Couldn't reject"
+msgstr "Não deu pra recusar"
+
+msgid "Invalid action"
+msgstr "Ação inválida"
+
+msgid "Monday"
+msgstr "Segunda-feira"
+
+msgid "Tuesday"
+msgstr "Terça-feira"
+
+msgid "Wednesday"
+msgstr "Quarta-feira"
+
+msgid "Thursday"
+msgstr "Quinta-feira"
+
+msgid "Friday"
+msgstr "Sexta-feira"
+
+msgid "Saturday"
+msgstr "Sábado"
+
+msgid "Sunday"
+msgstr "Domingo"
+
+msgid "Daily"
+msgstr "Diário"
+
+msgid "Weekly"
+msgstr "Semanal"
+
+msgid "Monthly"
+msgstr "Mensal"
+
+#, python-format
+msgid "%(workspace)s - Posts ready for your review"
+msgstr "%(workspace)s - Posts prontos pra sua revisão"
+
+msgid "Couldn't complete that"
+msgstr "Não deu pra concluir"
+
+msgid "Thanks — scheduled to publish."
+msgstr "Obrigado. O post vai sair na data marcada."
+
+msgid "Feedback sent"
+msgstr "Retorno enviado"
+
+msgid "The team will take a look."
+msgstr "A equipe vai olhar."
+
+msgid "The team was notified."
+msgstr "A equipe foi avisada."
+
+msgid "Hold requested"
+msgstr "Espera pedida"
+
+msgid "The team was notified. Nothing publishes while held."
+msgstr "A equipe foi avisada. Nada é publicado enquanto estiver em espera."
+
+msgid "Color must be a 6-digit hex value like #3B82F6."
+msgstr "A cor precisa ser um hex de 6 dígitos, tipo #3B82F6."
+
+msgid "Write your post caption..."
+msgstr "Escreva a legenda do post..."
+
+msgid "First comment (optional)..."
+msgstr "Primeiro comentário (opcional)..."
+
+msgid "Internal notes (not visible to clients)..."
+msgstr "Notas da equipe (o cliente não vê)..."
+
+msgid "Unassigned"
+msgstr "Sem responsável"
+
+msgid "To Do"
+msgstr "A fazer"
+
+msgid "In Progress"
+msgstr "Em andamento"
+
+msgid "Done"
+msgstr "Feito"
+
+msgid "On Hold"
+msgstr "Em espera"
+
+msgid "Not requested"
+msgstr "Não pedido"
+
+msgid "Pending"
+msgstr "Pendente"
+
+msgid "Posted"
+msgstr "Publicado"
+
+msgid "Processing"
+msgstr "Processando"
+
+msgid "Completed"
+msgstr "Concluído"
+
+msgid "Comment"
+msgstr "Comentário"
+
+msgid "Mention"
+msgstr "Menção"
+
+msgid "Direct Message"
+msgstr "Mensagem direta"
+
+msgid "Review"
+msgstr "Avaliação"
+
+msgid "Unread"
+msgstr "Não lida"
+
+msgid "Open"
+msgstr "Aberta"
+
+msgid "Resolved"
+msgstr "Resolvida"
+
+msgid "Archived"
+msgstr "Arquivada"
+
+msgid "Positive"
+msgstr "Positivo"
+
+msgid "Neutral"
+msgstr "Neutro"
+
+msgid "Negative"
+msgstr "Negativo"
+
+msgid "Auto"
+msgstr "Automático"
+
+msgid "Manual"
+msgstr "Manual"
+
+#, python-format
+msgid "New %(type)s from %(sender)s"
+msgstr "Caixa de entrada: %(type)s de %(sender)s"
+
+#, python-format
+msgid "SLA overdue: %(type)s from %(sender)s"
+msgstr "Prazo de resposta vencido: %(type)s de %(sender)s"
+
+#, python-format
+msgid "Response target of %(minutes)s minutes exceeded."
+msgstr "Passou do prazo de resposta de %(minutes)s minutos."
+
+#, python-format
+msgid "You were assigned a %(type)s"
+msgstr "Item atribuído a você: %(type)s"
+
+#, python-format
+msgid "From %(sender)s: %(body)s"
+msgstr "De %(sender)s: %(body)s"
+
+msgid "Checkout discarded. Pick a plan to start a new one."
+msgstr "Pagamento descartado. Escolha um plano pra começar outro."
+
+msgid "Billing contact updated."
+msgstr "Contato de cobrança atualizado."
+
+msgid "No pending activation found."
+msgstr "Nenhuma ativação pendente."
+
+msgid "We couldn't reach the billing service. Try again in a moment."
+msgstr "Não foi possível falar com o serviço de cobrança. Tente de novo daqui a pouco."
+
+msgid "No checkout to discard."
+msgstr "Não há pagamento pra descartar."
+
+msgid "We couldn't open the billing portal. Try again in a moment."
+msgstr "Não foi possível abrir o portal de cobrança. Tente de novo daqui a pouco."
+
+msgid "Resuming the checkout your teammate started for this org."
+msgstr "Retomando o pagamento que alguém da equipe começou pra esta organização."
+
+msgid "We couldn't reach the billing service. Your change has NOT been saved, please try again in a moment."
+msgstr "Não foi possível falar com o serviço de cobrança. Sua alteração NÃO foi salva. Tente de novo daqui a pouco."
+
+msgid "Couldn't start checkout: {}"
+msgstr "Não deu pra iniciar o pagamento: {}"
+
+msgid "Owner"
+msgstr "Dono"
+
+msgid "Admin"
+msgstr "Admin"
+
+msgid "Member"
+msgstr "Membro"
+
+msgid "Manager"
+msgstr "Gestor"
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Contributor"
+msgstr "Colaborador"
+
+msgid "Client"
+msgstr "Cliente"
+
+msgid "Viewer"
+msgstr "Leitor"
+
+#, python-format
+msgid "You've been invited to join %(org)s on Brightbean"
+msgstr "Você foi convidado pra entrar em %(org)s no Brightbean"
+
+msgid "Post submitted for approval"
+msgstr "Post enviado pra aprovação"
+
+msgid "Post changes requested"
+msgstr "Ajuste pedido no post"
+
+msgid "Post published"
+msgstr "Post publicado"
+
+msgid "Post failed"
+msgstr "Post falhou"
+
+msgid "New inbox message"
+msgstr "Mensagem nova na caixa de entrada"
+
+msgid "Inbox SLA overdue"
+msgstr "Prazo de resposta vencido na caixa de entrada"
+
+msgid "Client approval requested"
+msgstr "Aprovação do cliente pedida"
+
+msgid "Team member invited"
+msgstr "Membro da equipe convidado"
+
+msgid "Social account disconnected"
+msgstr "Conta desconectada"
+
+msgid "Report generated"
+msgstr "Relatório gerado"
+
+msgid "Engagement alert"
+msgstr "Alerta de engajamento"
+
+msgid "Mentioned in a comment"
+msgstr "Mencionado num comentário"
+
+msgid "Approval reminder"
+msgstr "Lembrete de aprovação"
+
+msgid "Stalled approval escalation"
+msgstr "Aviso de aprovação parada"
+
+msgid "Client connected accounts"
+msgstr "Cliente conectou contas"
+
+msgid "In-App"
+msgstr "No app"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Webhook"
+msgstr "Webhook"
+
+msgid "Delivered"
+msgstr "Entregue"
+
+msgid "Notification preferences saved."
+msgstr "Preferências de notificação salvas."
+
+msgid "Connection link created."
+msgstr "Link de conexão criado."
+
+msgid "Connection link revoked."
+msgstr "Link de conexão revogado."
+
+msgid "Email address is required."
+msgstr "Informe o e-mail."
+
+msgid "This connection link is no longer active."
+msgstr "Este link de conexão não está mais ativo."
+
+msgid "We could not send that link right now. Please try again shortly."
+msgstr "Não deu pra enviar o link agora. Tente de novo daqui a pouco."
+
+#, python-format
+msgid "Connection link sent to %(email)s."
+msgstr "Link de conexão enviado pra %(email)s."
+
+#, python-format
+msgid "%(org)s - Connect your social accounts"
+msgstr "%(org)s - Conecte suas redes sociais"
+
+msgid "Organization name updated."
+msgstr "Nome da organização atualizado."
+
+msgid "Default timezone updated."
+msgstr "Fuso horário padrão atualizado."
+
+msgid "Organization scheduled for deletion in 14 days."
+msgstr "A organização será excluída em 14 dias."
+
+msgid "Organization deletion cancelled. Reconnect any YouTube channels removed when deletion was requested."
+msgstr "Exclusão da organização cancelada. Conecte de novo os canais do YouTube removidos quando a exclusão foi pedida."
+
+msgid "Organization name cannot be empty."
+msgstr "O nome da organização não pode ficar vazio."
+
+msgid "Invalid timezone."
+msgstr "Fuso horário inválido."
+
+#, python-format
+msgid "%(platform)s post failed to publish"
+msgstr "Falhou a publicação no %(platform)s"
+
+msgid "Not checked"
+msgstr "Não verificada"
+
+msgid "Checking"
+msgstr "Verificando"
+
+msgid "Ready"
+msgstr "Pronta"
+
+msgid "Reconnect required"
+msgstr "Precisa conectar de novo"
+
+msgid "Operator attention required"
+msgstr "Precisa de atenção da equipe"
+
+msgid "Temporary failure"
+msgstr "Falha temporária"
+
+msgid "Connected"
+msgstr "Conectada"
+
+msgid "Token Expiring"
+msgstr "Token vencendo"
+
+msgid "Disconnected"
+msgstr "Desconectada"
+
+msgid "Error"
+msgstr "Erro"
+
+msgid "This platform is not available."
+msgstr "Esta rede não está disponível."
+
+msgid "Missing authorization code or state parameter."
+msgstr "Faltou o código de autorização ou o parâmetro state."
+
+msgid "OAuth session mismatch. Please try again."
+msgstr "A sessão de autorização não confere. Tente de novo."
+
+msgid "Platform mismatch in OAuth callback."
+msgstr "A rede que voltou da autorização não confere."
+
+msgid "No accounts to select. Please start over."
+msgstr "Não há contas pra escolher. Comece de novo."
+
+msgid "Please select at least one account."
+msgstr "Escolha pelo menos uma conta."
+
+msgid "Handle and app password are required."
+msgstr "Informe o usuário e a senha de app."
+
+msgid "A DEV.to API key is required."
+msgstr "Informe a chave de API do DEV.to."
+
+msgid "Instance URL is required."
+msgstr "Informe a URL da instância."
+
+msgid "Invalid instance URL. Private or reserved addresses are not allowed."
+msgstr "URL da instância inválida. Endereço privado ou reservado não é aceito."
+
+#, python-format
+msgid "Disconnected %(name)s."
+msgstr "%(name)s desconectada."
+
+#, python-format
+msgid "Platform credentials for %(platform)s are not configured. Please contact your administrator."
+msgstr "As credenciais de %(platform)s não estão configuradas. Fale com o administrador."
+
+#, python-format
+msgid "OAuth error: %(error)s"
+msgstr "Erro na autorização: %(error)s"
+
+msgid "Invalid or expired OAuth state. Please try again."
+msgstr "A autorização expirou ou é inválida. Tente de novo."
+
+#, python-format
+msgid "Connected %(name)s successfully."
+msgstr "Conta %(name)s conectada."
+
+msgid "Failed to connect account. Please try again."
+msgstr "Não deu pra conectar a conta. Tente de novo."
+
+#, python-format
+msgid "Connected: %(names)s"
+msgstr "Contas conectadas: %(names)s"
+
+#, python-format
+msgid "Connected %(name)s on Bluesky."
+msgstr "Conta %(name)s conectada no Bluesky."
+
+msgid "Failed to connect Bluesky account. Check your handle and app password."
+msgstr "Não deu pra conectar a conta do Bluesky. Confira o usuário e a senha de app."
+
+#, python-format
+msgid "Connected %(name)s on DEV.to."
+msgstr "Conta %(name)s conectada no DEV.to."
+
+msgid "Failed to connect DEV.to account. Check your API key."
+msgstr "Não deu pra conectar a conta do DEV.to. Confira a chave de API."
+
+#, python-format
+msgid "Reconnect %(account)s first — its connection isn't healthy."
+msgstr "Conecte %(account)s de novo antes. A conexão dela está com problema."
+
+#, python-format
+msgid "Real-time updates are back on for %(account)s."
+msgstr "Atualizações em tempo real ligadas de novo pra %(account)s."
+
+msgid "Couldn't set up real-time updates. Please try again."
+msgstr "Não deu pra ligar as atualizações em tempo real. Tente de novo."
+
+#, python-format
+msgid "Disconnected %(name)s. YouTube data was deleted immediately."
+msgstr "%(name)s desconectada. Os dados do YouTube foram apagados na hora."
+
+msgid "No LinkedIn Company Pages were found for your account. Only Company Pages you administer can be connected — personal profiles connect via the LinkedIn (Personal) option. If you expected to see a Page, ask the page owner to grant you Admin access in LinkedIn → Admin tools → Manage admins, then reconnect."
+msgstr "Nenhuma Página de empresa do LinkedIn foi encontrada na sua conta. Só dá pra conectar Páginas de empresa que você administra. Perfil pessoal conecta pela opção LinkedIn (Personal). Se esperava ver uma Página, peça ao dono dela acesso de Admin em LinkedIn → Admin tools → Manage admins e conecte de novo."
+
+msgid "No Instagram Business accounts were found for your account. Only Instagram Business or Creator accounts linked to a Facebook Page can be connected through this Instagram option. If you expected to see an account, make sure it is linked to a Page you manage, then reconnect."
+msgstr "Nenhuma conta Instagram Business foi encontrada no seu perfil. Por esta opção só dá pra conectar contas Instagram Business ou Creator ligadas a uma Página do Facebook. Se esperava ver uma conta, confira se ela está ligada a uma Página que você gerencia e conecte de novo."
+
+msgid "No Facebook Pages were found for your account. Only Pages can be connected — personal profiles are not supported by the Facebook API. If you expected to see a Page, make sure you have admin access and try removing the app in Facebook Settings → Business Integrations, then reconnect."
+msgstr "Nenhuma Página do Facebook foi encontrada na sua conta. Só dá pra conectar Páginas, porque a API do Facebook não aceita perfil pessoal. Se esperava ver uma Página, confira se você é admin, remova o app em Configurações do Facebook → Integrações comerciais e conecte de novo."
+
+#, python-format
+msgid "Could not connect %(name)s: your Facebook access cannot create content for this Page."
+msgstr "Não deu pra conectar %(name)s. Seu acesso no Facebook não permite criar conteúdo nesta Página."
+
+#, python-format
+msgid "Could not connect %(name)s: the platform did not provide an account token."
+msgstr "Não deu pra conectar %(name)s. A rede não mandou o token da conta."
+
+#, python-format
+msgid "Failed to register with %(url)s. Check the URL."
+msgstr "Não deu pra registrar em %(url)s. Confira a URL."
+
+msgid "None"
+msgstr "Nenhuma"
+
+msgid "Optional"
+msgstr "Opcional"
+
+msgid "Required (Internal)"
+msgstr "Obrigatória (equipe)"
+
+msgid "Required (Internal + Client)"
+msgstr "Obrigatória (equipe + cliente)"
+
+msgid "Workspace settings updated."
+msgstr "Configurações do escritório atualizadas."
+
+msgid "Approval workflow updated."
+msgstr "Fluxo de aprovação atualizado."
+
+msgid "Invalid approval workflow mode."
+msgstr "Modo de aprovação inválido."
+
+#, python-format
+msgid "Workspace \"%(name)s\" has been archived."
+msgstr "Escritório \"%(name)s\" arquivado."
+
+#, python-format
+msgid "Workspace \"%(name)s\" has been restored."
+msgstr "Escritório \"%(name)s\" restaurado."
+
+#, python-format
+msgid "Workspace \"%(name)s\" has been permanently deleted."
+msgstr "Escritório \"%(name)s\" excluído de vez."
+
+msgid "Cannot archive the last workspace in the organization."
+msgstr "Não dá pra arquivar o último escritório da organização."
+
+msgid "Cannot delete the last workspace in the organization."
+msgstr "Não dá pra excluir o último escritório da organização."
+
+msgid "Logo must be a JPEG, PNG, WebP, or GIF image."
+msgstr "O logo precisa ser JPEG, PNG, WebP ou GIF."
+
+msgid "Logo must be under 2 MB."
+msgstr "O logo precisa ter menos de 2 MB."
+
+msgid "A comment is required for bulk rejection."
+msgstr "Escreva um comentário pra recusar em lote."
+
+msgid "A comment is required when rejecting a post."
+msgstr "Escreva um comentário pra recusar o post."
+
+msgid "A comment is required when requesting a hold."
+msgstr "Escreva um comentário pra pedir espera."
+
+msgid "A comment is required when requesting changes."
+msgstr "Escreva um comentário pra pedir ajuste."
+
+#, python-format
+msgid "%(n)s post approved"
+msgid_plural "%(n)s posts approved"
+msgstr[0] "%(n)s post aprovado"
+msgstr[1] "%(n)s posts aprovados"
+
+#, python-format
+msgid "%(n)s post rejected"
+msgid_plural "%(n)s posts rejected"
+msgstr[0] "%(n)s post recusado"
+msgstr[1] "%(n)s posts recusados"
+
+msgid "{n} post failed to publish"
+msgid_plural "{n} posts failed to publish"
+msgstr[0] "{n} post não foi publicado"
+msgstr[1] "{n} posts não foram publicados"
+
+msgid "Your daily digest: {n} notification"
+msgid_plural "Your daily digest: {n} notifications"
+msgstr[0] "Resumo do dia: {n} notificação"
+msgstr[1] "Resumo do dia: {n} notificações"
+
+#: apps/calendar/views.py
+msgid "workspace"
+msgstr "escritório"
+
+#. Formato de data do Django (mês e ano no cabeçalho do calendário)
+#: apps/calendar/views.py
+msgid "F Y"
+msgstr "F \\d\\e Y"
+
+#: apps/calendar/views.py
+msgid "M d"
+msgstr "d M"
+
+#: apps/calendar/views.py
+msgid "M d, Y"
+msgstr "d M Y"
+
+#: apps/calendar/views.py
+msgid "l, F d, Y"
+msgstr "l, d \\d\\e F \\d\\e Y"

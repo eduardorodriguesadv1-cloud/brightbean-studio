@@ -1,0 +1,806 @@
+# Fragmento portal (client_portal, notifications, members, onboarding).
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "What changes would you like?"
+msgstr "Qual ajuste você quer?"
+
+msgid "Why are you rejecting this?"
+msgstr "Por que você está recusando?"
+
+msgid "Why put this on hold? The team is notified, and nothing publishes while held."
+msgstr "Por que segurar este post? A equipe é avisada e nada é publicado enquanto ele estiver em espera."
+
+msgid "e.g. Legal wants to double-check the figures…"
+msgstr "Ex.: quero conferir os números antes"
+
+msgid "Add a note…"
+msgstr "Escreva um recado…"
+
+msgctxt "client portal date"
+msgid "Proposed"
+msgstr "Sugerido para"
+
+msgid "M j, Y"
+msgstr "j M Y"
+
+msgid "by %(autor)s · %(ws)s"
+msgstr "por %(autor)s · %(ws)s"
+
+msgid "Unknown"
+msgstr "Desconhecido"
+
+msgid "From the team"
+msgstr "Recado da equipe"
+
+msgid "Team"
+msgstr "Equipe"
+
+msgid "Approve"
+msgstr "Aprovar"
+
+msgid "Request changes"
+msgstr "Pedir ajuste"
+
+msgid "Reject"
+msgstr "Recusar"
+
+msgid "On hold — the team has been notified."
+msgstr "Em espera. A equipe já foi avisada."
+
+msgid "You approved this. Scheduled to publish"
+msgstr "Você aprovou. O post já está agendado"
+
+msgid "Put on hold"
+msgstr "Segurar post"
+
+msgid "Submit feedback"
+msgstr "Enviar pedido"
+
+msgid "Reject post"
+msgstr "Recusar post"
+
+msgid "Request hold"
+msgstr "Confirmar espera"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Activity - %(ws)s"
+msgstr "Atividade - %(ws)s"
+
+msgid "Your Activity"
+msgstr "Sua atividade"
+
+msgid "Your review history and actions"
+msgstr "Tudo o que você já revisou"
+
+msgid "%(tempo)s ago"
+msgstr "há %(tempo)s"
+
+msgid "No activity yet"
+msgstr "Nada por aqui ainda"
+
+msgid "Your review actions will be logged here"
+msgstr "O que você aprovar, recusar ou pedir ajuste aparece aqui"
+
+msgid "Approve Posts - %(ws)s"
+msgstr "Aprovar posts - %(ws)s"
+
+msgid "Posts for your review"
+msgstr "Posts para você revisar"
+
+msgid "Approve or request changes before anything goes live."
+msgstr "Aprove ou peça ajuste antes de qualquer post ir ao ar."
+
+msgid "Needs your approval"
+msgstr "Esperando sua aprovação"
+
+msgid "Approved & scheduled"
+msgstr "Aprovados e agendados"
+
+msgid "All caught up"
+msgstr "Tudo em dia"
+
+msgid "No posts are waiting for your review right now"
+msgstr "Nenhum post esperando sua revisão agora"
+
+msgid "Powered by BrightBean · Secure approval link"
+msgstr "Feito com BrightBean · Link seguro de aprovação"
+
+msgid "Dashboard - %(ws)s"
+msgstr "Início - %(ws)s"
+
+msgid "Welcome back"
+msgstr "Olá de novo"
+
+msgid "Here's what's happening with %(ws)s"
+msgstr "Veja como andam os posts de %(ws)s"
+
+msgid "Posts awaiting your review"
+msgstr "Posts esperando sua revisão"
+
+msgid "Recently published"
+msgstr "Publicados há pouco"
+
+msgid "Recent actions"
+msgstr "Suas últimas ações"
+
+msgid "You have %(n)s post waiting for review"
+msgid_plural "You have %(n)s posts waiting for review"
+msgstr[0] "Você tem %(n)s post esperando revisão"
+msgstr[1] "Você tem %(n)s posts esperando revisão"
+
+msgid "Review and approve content before it's published"
+msgstr "Revise e aprove antes de publicar"
+
+msgid "Review Now"
+msgstr "Revisar agora"
+
+msgid "Sign in to %(ws)s"
+msgstr "Entrar em %(ws)s"
+
+msgid "Continue to review and approve scheduled posts for %(ws)s."
+msgstr "Continue para revisar e aprovar os posts agendados de %(ws)s."
+
+msgid "Continue to portal"
+msgstr "Abrir o portal"
+
+msgid "Link Expired"
+msgstr "Link expirado"
+
+msgid "This link has expired"
+msgstr "Este link expirou"
+
+msgid "Magic links are valid for 30 days. Please contact your account manager to receive a new link."
+msgstr "O link de acesso vale por 30 dias. Peça um novo à agência."
+
+msgid "Need a new link?"
+msgstr "Precisa de um link novo?"
+
+msgid "Ask your team to send you a fresh access link from the workspace settings."
+msgstr "A agência manda um link novo em poucos cliques."
+
+msgid "Client Portal"
+msgstr "Portal do cliente"
+
+msgid "Home"
+msgstr "Início"
+
+msgid "Approvals"
+msgstr "Aprovações"
+
+msgid "Activity"
+msgstr "Atividade"
+
+msgid "Log out"
+msgstr "Sair"
+
+msgctxt "portal nav"
+msgid "Published"
+msgstr "Publicados"
+
+msgid "Published Content - %(ws)s"
+msgstr "Posts publicados - %(ws)s"
+
+msgid "Published Content"
+msgstr "Posts publicados"
+
+msgid "Posts that have been published to your social channels"
+msgstr "Posts que já saíram nas suas redes"
+
+msgid "No published posts yet"
+msgstr "Nenhum post publicado ainda"
+
+msgid "Published content will appear here"
+msgstr "Os posts publicados aparecem aqui"
+
+msgid "Reports - %(ws)s"
+msgstr "Relatórios - %(ws)s"
+
+msgid "Reports"
+msgstr "Relatórios"
+
+msgid "Performance reports shared with you"
+msgstr "Relatórios de resultado que a agência mandou para você"
+
+msgid "Reports coming soon"
+msgstr "Relatórios em breve"
+
+msgid "Your team will be able to share performance reports with you here. Check back soon!"
+msgstr "Em breve a agência vai mandar os relatórios de resultado por aqui."
+
+msgid "Hi %(nome)s,"
+msgstr "Olá, %(nome)s,"
+
+msgid "%(autor)s has shared content for your review. Click below to access your portal and approve or provide feedback on scheduled posts."
+msgstr "%(autor)s mandou posts para você revisar. Clique no botão abaixo para abrir o portal e aprovar ou pedir ajuste nos posts agendados."
+
+msgid "Review Posts"
+msgstr "Revisar posts"
+
+msgid "This link is valid for 30 days. If it expires, ask your account manager for a new one."
+msgstr "Este link vale por 30 dias. Se expirar, peça um novo à agência."
+
+msgid "You're receiving this because you're a client of %(ws)s."
+msgstr "Você recebeu este e-mail porque tem acesso ao portal de %(ws)s."
+
+msgid "%(autor)s has shared content for your review in %(ws)s."
+msgstr "%(autor)s mandou posts de %(ws)s para você revisar."
+
+msgid "Click the link below to access your portal and approve or provide feedback on scheduled posts:"
+msgstr "Abra o link abaixo para entrar no portal e aprovar ou pedir ajuste nos posts agendados:"
+
+msgid "Client Portal - %(ws)s - Brightbean"
+msgstr "Portal do cliente - %(ws)s - Brightbean"
+
+msgid "Invite external clients to review and approve posts."
+msgstr "Convide clientes de fora para revisar e aprovar posts."
+
+msgid "Invite Client"
+msgstr "Convidar cliente"
+
+msgid "Clients (%(total)s)"
+msgstr "Clientes (%(total)s)"
+
+msgid "No clients yet"
+msgstr "Nenhum cliente ainda"
+
+msgid "Invite a client to give them portal access for reviewing and approving posts."
+msgstr "Convide um cliente para ele entrar no portal e aprovar os posts."
+
+msgid "Link active"
+msgstr "Link ativo"
+
+msgid "No link sent"
+msgstr "Link não enviado"
+
+msgid "Resend Link"
+msgstr "Reenviar link"
+
+msgid "Send Portal Link"
+msgstr "Enviar link do portal"
+
+msgid "Remove %(nome)s from this workspace? Their portal access will be revoked."
+msgstr "Remover %(nome)s deste escritório? O acesso ao portal será cortado."
+
+msgid "Remove"
+msgstr "Remover"
+
+msgid "Email Address"
+msgstr "E-mail"
+
+msgid "client@example.com"
+msgstr "cliente@escritorio.com.br"
+
+msgid "The client will receive an invitation email to create an account. Once accepted, they will have <strong>Client</strong> access to this workspace, allowing them to review and approve posts via the Client Portal."
+msgstr "O cliente recebe um e-mail de convite para criar a conta. Depois de aceitar, ele entra como <strong>Cliente</strong> neste escritório e pode revisar e aprovar posts pelo portal do cliente."
+
+msgid "Send Invitation"
+msgstr "Enviar convite"
+
+msgid "Pending Invitations"
+msgstr "Convites pendentes"
+
+msgid "Invited by %(quem)s · Expires %(prazo)s from now"
+msgstr "Convite de %(quem)s · Expira em %(prazo)s"
+
+msgid "Client"
+msgstr "Cliente"
+
+msgid "Resend"
+msgstr "Reenviar"
+
+msgid "Revoke invitation to %(email)s?"
+msgstr "Cancelar o convite de %(email)s?"
+
+msgid "Revoke"
+msgstr "Cancelar convite"
+
+msgid "N j, Y"
+msgstr "j M Y"
+
+msgid "%(n)s item"
+msgid_plural "%(n)s items"
+msgstr[0] "%(n)s item"
+msgstr[1] "%(n)s itens"
+
+msgid "and %(resto)s more."
+msgstr "e mais %(resto)s."
+
+msgid "View All Notifications"
+msgstr "Ver todas as notificações"
+
+msgid "You received this because of your notification settings."
+msgstr "Você recebeu este e-mail por causa das suas preferências de notificação."
+
+msgid "Manage preferences"
+msgstr "Mudar preferências"
+
+msgid "Manage preferences:"
+msgstr "Mudar preferências:"
+
+msgid "View all:"
+msgstr "Ver todas:"
+
+msgid "View Details"
+msgstr "Ver detalhes"
+
+msgid "View details:"
+msgstr "Ver detalhes:"
+
+msgid "Notifications"
+msgstr "Notificações"
+
+msgid "%(n)s notification total"
+msgid_plural "%(n)s notifications total"
+msgstr[0] "%(n)s notificação no total"
+msgstr[1] "%(n)s notificações no total"
+
+msgid "Preferences"
+msgstr "Preferências"
+
+msgid "Mark all notifications as read?"
+msgstr "Marcar todas as notificações como lidas?"
+
+msgid "Mark all read"
+msgstr "Marcar todas como lidas"
+
+msgid "Type"
+msgstr "Tipo"
+
+msgid "Status"
+msgstr "Situação"
+
+msgid "All types"
+msgstr "Todos os tipos"
+
+msgctxt "notifications filter"
+msgid "All"
+msgstr "Todas"
+
+msgctxt "notifications filter"
+msgid "Unread"
+msgstr "Não lidas"
+
+msgctxt "notifications filter"
+msgid "Read"
+msgstr "Lidas"
+
+msgid "Clear filters"
+msgstr "Limpar filtros"
+
+msgid "Notification Preferences"
+msgstr "Preferências de notificação"
+
+msgid "Choose which notifications you receive and how."
+msgstr "Escolha quais notificações receber e por onde."
+
+msgid "Event Channels"
+msgstr "Onde receber cada aviso"
+
+msgid "Toggle delivery channels for each event type."
+msgstr "Ligue ou desligue cada forma de aviso para cada tipo de evento."
+
+msgid "Event"
+msgstr "Evento"
+
+msgid "Quiet Hours & Digest"
+msgstr "Horário de silêncio e resumo"
+
+msgid "Suppress non-critical notifications during specific hours."
+msgstr "Segure as notificações que não são urgentes em certos horários."
+
+msgid "Enable quiet hours"
+msgstr "Ligar horário de silêncio"
+
+msgid "Non-critical notifications are held until quiet hours end."
+msgstr "As notificações que não são urgentes ficam guardadas até o horário de silêncio acabar."
+
+msgid "Start time"
+msgstr "Início"
+
+msgid "End time"
+msgstr "Fim"
+
+msgid "Timezone"
+msgstr "Fuso horário"
+
+msgid "e.g. America/New_York"
+msgstr "Ex.: America/Recife"
+
+msgid "IANA timezone identifier. Leave as UTC if unsure."
+msgstr "Fuso no padrão IANA. Na dúvida, deixe UTC."
+
+msgid "Daily digest"
+msgstr "Resumo diário"
+
+msgid "Batch email notifications into a single daily summary instead of individual emails."
+msgstr "Junte os e-mails de notificação num resumo só por dia, em vez de um e-mail para cada."
+
+msgid "Save Preferences"
+msgstr "Salvar preferências"
+
+msgid "Unsubscribe"
+msgstr "Parar de receber"
+
+msgid "Stop these emails?"
+msgstr "Parar estes e-mails?"
+
+msgid "You'll no longer receive <strong>%(label)s</strong> emails. You'll still see them in the app, and you can turn them back on any time under Notification preferences."
+msgstr "Você não vai mais receber e-mails de <strong>%(label)s</strong>. Eles continuam aparecendo no app, e você pode ligar de novo quando quiser em Preferências de notificação."
+
+msgid "Unsubscribed"
+msgstr "E-mails desligados"
+
+msgid "Done"
+msgstr "Pronto"
+
+msgid "You'll no longer receive <strong>%(label)s</strong> emails. They'll still appear in the app, and you can turn them back on under Notification preferences."
+msgstr "Você não vai mais receber e-mails de <strong>%(label)s</strong>. Eles continuam aparecendo no app, e você pode ligar de novo em Preferências de notificação."
+
+msgid "No notifications yet"
+msgstr "Nenhuma notificação ainda"
+
+msgid "View all notifications"
+msgstr "Ver todas as notificações"
+
+msgid "Mark read"
+msgstr "Marcar como lida"
+
+msgid "%(n)s notification"
+msgid_plural "%(n)s notifications"
+msgstr[0] "%(n)s notificação"
+msgstr[1] "%(n)s notificações"
+
+msgid "Prev"
+msgstr "Anterior"
+
+msgid "Next"
+msgstr "Próxima"
+
+msgid "Page %(page)s"
+msgstr "Página %(page)s"
+
+msgid "No notifications"
+msgstr "Nenhuma notificação"
+
+msgid "No notifications match your filters. Try adjusting them."
+msgstr "Nenhuma notificação com esses filtros. Tente mudar."
+
+msgid "When things happen in your workspaces, you'll see them here."
+msgstr "O que acontecer nos seus escritórios aparece aqui."
+
+msgid "Join %(org)s - Brightbean"
+msgstr "Entrar em %(org)s - Brightbean"
+
+msgid "Join %(org)s"
+msgstr "Entrar em %(org)s"
+
+msgid "%(quem)s invited you to join their team on Brightbean."
+msgstr "%(quem)s convidou você para a equipe no Brightbean."
+
+msgid "Organization"
+msgstr "Organização"
+
+msgid "Role"
+msgstr "Função"
+
+msgid "Workspaces"
+msgstr "Escritórios"
+
+msgid "Sign Up to Join"
+msgstr "Criar conta e entrar"
+
+msgid "or"
+msgstr "ou"
+
+msgid "Log In to Join"
+msgstr "Já tenho conta, entrar"
+
+msgid "Invitation Expired - Brightbean"
+msgstr "Convite expirado - Brightbean"
+
+msgid "Invitation Expired"
+msgstr "Convite expirado"
+
+msgid "This invitation link is no longer valid. It may have expired or already been used. Please contact your organization admin to request a new invitation."
+msgstr "Este link de convite não vale mais. Ele pode ter expirado ou já ter sido usado. Peça um convite novo para quem administra a sua organização."
+
+msgid "Go to Brightbean"
+msgstr "Ir para o Brightbean"
+
+msgid "Team Members - Settings - Brightbean"
+msgstr "Equipe - Configurações - Brightbean"
+
+msgid "Team Members"
+msgstr "Equipe"
+
+msgid "Invite Team Member"
+msgstr "Convidar para a equipe"
+
+msgid "Members (%(total)s)"
+msgstr "Membros (%(total)s)"
+
+msgid "No team members yet."
+msgstr "Ninguém na equipe ainda."
+
+msgid "No pending invitations."
+msgstr "Nenhum convite pendente."
+
+msgid "Join %(org_name)s on Brightbean"
+msgstr "Entre em %(org_name)s no Brightbean"
+
+msgid "Hi there,"
+msgstr "Olá,"
+
+msgid "%(quem)s has invited you to join <strong>%(org_name)s</strong> as a team member. Click the button below to accept the invitation and get started."
+msgstr "%(quem)s convidou você para a equipe de <strong>%(org_name)s</strong>. Clique no botão abaixo para aceitar o convite e começar."
+
+msgid "Accept Invitation"
+msgstr "Aceitar convite"
+
+msgid "This invitation expires in 7 days. If it expires, ask your team admin for a new one."
+msgstr "Este convite vale por 7 dias. Se expirar, peça um novo para quem administra a equipe."
+
+msgid "You're receiving this because someone invited you to %(org_name)s on Brightbean."
+msgstr "Você recebeu este e-mail porque alguém convidou você para %(org_name)s no Brightbean."
+
+msgid "%(quem)s has invited you to join %(org_name)s as a team member on Brightbean."
+msgstr "%(quem)s convidou você para a equipe de %(org_name)s no Brightbean."
+
+msgid "Accept the invitation by visiting the link below:"
+msgstr "Para aceitar o convite, abra o link abaixo:"
+
+msgid "Admin"
+msgstr "Administrador"
+
+msgid "Member"
+msgstr "Membro"
+
+msgid "colleague@example.com"
+msgstr "colega@agencia.com.br"
+
+msgid "Organization Role"
+msgstr "Função na organização"
+
+msgid "Assign to Workspaces"
+msgstr "Escritórios"
+
+msgid "Select workspaces and roles for this team member."
+msgstr "Escolha os escritórios e a função dessa pessoa em cada um."
+
+msgid "Tip: For external clients who only need portal access, use the Client Portal invite from workspace settings instead."
+msgstr "Dica: cliente que só precisa aprovar posts entra pelo convite do portal do cliente, nas configurações do escritório."
+
+msgid "you"
+msgstr "você"
+
+msgid "Owner"
+msgstr "Dono"
+
+msgid "Save"
+msgstr "Salvar"
+
+msgid "Manage Workspaces"
+msgstr "Escolher escritórios"
+
+msgid "Remove %(nome)s from the organization? This will also remove them from all workspaces."
+msgstr "Remover %(nome)s da organização? A pessoa sai também de todos os escritórios."
+
+msgid "Remove from Organization"
+msgstr "Remover da organização"
+
+msgid "Workspaces - %(nome)s"
+msgstr "Escritórios - %(nome)s"
+
+msgid "Loading..."
+msgstr "Carregando..."
+
+msgid "No workspaces available."
+msgstr "Nenhum escritório disponível."
+
+msgid "Save Assignments"
+msgstr "Salvar escritórios"
+
+msgid "This link has been revoked"
+msgstr "Este link foi cancelado"
+
+msgid "Please contact <strong style=\"color: var(--text-primary);\">%(org_name)s</strong> to request a new connection link."
+msgstr "Fale com <strong style=\"color: var(--text-primary);\">%(org_name)s</strong> e peça um link de conexão novo."
+
+msgid "Please contact your agency to request a new connection link."
+msgstr "Fale com a agência e peça um link de conexão novo."
+
+msgid "Connection links are time-limited for security. Your agency can generate a new one at any time."
+msgstr "Por segurança, o link de conexão tem prazo. A agência pode gerar um novo quando quiser."
+
+msgid "Pages & Groups"
+msgstr "Páginas e grupos"
+
+msgid "Business & Creator"
+msgstr "Empresa e criador"
+
+msgid "Personal profile"
+msgstr "Perfil pessoal"
+
+msgid "Company pages"
+msgstr "Páginas de empresa"
+
+msgid "Video content"
+msgstr "Vídeos"
+
+msgid "Videos & Shorts"
+msgstr "Vídeos e Shorts"
+
+msgid "Pins & Boards"
+msgstr "Pins e pastas"
+
+msgid "Text & Media"
+msgstr "Texto e mídia"
+
+msgid "AT Protocol"
+msgstr "Protocolo AT"
+
+msgid "Local posts"
+msgstr "Posts locais"
+
+msgid "Federated social"
+msgstr "Rede social federada"
+
+msgid "Connect your accounts - %(org)s"
+msgstr "Conecte suas contas - %(org)s"
+
+msgid "Connect your social accounts"
+msgstr "Conecte as contas das suas redes sociais"
+
+msgid "to <strong style=\"color: var(--text-primary); font-weight: 600;\">%(ws)s</strong> on %(org)s"
+msgstr "em <strong style=\"color: var(--text-primary); font-weight: 600;\">%(ws)s</strong>, com %(org)s"
+
+msgctxt "social account"
+msgid "Connected"
+msgstr "Conectada"
+
+msgid "Connect"
+msgstr "Conectar"
+
+msgid "Connect Bluesky"
+msgstr "Conectar Bluesky"
+
+msgid "Handle"
+msgstr "Usuário"
+
+msgid "App Password"
+msgstr "Senha de app"
+
+msgid "Generate at Settings &rarr; App Passwords on Bluesky"
+msgstr "Crie em Configurações &rarr; Senhas de app, no Bluesky"
+
+msgid "Connect Mastodon"
+msgstr "Conectar Mastodon"
+
+msgid "Instance URL"
+msgstr "Endereço da instância"
+
+msgid "%(n)s account connected"
+msgid_plural "%(n)s accounts connected"
+msgstr[0] "%(n)s conta conectada"
+msgstr[1] "%(n)s contas conectadas"
+
+msgid "Done &mdash; Notify %(org)s"
+msgstr "Pronto, avisar %(org)s"
+
+msgid "Need help? Contact <strong style=\"color: var(--text-tertiary);\">%(org)s</strong>"
+msgstr "Precisa de ajuda? Fale com <strong style=\"color: var(--text-tertiary);\">%(org)s</strong>"
+
+msgid "This link expires %(data)s"
+msgstr "Este link vale até %(data)s"
+
+msgid "Accounts Connected - %(org)s"
+msgstr "Contas conectadas - %(org)s"
+
+msgid "All done!"
+msgstr "Pronto!"
+
+msgid "%(n)s account connected to <strong style=\"color: var(--text-primary);\">%(ws)s</strong>."
+msgid_plural "%(n)s accounts connected to <strong style=\"color: var(--text-primary);\">%(ws)s</strong>."
+msgstr[0] "%(n)s conta conectada a <strong style=\"color: var(--text-primary);\">%(ws)s</strong>."
+msgstr[1] "%(n)s contas conectadas a <strong style=\"color: var(--text-primary);\">%(ws)s</strong>."
+
+msgid "Your accounts have been connected to <strong style=\"color: var(--text-primary);\">%(ws)s</strong>."
+msgstr "Suas contas foram conectadas a <strong style=\"color: var(--text-primary);\">%(ws)s</strong>."
+
+msgid "<strong style=\"color: var(--text-secondary);\">%(org)s</strong> has been notified and will take it from here."
+msgstr "<strong style=\"color: var(--text-secondary);\">%(org)s</strong> já recebeu o aviso e cuida do resto."
+
+msgid "You can close this page. Your agency team will be in touch soon."
+msgstr "Pode fechar esta página. A agência fala com você em breve."
+
+msgid "%(org_name)s has invited you to connect your accounts to <strong style=\"color: #1C1917;\">%(workspace_name)s</strong>."
+msgstr "%(org_name)s convidou você para conectar suas contas a <strong style=\"color: #1C1917;\">%(workspace_name)s</strong>."
+
+msgid "Connect Accounts"
+msgstr "Conectar contas"
+
+msgid "What to expect:"
+msgstr "Como funciona:"
+
+msgid "You'll see a list of platforms to connect."
+msgstr "Você vai ver a lista de redes para conectar."
+
+msgid "Click \"Connect\" on each one you'd like to link."
+msgstr "Clique em \"Conectar\" em cada rede que quiser ligar."
+
+msgid "Click \"Done\" when finished to notify your team."
+msgstr "Quando terminar, clique em \"Pronto\" para avisar a agência."
+
+msgid "This link expires %(data)s."
+msgstr "Este link vale até %(data)s."
+
+msgid "Sent by %(org_name)s"
+msgstr "Enviado por %(org_name)s"
+
+msgid "Hi,"
+msgstr "Olá,"
+
+msgid "%(org_name)s has invited you to connect your social media accounts to %(workspace_name)s."
+msgstr "%(org_name)s convidou você para conectar as contas das suas redes sociais a %(workspace_name)s."
+
+msgid "Click the link below to get started:"
+msgstr "Abra o link abaixo para começar:"
+
+msgid "This link will expire on %(data)s."
+msgstr "Este link vale até %(data)s."
+
+msgid "You'll see a list of social media platforms to connect."
+msgstr "Você vai ver a lista de redes sociais para conectar."
+
+msgid "Click \"Connect\" on each platform you'd like to link."
+msgstr "Clique em \"Conectar\" em cada rede que quiser ligar."
+
+msgid "After connecting, click \"Done\" to notify your team."
+msgstr "Depois de conectar, clique em \"Pronto\" para avisar a agência."
+
+msgid "If you have any questions, please contact %(org_name)s directly."
+msgstr "Se tiver dúvida, fale direto com %(org_name)s."
+
+msgid "Get started"
+msgstr "Primeiros passos"
+
+msgid "%(feito)s of %(total)s complete"
+msgstr "%(feito)s de %(total)s feitos"
+
+msgid "Minimize"
+msgstr "Minimizar"
+
+msgid "Dismiss checklist"
+msgstr "Fechar lista"
+
+msgid "Connection link created"
+msgstr "Link de conexão criado"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Copied!"
+msgstr "Copiado!"
+
+msgid "Expires %(data)s. Share this link with your client so they can connect their social accounts."
+msgstr "Vale até %(data)s. Mande este link para o cliente conectar as contas das redes sociais."
+
+msgctxt "time of day"
+msgid "at"
+msgstr "às"
+
+msgid "g:i A"
+msgstr "H:i"
+
+#: templates/client_portal/_client_card.html
+msgid "Waiting for you"
+msgstr "Esperando você"
+
+#: templates/client_portal/approval_queue.html
+msgid "Secure approval link"
+msgstr "Link seguro de aprovação"

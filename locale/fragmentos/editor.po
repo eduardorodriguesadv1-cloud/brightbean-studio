@@ -1,0 +1,868 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: brightbean-studio\n"
+"PO-Revision-Date: 2026-12-01 00:00-0300\n"
+"Last-Translator: Ciranda Juridica\n"
+"Language-Team: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: pt_BR\n"
+
+#: templates/composer/compose.html
+msgid "Edit Post"
+msgstr "Editar post"
+
+#: templates/composer/compose.html
+msgid "New Post"
+msgstr "Novo post"
+
+#: templates/composer/compose.html
+msgid "Edit"
+msgstr "Editar"
+
+#: templates/composer/compose.html
+msgid "Create"
+msgstr "Criar"
+
+#: templates/composer/compose.html
+msgid "Preview"
+msgstr "Prévia"
+
+#: templates/composer/compose.html
+msgid "No accounts connected"
+msgstr "Nenhuma conta conectada"
+
+#: templates/composer/compose.html
+msgid "Publishing failed"
+msgstr "A publicação falhou"
+
+#: templates/composer/compose.html
+msgid "Open an editable draft copy to fix and re-queue"
+msgstr "Abre uma cópia em rascunho para corrigir e pôr na fila de novo"
+
+#: templates/composer/compose.html
+msgid "Clone to retry →"
+msgstr "Duplicar para tentar de novo →"
+
+#: templates/composer/compose.html
+msgid "First comment not posted"
+msgstr "Primeiro comentário não publicado"
+
+#: templates/composer/compose.html
+msgid "The first comment couldn't be added. Add it manually on the post."
+msgstr "Não deu para adicionar o primeiro comentário. Adicione direto no post."
+
+#: templates/composer/compose.html
+msgid "The post itself published successfully — only the comment failed."
+msgstr "O post foi publicado. Só o comentário falhou."
+
+#: templates/composer/compose.html
+msgid "This post is <span class=\"font-semibold\">scheduled</span>. Saving changes will affect the scheduled post."
+msgstr "Este post está <span class=\"font-semibold\">agendado</span>. Salvar mudanças altera o post agendado."
+
+#: templates/composer/compose.html
+msgid "This post is <span class=\"font-semibold\">%(status)s</span> and read-only. Use <span class=\"font-semibold\">Clone</span> to repost an editable copy."
+msgstr "Este post está <span class=\"font-semibold\">%(status)s</span> e não pode ser editado. Use <span class=\"font-semibold\">Duplicar</span> para publicar de novo uma cópia editável."
+
+#: templates/composer/compose.html
+msgid "Create an editable draft copy"
+msgstr "Cria uma cópia em rascunho para editar"
+
+#: templates/composer/compose.html
+msgid "Clone"
+msgstr "Duplicar"
+
+#: templates/composer/compose.html
+msgid "Already published on"
+msgstr "Já publicado em"
+
+#: templates/composer/compose.html
+msgid "Shared fields like the caption are used by that post too — editing them here changes its record."
+msgstr "Campos em comum, como a legenda, também são usados por esse post. Editar aqui muda o registro dele."
+
+#: templates/composer/compose.html
+msgid "Title"
+msgstr "Título"
+
+#: templates/composer/compose.html
+msgid "Enter a title…"
+msgstr "Digite um título…"
+
+#: templates/composer/compose.html
+msgid "Caption"
+msgstr "Legenda"
+
+#: templates/composer/compose.html
+msgid "Save as Template"
+msgstr "Salvar como modelo"
+
+#: templates/composer/compose.html
+msgid "Template name…"
+msgstr "Nome do modelo…"
+
+#: templates/composer/compose.html
+msgid "Description (optional)…"
+msgstr "Descrição (opcional)…"
+
+#: templates/composer/compose.html
+msgid "Save Template"
+msgstr "Salvar modelo"
+
+#: templates/composer/compose.html
+msgid "Use Template"
+msgstr "Usar modelo"
+
+#: templates/composer/compose.html
+msgid "Loading templates…"
+msgstr "Carregando modelos…"
+
+#: templates/composer/compose.html
+msgid "What would you like to share?"
+msgstr "O que você quer publicar?"
+
+#: templates/composer/compose.html
+msgid "Drag & drop or"
+msgstr "Arraste e solte ou"
+
+#: templates/composer/compose.html
+msgid "select files"
+msgstr "escolha arquivos"
+
+#: templates/composer/compose.html
+msgid "Search Unsplash"
+msgstr "Buscar no Unsplash"
+
+#: templates/composer/compose.html
+msgid "Media Library"
+msgstr "Biblioteca de mídia"
+
+#: templates/composer/compose.html
+msgid "Video Settings"
+msgstr "Configurações do vídeo"
+
+#: templates/composer/compose.html
+msgid "Publish as"
+msgstr "Publicar como"
+
+#: templates/composer/compose.html
+msgid "Regular Page video"
+msgstr "Vídeo comum da Página"
+
+#: templates/composer/compose.html
+msgid "Facebook Reel"
+msgstr "Reel do Facebook"
+
+#: templates/composer/compose.html
+msgid "Reels use Facebook's dedicated vertical-video flow and must be 3-90 seconds. Regular Page video suits long-form and landscape uploads."
+msgstr "Reels usam o fluxo de vídeo vertical do Facebook e precisam ter de 3 a 90 segundos. O vídeo comum da Página serve para vídeo longo e na horizontal."
+
+#: templates/composer/compose.html
+msgid "Pin Settings"
+msgstr "Configurações do Pin"
+
+#: templates/composer/compose.html
+msgid "Pinterest needs an image or a video."
+msgstr "O Pinterest precisa de uma imagem ou de um vídeo."
+
+#: templates/composer/compose.html
+msgid "Add one to schedule this post, or deselect the account."
+msgstr "Adicione uma para agendar este post ou desmarque a conta."
+
+#: templates/composer/compose.html
+msgid "Select Board"
+msgstr "Escolha a pasta"
+
+#: templates/composer/compose.html
+msgid "Select a board…"
+msgstr "Escolha uma pasta…"
+
+#: templates/composer/compose.html
+msgid "Loading boards…"
+msgstr "Carregando pastas…"
+
+#: templates/composer/compose.html
+msgid "No boards found. Create a board on Pinterest first."
+msgstr "Nenhuma pasta encontrada. Crie uma pasta no Pinterest antes."
+
+#: templates/composer/compose.html
+msgid "Destination Link"
+msgstr "Link de destino"
+
+#: templates/composer/compose.html
+msgid "Where people go when they click the pin"
+msgstr "Para onde a pessoa vai quando clica no Pin"
+
+#: templates/composer/compose.html
+msgid "Tag Products"
+msgstr "Marcar produtos"
+
+#: templates/composer/compose.html
+msgid "Product URLs or IDs (comma-separated)"
+msgstr "URLs ou IDs dos produtos (separados por vírgula)"
+
+#: templates/composer/compose.html
+msgid "Requires a connected product catalog"
+msgstr "Precisa de um catálogo de produtos conectado"
+
+#: templates/composer/compose.html
+msgid "Advanced"
+msgstr "Avançado"
+
+#: templates/composer/compose.html
+msgid "Allow people to comment"
+msgstr "Permitir comentários"
+
+#: templates/composer/compose.html
+msgid "Show similar products"
+msgstr "Mostrar produtos parecidos"
+
+#: templates/composer/compose.html
+msgid "Alt Text"
+msgstr "Texto alternativo"
+
+#: templates/composer/compose.html
+msgid "Describe this pin for accessibility…"
+msgstr "Descreva este Pin para acessibilidade…"
+
+#: templates/composer/compose.html
+msgid "Video Cover Image"
+msgstr "Capa do vídeo"
+
+#: templates/composer/compose.html
+msgid "Change"
+msgstr "Trocar"
+
+#: templates/composer/compose.html
+msgid "Pick from Library"
+msgstr "Escolher na biblioteca"
+
+#: templates/composer/compose.html
+msgid "Uploading…"
+msgstr "Enviando…"
+
+#: templates/composer/compose.html
+msgid "Upload"
+msgstr "Enviar"
+
+#: templates/composer/compose.html
+msgid "Remove"
+msgstr "Remover"
+
+#: templates/composer/compose.html
+msgid "Required for video pins. PNG or JPG, same dimensions as video."
+msgstr "Obrigatória em Pin de vídeo. PNG ou JPG, com as mesmas dimensões do vídeo."
+
+#: templates/composer/compose.html
+msgid "YouTube only publishes videos."
+msgstr "O YouTube só publica vídeos."
+
+#: templates/composer/compose.html
+msgid "Add a video to schedule this post, or deselect the account."
+msgstr "Adicione um vídeo para agendar este post ou desmarque a conta."
+
+#: templates/composer/compose.html
+msgid "Custom Thumbnail"
+msgstr "Miniatura personalizada"
+
+#: templates/composer/compose.html
+msgid "Drag & drop a thumbnail"
+msgstr "Arraste e solte uma miniatura"
+
+#: templates/composer/compose.html
+msgid "Remove thumbnail"
+msgstr "Remover miniatura"
+
+#: templates/composer/compose.html
+msgid "Visibility"
+msgstr "Visibilidade"
+
+#: templates/composer/compose.html
+msgid "Public"
+msgstr "Público"
+
+#: templates/composer/compose.html
+msgid "Unlisted"
+msgstr "Não listado"
+
+#: templates/composer/compose.html
+msgid "Private"
+msgstr "Privado"
+
+#: templates/composer/compose.html
+msgid "Made for Kids"
+msgstr "Feito para crianças"
+
+#: templates/composer/compose.html
+msgid "Required by COPPA - mark if this video is directed at children under 13"
+msgstr "Exigido pela COPPA. Marque se o vídeo é para crianças com menos de 13 anos"
+
+#: templates/composer/compose.html
+msgctxt "youtube"
+msgid "Tags"
+msgstr "Tags"
+
+#: templates/composer/compose.html
+msgid "vlog, travel, daily"
+msgstr "vlog, viagem, dia a dia"
+
+#: templates/composer/compose.html
+msgid "Comma-separated"
+msgstr "Separadas por vírgula"
+
+#: templates/composer/compose.html
+msgid "Everyone"
+msgstr "Todo mundo"
+
+#: templates/composer/compose.html
+msgid "Friends"
+msgstr "Amigos"
+
+#: templates/composer/compose.html
+msgid "Followers"
+msgstr "Seguidores"
+
+#: templates/composer/compose.html
+msgid "Only you"
+msgstr "Só você"
+
+#: templates/composer/compose.html
+msgid "Your photo/video will be labeled as 'Paid partnership'"
+msgstr "Sua foto ou vídeo vai ter o selo 'Parceria paga'"
+
+#: templates/composer/compose.html
+msgid "Your photo/video will be labeled as 'Promotional content'"
+msgstr "Sua foto ou vídeo vai ter o selo 'Conteúdo promocional'"
+
+#: templates/composer/compose.html
+msgid "Post Settings"
+msgstr "Configurações do post"
+
+#: templates/composer/compose.html
+msgid "Posting to"
+msgstr "Publicando em"
+
+#: templates/composer/compose.html
+msgid "TikTok only publishes videos."
+msgstr "O TikTok só publica vídeos."
+
+#: templates/composer/compose.html
+msgid "Who can see this post"
+msgstr "Quem pode ver este post"
+
+#: templates/composer/compose.html
+msgid "Select who can view this post"
+msgstr "Escolha quem pode ver este post"
+
+#: templates/composer/compose.html
+msgid "Branded content visibility cannot be set to private."
+msgstr "Conteúdo de marca não pode ficar privado."
+
+#: templates/composer/compose.html
+msgid "Loading account settings…"
+msgstr "Carregando configurações da conta…"
+
+#: templates/composer/compose.html
+msgid "This TikTok app hasn't passed TikTok's content audit yet — only private posting (\"Only you\") is available until the audit is approved."
+msgstr "Este app ainda não passou na auditoria de conteúdo do TikTok. Até ser aprovado, só dá para publicar no privado (\"Só você\")."
+
+#: templates/composer/compose.html
+msgid "Cover"
+msgstr "Capa"
+
+#: templates/composer/compose.html
+msgid "Reset to default cover"
+msgstr "Voltar para a capa padrão"
+
+#: templates/composer/compose.html
+msgid "Cover at"
+msgstr "Capa em"
+
+#: templates/composer/compose.html
+msgid "Allow users to:"
+msgstr "Permitir:"
+
+#: templates/composer/compose.html
+msgid "Comment"
+msgstr "Comentário"
+
+#: templates/composer/compose.html
+msgid "Duet"
+msgstr "Dueto"
+
+#: templates/composer/compose.html
+msgid "Stitch"
+msgstr "Costura"
+
+#: templates/composer/compose.html
+msgid "Disclose post content"
+msgstr "Avisar que o post é comercial"
+
+#: templates/composer/compose.html
+msgid "Let others know this post promotes a brand, product or service."
+msgstr "Mostra que este post divulga uma marca, um produto ou um serviço."
+
+#: templates/composer/compose.html
+msgid "Your brand"
+msgstr "Sua marca"
+
+#: templates/composer/compose.html
+msgid "You are promoting yourself or your own business."
+msgstr "Você está divulgando você mesmo ou seu próprio negócio."
+
+#: templates/composer/compose.html
+msgid "Branded content"
+msgstr "Conteúdo de marca"
+
+#: templates/composer/compose.html
+msgid "You are promoting another brand or a third party."
+msgstr "Você está divulgando outra marca ou um terceiro."
+
+#: templates/composer/compose.html
+msgid "Branded content isn't available until your TikTok app passes TikTok's content audit, because branded content can't be posted privately."
+msgstr "Conteúdo de marca só fica disponível quando seu app passar na auditoria de conteúdo do TikTok, porque conteúdo de marca não pode ser publicado no privado."
+
+#: templates/composer/compose.html
+msgid "Set visibility to public, friends, or followers to enable branded content."
+msgstr "Mude a visibilidade para todo mundo, amigos ou seguidores para liberar conteúdo de marca."
+
+#: templates/composer/compose.html
+msgid "You need to indicate if your content promotes yourself, a third party, or both."
+msgstr "Diga se o conteúdo divulga você, um terceiro ou os dois."
+
+#: templates/composer/compose.html
+msgid "AI-generated content"
+msgstr "Conteúdo gerado por IA"
+
+#: templates/composer/compose.html
+msgid "Add TikTok's AI-generated label if the post contains AI-generated content."
+msgstr "Põe o selo de IA do TikTok se o post tiver conteúdo gerado por IA."
+
+#: templates/composer/compose.html
+msgid "By posting, you agree to TikTok's"
+msgstr "Ao publicar, você concorda com a"
+
+#: templates/composer/compose.html
+msgid "Branded Content Policy"
+msgstr "Política de Conteúdo de Marca"
+
+#: templates/composer/compose.html
+msgid "and"
+msgstr "e"
+
+#: templates/composer/compose.html
+msgid "Music Usage Confirmation"
+msgstr "Confirmação de Uso de Música do TikTok"
+
+#: templates/composer/compose.html
+msgid "After you publish, it may take a few minutes for your video to process and appear on your TikTok profile."
+msgstr "Depois de publicar, o vídeo pode levar alguns minutos para processar e aparecer no seu perfil do TikTok."
+
+#: templates/composer/compose.html
+msgid "Customize"
+msgstr "Personalizar"
+
+#: templates/composer/compose.html
+msgid "Custom Override"
+msgstr "Texto só desta conta"
+
+#: templates/composer/compose.html
+msgid "Remove override"
+msgstr "Remover personalização"
+
+#: templates/composer/compose.html
+msgid "for this platform"
+msgstr "nesta conta"
+
+#: templates/composer/compose.html
+msgid "First Comment"
+msgstr "Primeiro comentário"
+
+#: templates/composer/compose.html
+msgid "First comment posted after the main post…"
+msgstr "Comentário publicado logo depois do post…"
+
+#: templates/composer/compose.html
+msgid "Category"
+msgstr "Categoria"
+
+#: templates/composer/compose.html
+msgid "No category"
+msgstr "Sem categoria"
+
+#: templates/composer/compose.html
+msgid "Tags"
+msgstr "Etiquetas"
+
+#: templates/composer/compose.html
+msgid "Internal team only"
+msgstr "Só a equipe vê"
+
+#: templates/composer/compose.html
+msgid "Select tags..."
+msgstr "Escolha etiquetas..."
+
+#: templates/composer/compose.html
+msgid "Search or create tag..."
+msgstr "Busque ou crie uma etiqueta..."
+
+#: templates/composer/compose.html
+msgid "No tags yet. Type to create one."
+msgstr "Nenhuma etiqueta ainda. Digite para criar."
+
+#: templates/composer/compose.html
+msgid "Create new tag"
+msgstr "Criar etiqueta"
+
+#: templates/composer/compose.html
+msgid "Tag name..."
+msgstr "Nome da etiqueta..."
+
+#: templates/composer/compose.html
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: templates/composer/compose.html
+msgid "Notes"
+msgstr "Notas"
+
+#: templates/composer/compose.html
+msgid "Internal team notes - not visible to clients…"
+msgstr "Notas da equipe. O cliente não vê…"
+
+#: templates/composer/compose.html
+msgid "Delete"
+msgstr "Excluir"
+
+#: templates/composer/compose.html
+msgid "Saved at"
+msgstr "Salvo às"
+
+#: templates/composer/compose.html
+msgid "Not saved yet"
+msgstr "Ainda não salvo"
+
+#: templates/composer/compose.html
+msgid "Save Draft"
+msgstr "Salvar rascunho"
+
+#: templates/composer/compose.html
+msgid "Submit for Approval"
+msgstr "Enviar para aprovação"
+
+#: templates/composer/compose.html
+msgid "For Approval"
+msgstr "Para aprovação"
+
+#: templates/composer/compose.html
+msgid "Resubmit"
+msgstr "Reenviar"
+
+#: templates/composer/compose.html
+msgid "Next available"
+msgstr "Próximo horário livre"
+
+#: templates/composer/compose.html
+msgid "Add to Queue"
+msgstr "Pôr na fila"
+
+#: templates/composer/compose.html
+msgid "Next Available"
+msgstr "Próximo horário livre"
+
+#: templates/composer/compose.html
+msgid "Place in next available slot"
+msgstr "Entra no próximo horário livre da fila"
+
+#: templates/composer/compose.html
+msgid "Prioritise"
+msgstr "Priorizar"
+
+#: templates/composer/compose.html
+msgid "Add to top of queue"
+msgstr "Entra no topo da fila"
+
+#: templates/composer/compose.html
+msgid "Now"
+msgstr "Agora"
+
+#: templates/composer/compose.html
+msgid "Publish Now"
+msgstr "Publicar agora"
+
+#: templates/composer/compose.html
+msgid "Publish immediately"
+msgstr "Publica na hora"
+
+#: templates/composer/compose.html
+msgid "Schedule"
+msgstr "Agendar"
+
+#: templates/composer/compose.html
+msgid "Schedule Post"
+msgstr "Agendar post"
+
+#: templates/composer/compose.html
+msgid "Set Date and Time"
+msgstr "Escolher data e hora"
+
+#: templates/composer/compose.html
+msgid "Choose a specific time"
+msgstr "Escolha um horário"
+
+#: templates/composer/compose.html
+msgid "Date"
+msgstr "Data"
+
+#: templates/composer/compose.html
+msgid "Time"
+msgstr "Hora"
+
+#: templates/composer/compose.html
+msgid "Timezone: %(timezone)s"
+msgstr "Fuso horário: %(timezone)s"
+
+#: templates/composer/compose.html
+msgid "Saving as a draft keeps this as a <span class=\"font-medium text-stone-500\">proposed</span> time. Use <span class=\"font-medium text-stone-500\">Set Schedule</span> to publish at this time."
+msgstr "Salvar como rascunho guarda este horário como <span class=\"font-medium text-stone-500\">sugestão</span>. Use <span class=\"font-medium text-stone-500\">Confirmar agendamento</span> para publicar nesse horário."
+
+#: templates/composer/compose.html
+msgid "Set Schedule"
+msgstr "Confirmar agendamento"
+
+#: templates/composer/compose.html
+msgid "Awaiting internal review"
+msgstr "Esperando revisão da equipe"
+
+#: templates/composer/compose.html
+msgid "Awaiting client approval"
+msgstr "Esperando aprovação do cliente"
+
+#: templates/composer/compose.html
+msgid "Changes requested - edit and resubmit"
+msgstr "Ajuste pedido. Edite e reenvie"
+
+#: templates/composer/compose.html
+msgid "Rejected - edit and resubmit or delete"
+msgstr "Recusado. Edite e reenvie, ou exclua"
+
+#: templates/composer/compose.html
+msgid "Approved - saving changes sends it back for re-approval"
+msgstr "Aprovado. Se salvar mudanças, volta para aprovação"
+
+#: templates/composer/compose.html
+msgid "On hold - a client paused this; resume it from the approvals queue"
+msgstr "Pausado pelo cliente. Retome pela fila de aprovações"
+
+#: templates/composer/compose.html
+msgid "Reviewer"
+msgstr "Revisor"
+
+#: templates/composer/compose.html
+msgid "rejected"
+msgstr "recusou"
+
+#: templates/composer/compose.html
+msgid "requested changes"
+msgstr "pediu ajuste"
+
+#: templates/composer/compose.html
+msgid "%(time)s ago"
+msgstr "há %(time)s"
+
+#: templates/composer/compose.html
+msgid "Approve"
+msgstr "Aprovar"
+
+#: templates/composer/compose.html
+msgid "Request Changes"
+msgstr "Pedir ajuste"
+
+#: templates/composer/compose.html
+msgid "What needs to change?"
+msgstr "O que precisa mudar?"
+
+#: templates/composer/compose.html
+msgid "Submit"
+msgstr "Enviar"
+
+#: templates/composer/compose.html
+msgid "Approval History"
+msgstr "Histórico de aprovação"
+
+#: templates/composer/compose.html
+msgid "Comments"
+msgstr "Comentários"
+
+#: templates/composer/compose.html
+msgid "platform"
+msgstr "conta"
+
+#: templates/composer/compose.html
+msgid "platforms"
+msgstr "contas"
+
+#: templates/composer/compose.html
+msgid "Select Thumbnail"
+msgstr "Escolher miniatura"
+
+#: templates/composer/compose.html
+msgid "Free high-resolution photos"
+msgstr "Fotos grátis em alta resolução"
+
+#: templates/composer/compose.html
+msgid "add one or many"
+msgstr "adicione uma ou várias"
+
+#: templates/composer/compose.html
+msgid "Search free high-resolution photos…"
+msgstr "Busque fotos grátis em alta resolução…"
+
+#: templates/composer/compose.html
+msgid "Search"
+msgstr "Buscar"
+
+#: templates/composer/compose.html
+msgid "No results. Try another search."
+msgstr "Nada encontrado. Tente outra busca."
+
+#: templates/composer/compose.html
+msgid "photo selected"
+msgstr "foto escolhida"
+
+#: templates/composer/compose.html
+msgid "photos selected"
+msgstr "fotos escolhidas"
+
+#: templates/composer/compose.html
+msgid "Select photos to add"
+msgstr "Escolha fotos para adicionar"
+
+#: templates/composer/compose.html
+msgid "Adding…"
+msgstr "Adicionando…"
+
+#: templates/composer/compose.html
+msgid "Add"
+msgstr "Adicionar"
+
+#: templates/composer/compose.html
+msgid "images"
+msgstr "imagens"
+
+#: templates/composer/compose.html
+msgid "Add images"
+msgstr "Adicionar imagens"
+
+#: templates/composer/compose.html
+msgid "Choose thumbnail from video"
+msgstr "Escolher miniatura do vídeo"
+
+#: templates/composer/compose.html
+msgid "Scrub to the frame you want, then grab it"
+msgstr "Vá até o quadro que você quer e capture"
+
+#: templates/composer/compose.html
+msgid "Frame at"
+msgstr "Quadro em"
+
+#: templates/composer/compose.html
+msgid "Saving…"
+msgstr "Salvando…"
+
+#: templates/composer/compose.html
+msgid "Use this frame"
+msgstr "Usar este quadro"
+
+#: templates/composer/compose.html
+msgid "Post saved"
+msgstr "Post salvo"
+
+#: templates/composer/compose.html
+msgid "Delete post?"
+msgstr "Excluir post?"
+
+#: templates/composer/compose.html
+msgid "This action cannot be undone. The post and all associated data will be permanently removed."
+msgstr "Não dá para desfazer. O post e tudo que está ligado a ele vão ser apagados de vez."
+
+#: templates/composer/compose.html
+msgid "Deleting..."
+msgstr "Excluindo..."
+
+#: templates/composer/compose.html
+msgid "Caption / Description"
+msgstr "Legenda / Descrição"
+
+#: templates/composer/compose.html
+msgid "Thumbnail must be an image (JPG or PNG)."
+msgstr "A miniatura precisa ser uma imagem (JPG ou PNG)."
+
+#: templates/composer/compose.html
+msgid "Thumbnail upload failed."
+msgstr "O envio da miniatura falhou."
+
+#: templates/composer/compose.html
+msgid "Unsplash search failed."
+msgstr "A busca no Unsplash falhou."
+
+#: templates/composer/compose.html
+msgid "Unsplash search failed. Try again."
+msgstr "A busca no Unsplash falhou. Tente de novo."
+
+#: templates/composer/compose.html
+msgid "You cannot mix images and video in one post."
+msgstr "Não dá para misturar imagem e vídeo no mesmo post."
+
+#: templates/composer/compose.html
+msgid "Import failed. Try again."
+msgstr "A importação falhou. Tente de novo."
+
+#: templates/composer/compose.html
+msgid "Frame previews unavailable for this video — use the scrubber instead."
+msgstr "Não deu para mostrar os quadros deste vídeo. Use a barra de tempo."
+
+#: templates/composer/compose.html
+msgid "Could not load video frames."
+msgstr "Não deu para carregar os quadros do vídeo."
+
+#: templates/composer/compose.html
+msgid "Video is still loading — try again in a moment."
+msgstr "O vídeo ainda está carregando. Tente de novo daqui a pouco."
+
+#: templates/composer/compose.html
+msgid "Could not capture this frame."
+msgstr "Não deu para capturar este quadro."
+
+#: templates/composer/compose.html
+msgid "Cannot capture frames from this video (cross-origin storage). Upload a thumbnail instead."
+msgstr "Não dá para capturar quadros deste vídeo (arquivo guardado em outro domínio). Envie uma miniatura."
+
+#: templates/composer/compose.html
+msgid "Something went wrong. Please try again."
+msgstr "Algo deu errado. Tente de novo."
+
+#: templates/composer/compose.html
+msgid "Only one video file can be uploaded at a time."
+msgstr "Envie um vídeo por vez."
+
+#: templates/composer/compose.html
+msgid "You cannot mix images and video. Please upload either images or a single video."
+msgstr "Não dá para misturar imagem e vídeo. Envie só imagens ou um único vídeo."
+
+#: templates/composer/compose.html
+msgid "Retry"
+msgstr "Tentar de novo"
+
+#: templates/composer/compose.html
+msgid "Please select both a date and time."
+msgstr "Escolha a data e a hora."
+
+#: templates/composer/compose.html
+msgid "Scheduled time must be in the future."
+msgstr "O horário agendado precisa ser no futuro."
+
+#: templates/composer/compose.html
+msgid "Set date and time"
+msgstr "Data e hora definidas"

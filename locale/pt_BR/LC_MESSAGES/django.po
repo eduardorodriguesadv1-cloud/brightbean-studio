@@ -1,0 +1,4539 @@
+# Fragmento portal (client_portal, notifications, members, onboarding).
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "What changes would you like?"
+msgstr "Qual ajuste você quer?"
+
+msgid "Why are you rejecting this?"
+msgstr "Por que você está recusando?"
+
+msgid ""
+"Why put this on hold? The team is notified, and nothing publishes while held."
+msgstr ""
+"Por que segurar este post? A equipe é avisada e nada é publicado enquanto "
+"ele estiver em espera."
+
+msgid "e.g. Legal wants to double-check the figures…"
+msgstr "Ex.: quero conferir os números antes"
+
+msgid "Add a note…"
+msgstr "Escreva um recado…"
+
+msgctxt "client portal date"
+msgid "Proposed"
+msgstr "Sugerido para"
+
+msgid "M j, Y"
+msgstr "j M Y"
+
+msgid "by %(autor)s · %(ws)s"
+msgstr "por %(autor)s · %(ws)s"
+
+msgid "Unknown"
+msgstr "Desconhecido"
+
+msgid "From the team"
+msgstr "Recado da equipe"
+
+msgid "Team"
+msgstr "Equipe"
+
+msgid "Approve"
+msgstr "Aprovar"
+
+msgid "Request changes"
+msgstr "Pedir ajuste"
+
+msgid "Reject"
+msgstr "Recusar"
+
+msgid "On hold — the team has been notified."
+msgstr "Em espera. A equipe já foi avisada."
+
+msgid "You approved this. Scheduled to publish"
+msgstr "Você aprovou. O post já está agendado"
+
+msgid "Put on hold"
+msgstr "Segurar post"
+
+msgid "Submit feedback"
+msgstr "Enviar pedido"
+
+msgid "Reject post"
+msgstr "Recusar post"
+
+msgid "Request hold"
+msgstr "Confirmar espera"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Activity - %(ws)s"
+msgstr "Atividade - %(ws)s"
+
+msgid "Your Activity"
+msgstr "Sua atividade"
+
+msgid "Your review history and actions"
+msgstr "Tudo o que você já revisou"
+
+msgid "%(tempo)s ago"
+msgstr "há %(tempo)s"
+
+msgid "No activity yet"
+msgstr "Nada por aqui ainda"
+
+msgid "Your review actions will be logged here"
+msgstr "O que você aprovar, recusar ou pedir ajuste aparece aqui"
+
+msgid "Approve Posts - %(ws)s"
+msgstr "Aprovar posts - %(ws)s"
+
+msgid "Posts for your review"
+msgstr "Posts para você revisar"
+
+msgid "Approve or request changes before anything goes live."
+msgstr "Aprove ou peça ajuste antes de qualquer post ir ao ar."
+
+msgid "Needs your approval"
+msgstr "Esperando sua aprovação"
+
+msgid "Approved & scheduled"
+msgstr "Aprovados e agendados"
+
+msgid "All caught up"
+msgstr "Tudo em dia"
+
+msgid "No posts are waiting for your review right now"
+msgstr "Nenhum post esperando sua revisão agora"
+
+msgid "Powered by BrightBean · Secure approval link"
+msgstr "Feito com BrightBean · Link seguro de aprovação"
+
+msgid "Dashboard - %(ws)s"
+msgstr "Início - %(ws)s"
+
+msgid "Welcome back"
+msgstr "Olá de novo"
+
+msgid "Here's what's happening with %(ws)s"
+msgstr "Veja como andam os posts de %(ws)s"
+
+msgid "Posts awaiting your review"
+msgstr "Posts esperando sua revisão"
+
+msgid "Recently published"
+msgstr "Publicados há pouco"
+
+msgid "Recent actions"
+msgstr "Suas últimas ações"
+
+msgid "You have %(n)s post waiting for review"
+msgid_plural "You have %(n)s posts waiting for review"
+msgstr[0] "Você tem %(n)s post esperando revisão"
+msgstr[1] "Você tem %(n)s posts esperando revisão"
+
+msgid "Review and approve content before it's published"
+msgstr "Revise e aprove antes de publicar"
+
+msgid "Review Now"
+msgstr "Revisar agora"
+
+msgid "Sign in to %(ws)s"
+msgstr "Entrar em %(ws)s"
+
+msgid "Continue to review and approve scheduled posts for %(ws)s."
+msgstr "Continue para revisar e aprovar os posts agendados de %(ws)s."
+
+msgid "Continue to portal"
+msgstr "Abrir o portal"
+
+msgid "Link Expired"
+msgstr "Link expirado"
+
+msgid "This link has expired"
+msgstr "Este link expirou"
+
+msgid ""
+"Magic links are valid for 30 days. Please contact your account manager to "
+"receive a new link."
+msgstr "O link de acesso vale por 30 dias. Peça um novo à agência."
+
+msgid "Need a new link?"
+msgstr "Precisa de um link novo?"
+
+msgid ""
+"Ask your team to send you a fresh access link from the workspace settings."
+msgstr "A agência manda um link novo em poucos cliques."
+
+msgid "Client Portal"
+msgstr "Portal do cliente"
+
+msgid "Home"
+msgstr "Início"
+
+msgid "Approvals"
+msgstr "Aprovações"
+
+msgid "Activity"
+msgstr "Atividade"
+
+msgid "Log out"
+msgstr "Sair"
+
+msgctxt "portal nav"
+msgid "Published"
+msgstr "Publicados"
+
+msgid "Published Content - %(ws)s"
+msgstr "Posts publicados - %(ws)s"
+
+msgid "Published Content"
+msgstr "Posts publicados"
+
+msgid "Posts that have been published to your social channels"
+msgstr "Posts que já saíram nas suas redes"
+
+msgid "No published posts yet"
+msgstr "Nenhum post publicado ainda"
+
+msgid "Published content will appear here"
+msgstr "Os posts publicados aparecem aqui"
+
+msgid "Reports - %(ws)s"
+msgstr "Relatórios - %(ws)s"
+
+msgid "Reports"
+msgstr "Relatórios"
+
+msgid "Performance reports shared with you"
+msgstr "Relatórios de resultado que a agência mandou para você"
+
+msgid "Reports coming soon"
+msgstr "Relatórios em breve"
+
+msgid ""
+"Your team will be able to share performance reports with you here. Check "
+"back soon!"
+msgstr "Em breve a agência vai mandar os relatórios de resultado por aqui."
+
+msgid "Hi %(nome)s,"
+msgstr "Olá, %(nome)s,"
+
+msgid ""
+"%(autor)s has shared content for your review. Click below to access your "
+"portal and approve or provide feedback on scheduled posts."
+msgstr ""
+"%(autor)s mandou posts para você revisar. Clique no botão abaixo para abrir "
+"o portal e aprovar ou pedir ajuste nos posts agendados."
+
+msgid "Review Posts"
+msgstr "Revisar posts"
+
+msgid ""
+"This link is valid for 30 days. If it expires, ask your account manager for "
+"a new one."
+msgstr "Este link vale por 30 dias. Se expirar, peça um novo à agência."
+
+msgid "You're receiving this because you're a client of %(ws)s."
+msgstr "Você recebeu este e-mail porque tem acesso ao portal de %(ws)s."
+
+msgid "%(autor)s has shared content for your review in %(ws)s."
+msgstr "%(autor)s mandou posts de %(ws)s para você revisar."
+
+msgid ""
+"Click the link below to access your portal and approve or provide feedback "
+"on scheduled posts:"
+msgstr ""
+"Abra o link abaixo para entrar no portal e aprovar ou pedir ajuste nos posts "
+"agendados:"
+
+msgid "Client Portal - %(ws)s - Brightbean"
+msgstr "Portal do cliente - %(ws)s - Brightbean"
+
+msgid "Invite external clients to review and approve posts."
+msgstr "Convide clientes de fora para revisar e aprovar posts."
+
+msgid "Invite Client"
+msgstr "Convidar cliente"
+
+msgid "Clients (%(total)s)"
+msgstr "Clientes (%(total)s)"
+
+msgid "No clients yet"
+msgstr "Nenhum cliente ainda"
+
+msgid ""
+"Invite a client to give them portal access for reviewing and approving posts."
+msgstr "Convide um cliente para ele entrar no portal e aprovar os posts."
+
+msgid "Link active"
+msgstr "Link ativo"
+
+msgid "No link sent"
+msgstr "Link não enviado"
+
+msgid "Resend Link"
+msgstr "Reenviar link"
+
+msgid "Send Portal Link"
+msgstr "Enviar link do portal"
+
+msgid ""
+"Remove %(nome)s from this workspace? Their portal access will be revoked."
+msgstr "Remover %(nome)s deste escritório? O acesso ao portal será cortado."
+
+msgid "Remove"
+msgstr "Remover"
+
+msgid "Email Address"
+msgstr "E-mail"
+
+msgid "client@example.com"
+msgstr "cliente@escritorio.com.br"
+
+msgid ""
+"The client will receive an invitation email to create an account. Once "
+"accepted, they will have <strong>Client</strong> access to this workspace, "
+"allowing them to review and approve posts via the Client Portal."
+msgstr ""
+"O cliente recebe um e-mail de convite para criar a conta. Depois de aceitar, "
+"ele entra como <strong>Cliente</strong> neste escritório e pode revisar e "
+"aprovar posts pelo portal do cliente."
+
+msgid "Send Invitation"
+msgstr "Enviar convite"
+
+msgid "Pending Invitations"
+msgstr "Convites pendentes"
+
+msgid "Invited by %(quem)s · Expires %(prazo)s from now"
+msgstr "Convite de %(quem)s · Expira em %(prazo)s"
+
+msgid "Client"
+msgstr "Cliente"
+
+msgid "Resend"
+msgstr "Reenviar"
+
+msgid "Revoke invitation to %(email)s?"
+msgstr "Cancelar o convite de %(email)s?"
+
+msgid "Revoke"
+msgstr "Cancelar convite"
+
+msgid "N j, Y"
+msgstr "j M Y"
+
+msgid "%(n)s item"
+msgid_plural "%(n)s items"
+msgstr[0] "%(n)s item"
+msgstr[1] "%(n)s itens"
+
+msgid "and %(resto)s more."
+msgstr "e mais %(resto)s."
+
+msgid "View All Notifications"
+msgstr "Ver todas as notificações"
+
+msgid "You received this because of your notification settings."
+msgstr ""
+"Você recebeu este e-mail por causa das suas preferências de notificação."
+
+msgid "Manage preferences"
+msgstr "Mudar preferências"
+
+msgid "Manage preferences:"
+msgstr "Mudar preferências:"
+
+msgid "View all:"
+msgstr "Ver todas:"
+
+msgid "View Details"
+msgstr "Ver detalhes"
+
+msgid "View details:"
+msgstr "Ver detalhes:"
+
+msgid "Notifications"
+msgstr "Notificações"
+
+msgid "%(n)s notification total"
+msgid_plural "%(n)s notifications total"
+msgstr[0] "%(n)s notificação no total"
+msgstr[1] "%(n)s notificações no total"
+
+msgid "Preferences"
+msgstr "Preferências"
+
+msgid "Mark all notifications as read?"
+msgstr "Marcar todas as notificações como lidas?"
+
+msgid "Mark all read"
+msgstr "Marcar todas como lidas"
+
+msgid "Type"
+msgstr "Tipo"
+
+msgid "Status"
+msgstr "Situação"
+
+msgid "All types"
+msgstr "Todos os tipos"
+
+msgctxt "notifications filter"
+msgid "All"
+msgstr "Todas"
+
+msgctxt "notifications filter"
+msgid "Unread"
+msgstr "Não lidas"
+
+msgctxt "notifications filter"
+msgid "Read"
+msgstr "Lidas"
+
+msgid "Clear filters"
+msgstr "Limpar filtros"
+
+msgid "Notification Preferences"
+msgstr "Preferências de notificação"
+
+msgid "Choose which notifications you receive and how."
+msgstr "Escolha quais notificações receber e por onde."
+
+msgid "Event Channels"
+msgstr "Onde receber cada aviso"
+
+msgid "Toggle delivery channels for each event type."
+msgstr "Ligue ou desligue cada forma de aviso para cada tipo de evento."
+
+msgid "Event"
+msgstr "Evento"
+
+msgid "Quiet Hours & Digest"
+msgstr "Horário de silêncio e resumo"
+
+msgid "Suppress non-critical notifications during specific hours."
+msgstr "Segure as notificações que não são urgentes em certos horários."
+
+msgid "Enable quiet hours"
+msgstr "Ligar horário de silêncio"
+
+msgid "Non-critical notifications are held until quiet hours end."
+msgstr ""
+"As notificações que não são urgentes ficam guardadas até o horário de "
+"silêncio acabar."
+
+msgid "Start time"
+msgstr "Início"
+
+msgid "End time"
+msgstr "Fim"
+
+msgid "Timezone"
+msgstr "Fuso horário"
+
+msgid "e.g. America/New_York"
+msgstr "Ex.: America/Recife"
+
+msgid "IANA timezone identifier. Leave as UTC if unsure."
+msgstr "Fuso no padrão IANA. Na dúvida, deixe UTC."
+
+msgid "Daily digest"
+msgstr "Resumo diário"
+
+msgid ""
+"Batch email notifications into a single daily summary instead of individual "
+"emails."
+msgstr ""
+"Junte os e-mails de notificação num resumo só por dia, em vez de um e-mail "
+"para cada."
+
+msgid "Save Preferences"
+msgstr "Salvar preferências"
+
+msgid "Unsubscribe"
+msgstr "Parar de receber"
+
+msgid "Stop these emails?"
+msgstr "Parar estes e-mails?"
+
+msgid ""
+"You'll no longer receive <strong>%(label)s</strong> emails. You'll still see "
+"them in the app, and you can turn them back on any time under Notification "
+"preferences."
+msgstr ""
+"Você não vai mais receber e-mails de <strong>%(label)s</strong>. Eles "
+"continuam aparecendo no app, e você pode ligar de novo quando quiser em "
+"Preferências de notificação."
+
+msgid "Unsubscribed"
+msgstr "E-mails desligados"
+
+msgid "Done"
+msgstr "Pronto"
+
+msgid ""
+"You'll no longer receive <strong>%(label)s</strong> emails. They'll still "
+"appear in the app, and you can turn them back on under Notification "
+"preferences."
+msgstr ""
+"Você não vai mais receber e-mails de <strong>%(label)s</strong>. Eles "
+"continuam aparecendo no app, e você pode ligar de novo em Preferências de "
+"notificação."
+
+msgid "No notifications yet"
+msgstr "Nenhuma notificação ainda"
+
+msgid "View all notifications"
+msgstr "Ver todas as notificações"
+
+msgid "Mark read"
+msgstr "Marcar como lida"
+
+msgid "%(n)s notification"
+msgid_plural "%(n)s notifications"
+msgstr[0] "%(n)s notificação"
+msgstr[1] "%(n)s notificações"
+
+msgid "Prev"
+msgstr "Anterior"
+
+msgid "Next"
+msgstr "Próxima"
+
+msgid "Page %(page)s"
+msgstr "Página %(page)s"
+
+msgid "No notifications"
+msgstr "Nenhuma notificação"
+
+msgid "No notifications match your filters. Try adjusting them."
+msgstr "Nenhuma notificação com esses filtros. Tente mudar."
+
+msgid "When things happen in your workspaces, you'll see them here."
+msgstr "O que acontecer nos seus escritórios aparece aqui."
+
+msgid "Join %(org)s - Brightbean"
+msgstr "Entrar em %(org)s - Brightbean"
+
+msgid "Join %(org)s"
+msgstr "Entrar em %(org)s"
+
+msgid "%(quem)s invited you to join their team on Brightbean."
+msgstr "%(quem)s convidou você para a equipe no Brightbean."
+
+msgid "Organization"
+msgstr "Organização"
+
+msgid "Role"
+msgstr "Função"
+
+msgid "Workspaces"
+msgstr "Escritórios"
+
+msgid "Sign Up to Join"
+msgstr "Criar conta e entrar"
+
+msgid "or"
+msgstr "ou"
+
+msgid "Log In to Join"
+msgstr "Já tenho conta, entrar"
+
+msgid "Invitation Expired - Brightbean"
+msgstr "Convite expirado - Brightbean"
+
+msgid "Invitation Expired"
+msgstr "Convite expirado"
+
+msgid ""
+"This invitation link is no longer valid. It may have expired or already been "
+"used. Please contact your organization admin to request a new invitation."
+msgstr ""
+"Este link de convite não vale mais. Ele pode ter expirado ou já ter sido "
+"usado. Peça um convite novo para quem administra a sua organização."
+
+msgid "Go to Brightbean"
+msgstr "Ir para o Brightbean"
+
+msgid "Team Members - Settings - Brightbean"
+msgstr "Equipe - Configurações - Brightbean"
+
+msgid "Team Members"
+msgstr "Equipe"
+
+msgid "Invite Team Member"
+msgstr "Convidar para a equipe"
+
+msgid "Members (%(total)s)"
+msgstr "Membros (%(total)s)"
+
+msgid "No team members yet."
+msgstr "Ninguém na equipe ainda."
+
+msgid "No pending invitations."
+msgstr "Nenhum convite pendente."
+
+msgid "Join %(org_name)s on Brightbean"
+msgstr "Entre em %(org_name)s no Brightbean"
+
+msgid "Hi there,"
+msgstr "Olá,"
+
+msgid ""
+"%(quem)s has invited you to join <strong>%(org_name)s</strong> as a team "
+"member. Click the button below to accept the invitation and get started."
+msgstr ""
+"%(quem)s convidou você para a equipe de <strong>%(org_name)s</strong>. "
+"Clique no botão abaixo para aceitar o convite e começar."
+
+msgid "Accept Invitation"
+msgstr "Aceitar convite"
+
+msgid ""
+"This invitation expires in 7 days. If it expires, ask your team admin for a "
+"new one."
+msgstr ""
+"Este convite vale por 7 dias. Se expirar, peça um novo para quem administra "
+"a equipe."
+
+msgid ""
+"You're receiving this because someone invited you to %(org_name)s on "
+"Brightbean."
+msgstr ""
+"Você recebeu este e-mail porque alguém convidou você para %(org_name)s no "
+"Brightbean."
+
+msgid ""
+"%(quem)s has invited you to join %(org_name)s as a team member on Brightbean."
+msgstr "%(quem)s convidou você para a equipe de %(org_name)s no Brightbean."
+
+msgid "Accept the invitation by visiting the link below:"
+msgstr "Para aceitar o convite, abra o link abaixo:"
+
+msgid "Admin"
+msgstr "Administrador"
+
+msgid "Member"
+msgstr "Membro"
+
+msgid "colleague@example.com"
+msgstr "colega@agencia.com.br"
+
+msgid "Organization Role"
+msgstr "Função na organização"
+
+msgid "Assign to Workspaces"
+msgstr "Escritórios"
+
+msgid "Select workspaces and roles for this team member."
+msgstr "Escolha os escritórios e a função dessa pessoa em cada um."
+
+msgid ""
+"Tip: For external clients who only need portal access, use the Client Portal "
+"invite from workspace settings instead."
+msgstr ""
+"Dica: cliente que só precisa aprovar posts entra pelo convite do portal do "
+"cliente, nas configurações do escritório."
+
+msgid "you"
+msgstr "você"
+
+msgid "Owner"
+msgstr "Dono"
+
+msgid "Save"
+msgstr "Salvar"
+
+msgid "Manage Workspaces"
+msgstr "Escolher escritórios"
+
+msgid ""
+"Remove %(nome)s from the organization? This will also remove them from all "
+"workspaces."
+msgstr ""
+"Remover %(nome)s da organização? A pessoa sai também de todos os escritórios."
+
+msgid "Remove from Organization"
+msgstr "Remover da organização"
+
+msgid "Workspaces - %(nome)s"
+msgstr "Escritórios - %(nome)s"
+
+msgid "Loading..."
+msgstr "Carregando..."
+
+msgid "No workspaces available."
+msgstr "Nenhum escritório disponível."
+
+msgid "Save Assignments"
+msgstr "Salvar escritórios"
+
+msgid "This link has been revoked"
+msgstr "Este link foi cancelado"
+
+msgid ""
+"Please contact <strong style=\"color: var(--text-primary);\">%(org_name)s</"
+"strong> to request a new connection link."
+msgstr ""
+"Fale com <strong style=\"color: var(--text-primary);\">%(org_name)s</strong> "
+"e peça um link de conexão novo."
+
+msgid "Please contact your agency to request a new connection link."
+msgstr "Fale com a agência e peça um link de conexão novo."
+
+msgid ""
+"Connection links are time-limited for security. Your agency can generate a "
+"new one at any time."
+msgstr ""
+"Por segurança, o link de conexão tem prazo. A agência pode gerar um novo "
+"quando quiser."
+
+msgid "Pages & Groups"
+msgstr "Páginas e grupos"
+
+msgid "Business & Creator"
+msgstr "Empresa e criador"
+
+msgid "Personal profile"
+msgstr "Perfil pessoal"
+
+msgid "Company pages"
+msgstr "Páginas de empresa"
+
+msgid "Video content"
+msgstr "Vídeos"
+
+msgid "Videos & Shorts"
+msgstr "Vídeos e Shorts"
+
+msgid "Pins & Boards"
+msgstr "Pins e pastas"
+
+msgid "Text & Media"
+msgstr "Texto e mídia"
+
+msgid "AT Protocol"
+msgstr "Protocolo AT"
+
+msgid "Local posts"
+msgstr "Posts locais"
+
+msgid "Federated social"
+msgstr "Rede social federada"
+
+msgid "Connect your accounts - %(org)s"
+msgstr "Conecte suas contas - %(org)s"
+
+msgid "Connect your social accounts"
+msgstr "Conecte as contas das suas redes sociais"
+
+msgid ""
+"to <strong style=\"color: var(--text-primary); font-weight: 600;\">%(ws)s</"
+"strong> on %(org)s"
+msgstr ""
+"em <strong style=\"color: var(--text-primary); font-weight: 600;\">%(ws)s</"
+"strong>, com %(org)s"
+
+msgctxt "social account"
+msgid "Connected"
+msgstr "Conectada"
+
+msgid "Connect"
+msgstr "Conectar"
+
+msgid "Connect Bluesky"
+msgstr "Conectar Bluesky"
+
+msgid "Handle"
+msgstr "Usuário"
+
+msgid "App Password"
+msgstr "Senha de app"
+
+msgid "Generate at Settings &rarr; App Passwords on Bluesky"
+msgstr "Crie em Configurações &rarr; Senhas de app, no Bluesky"
+
+msgid "Connect Mastodon"
+msgstr "Conectar Mastodon"
+
+msgid "Instance URL"
+msgstr "Endereço da instância"
+
+msgid "%(n)s account connected"
+msgid_plural "%(n)s accounts connected"
+msgstr[0] "%(n)s conta conectada"
+msgstr[1] "%(n)s contas conectadas"
+
+msgid "Done &mdash; Notify %(org)s"
+msgstr "Pronto, avisar %(org)s"
+
+msgid ""
+"Need help? Contact <strong style=\"color: var(--text-tertiary);\">%(org)s</"
+"strong>"
+msgstr ""
+"Precisa de ajuda? Fale com <strong style=\"color: var(--text-tertiary);\">%"
+"(org)s</strong>"
+
+msgid "This link expires %(data)s"
+msgstr "Este link vale até %(data)s"
+
+msgid "Accounts Connected - %(org)s"
+msgstr "Contas conectadas - %(org)s"
+
+msgid "All done!"
+msgstr "Pronto!"
+
+msgid ""
+"%(n)s account connected to <strong style=\"color: var(--text-primary);\">%"
+"(ws)s</strong>."
+msgid_plural ""
+"%(n)s accounts connected to <strong style=\"color: var(--text-primary);\">%"
+"(ws)s</strong>."
+msgstr[0] ""
+"%(n)s conta conectada a <strong style=\"color: var(--text-primary);\">%"
+"(ws)s</strong>."
+msgstr[1] ""
+"%(n)s contas conectadas a <strong style=\"color: var(--text-primary);\">%"
+"(ws)s</strong>."
+
+msgid ""
+"Your accounts have been connected to <strong style=\"color: var(--text-"
+"primary);\">%(ws)s</strong>."
+msgstr ""
+"Suas contas foram conectadas a <strong style=\"color: var(--text-primary);"
+"\">%(ws)s</strong>."
+
+msgid ""
+"<strong style=\"color: var(--text-secondary);\">%(org)s</strong> has been "
+"notified and will take it from here."
+msgstr ""
+"<strong style=\"color: var(--text-secondary);\">%(org)s</strong> já recebeu "
+"o aviso e cuida do resto."
+
+msgid "You can close this page. Your agency team will be in touch soon."
+msgstr "Pode fechar esta página. A agência fala com você em breve."
+
+msgid ""
+"%(org_name)s has invited you to connect your accounts to <strong "
+"style=\"color: #1C1917;\">%(workspace_name)s</strong>."
+msgstr ""
+"%(org_name)s convidou você para conectar suas contas a <strong "
+"style=\"color: #1C1917;\">%(workspace_name)s</strong>."
+
+msgid "Connect Accounts"
+msgstr "Conectar contas"
+
+msgid "What to expect:"
+msgstr "Como funciona:"
+
+msgid "You'll see a list of platforms to connect."
+msgstr "Você vai ver a lista de redes para conectar."
+
+msgid "Click \"Connect\" on each one you'd like to link."
+msgstr "Clique em \"Conectar\" em cada rede que quiser ligar."
+
+msgid "Click \"Done\" when finished to notify your team."
+msgstr "Quando terminar, clique em \"Pronto\" para avisar a agência."
+
+msgid "This link expires %(data)s."
+msgstr "Este link vale até %(data)s."
+
+msgid "Sent by %(org_name)s"
+msgstr "Enviado por %(org_name)s"
+
+msgid "Hi,"
+msgstr "Olá,"
+
+msgid ""
+"%(org_name)s has invited you to connect your social media accounts to %"
+"(workspace_name)s."
+msgstr ""
+"%(org_name)s convidou você para conectar as contas das suas redes sociais a %"
+"(workspace_name)s."
+
+msgid "Click the link below to get started:"
+msgstr "Abra o link abaixo para começar:"
+
+msgid "This link will expire on %(data)s."
+msgstr "Este link vale até %(data)s."
+
+msgid "You'll see a list of social media platforms to connect."
+msgstr "Você vai ver a lista de redes sociais para conectar."
+
+msgid "Click \"Connect\" on each platform you'd like to link."
+msgstr "Clique em \"Conectar\" em cada rede que quiser ligar."
+
+msgid "After connecting, click \"Done\" to notify your team."
+msgstr "Depois de conectar, clique em \"Pronto\" para avisar a agência."
+
+msgid "If you have any questions, please contact %(org_name)s directly."
+msgstr "Se tiver dúvida, fale direto com %(org_name)s."
+
+msgid "Get started"
+msgstr "Primeiros passos"
+
+msgid "%(feito)s of %(total)s complete"
+msgstr "%(feito)s de %(total)s feitos"
+
+msgid "Minimize"
+msgstr "Minimizar"
+
+msgid "Dismiss checklist"
+msgstr "Fechar lista"
+
+msgid "Connection link created"
+msgstr "Link de conexão criado"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Copied!"
+msgstr "Copiado!"
+
+msgid ""
+"Expires %(data)s. Share this link with your client so they can connect their "
+"social accounts."
+msgstr ""
+"Vale até %(data)s. Mande este link para o cliente conectar as contas das "
+"redes sociais."
+
+msgctxt "time of day"
+msgid "at"
+msgstr "às"
+
+msgid "g:i A"
+msgstr "H:i"
+
+#: templates/client_portal/_client_card.html
+msgid "Waiting for you"
+msgstr "Esperando você"
+
+#: templates/client_portal/approval_queue.html
+msgid "Secure approval link"
+msgstr "Link seguro de aprovação"
+
+msgid "Publish"
+msgstr "Publicar"
+
+msgid "List"
+msgstr "Lista"
+
+msgid "Calendar"
+msgstr "Calendário"
+
+msgid "selected"
+msgstr "selecionado(s)"
+
+msgid "Delete posts?"
+msgstr "Excluir posts?"
+
+msgid "Publish now?"
+msgstr "Publicar agora?"
+
+msgid "Delete"
+msgstr "Excluir"
+
+msgid "Permanently delete {n} selected post. This can't be undone."
+msgstr "Excluir de vez {n} post selecionado. Não dá pra desfazer."
+
+msgid "Permanently delete {n} selected posts. This can't be undone."
+msgstr "Excluir de vez {n} posts selecionados. Não dá pra desfazer."
+
+msgid "Publish {n} selected post now. It goes out on its platform shortly."
+msgstr "Publicar agora {n} post selecionado. Ele sai na rede em instantes."
+
+msgid "Publish {n} selected posts now. They go out on their platforms shortly."
+msgstr ""
+"Publicar agora {n} posts selecionados. Eles saem nas redes em instantes."
+
+msgid "Draft"
+msgstr "Rascunho"
+
+msgid "Clear selection"
+msgstr "Limpar seleção"
+
+msgid "Could not complete that action."
+msgstr "Não deu pra concluir essa ação."
+
+msgid "Could not reschedule that post."
+msgstr "Não deu pra reagendar esse post."
+
+msgid "Queues"
+msgstr "Filas"
+
+msgid "Publishing Queues"
+msgstr "Filas de publicação"
+
+msgid "Auto-schedule posts into time slots by category and channel."
+msgstr "Agende posts sozinho em horários fixos, por categoria e conta."
+
+msgid "Back to Calendar"
+msgstr "Voltar ao calendário"
+
+msgid "Create Queue"
+msgstr "Criar fila"
+
+msgid "Queue Name"
+msgstr "Nome da fila"
+
+msgid "e.g., Educational - MWF 9am"
+msgstr "ex.: Educativo - seg, qua, sex 9h"
+
+msgid "Channel"
+msgstr "Conta"
+
+msgid "Select channel..."
+msgstr "Escolha a conta..."
+
+msgid "Category (optional)"
+msgstr "Categoria (opcional)"
+
+msgid "Any category"
+msgstr "Qualquer categoria"
+
+msgid "Create"
+msgstr "Criar"
+
+msgid "View"
+msgstr "Ver"
+
+msgid "Delete this queue?"
+msgstr "Excluir esta fila?"
+
+msgid "No queues yet"
+msgstr "Nenhuma fila ainda"
+
+msgid "Create a queue to auto-schedule posts into time slots."
+msgstr "Crie uma fila pra agendar posts sozinho em horários fixos."
+
+msgid "Posting Slots"
+msgstr "Horários de postagem"
+
+msgid "Posting Schedule"
+msgstr "Grade de postagem"
+
+msgid "Define recurring time slots for automatic queue scheduling"
+msgstr "Defina horários fixos pra fila agendar sozinha"
+
+msgid "Add Slot"
+msgstr "Pôr horário"
+
+msgid "No connected accounts to configure posting slots for."
+msgstr "Nenhuma conta conectada pra configurar horários."
+
+msgid "(no caption)"
+msgstr "(sem legenda)"
+
+msgid "No slot"
+msgstr "Sem horário"
+
+msgid "Remove this post from the queue? Its slot will free up."
+msgstr "Tirar este post da fila? O horário dele fica livre."
+
+msgid "Remove from queue"
+msgstr "Tirar da fila"
+
+msgid "Queue is empty"
+msgstr "Fila vazia"
+
+msgid "Add posts to this queue from the composer using \"Add to Queue\"."
+msgstr "Ponha posts nesta fila pelo editor, em \"Pôr na fila\"."
+
+msgid "Delete post?"
+msgstr "Excluir post?"
+
+msgid ""
+"This action cannot be undone. The post and all associated data will be "
+"permanently removed."
+msgstr "Não dá pra desfazer. O post e tudo ligado a ele some de vez."
+
+msgid "Deleting..."
+msgstr "Excluindo..."
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Caption"
+msgstr "Legenda"
+
+msgid "Platforms"
+msgstr "Redes"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Not scheduled"
+msgstr "Sem agendamento"
+
+msgid "No content scheduled yet"
+msgstr "Nada agendado ainda"
+
+msgid "Create your first post to see it on the calendar"
+msgstr "Crie o primeiro post pra ver ele no calendário"
+
+msgid "Create Post"
+msgstr "Criar post"
+
+msgid "Select"
+msgstr "Selecionar"
+
+msgid "Welcome"
+msgstr "Boas-vindas"
+
+msgid "Connect a channel to start posting and managing your comments"
+msgstr "Conecte uma conta pra começar a postar e cuidar dos comentários"
+
+msgid "Connect a Channel"
+msgstr "Conectar conta"
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Move or open"
+msgstr "Mover ou abrir"
+
+msgctxt "open the post"
+msgid "Open"
+msgstr "Abrir"
+
+msgctxt "free time slot"
+msgid "Open"
+msgstr "Livre"
+
+#, python-format
+msgid "Schedule post for %(conta)s at %(hora)s"
+msgstr "Agendar post pra %(conta)s às %(hora)s"
+
+msgid "Scheduled in a channel slot"
+msgstr "Agendado num horário da conta"
+
+msgid "Create post"
+msgstr "Criar post"
+
+#, python-format
+msgid "+%(n)s more"
+msgstr "+%(n)s mais"
+
+msgid "Edit Event"
+msgstr "Editar evento"
+
+msgid "Add Custom Event"
+msgstr "Novo evento"
+
+msgid "Title"
+msgstr "Título"
+
+msgid "e.g., Product Launch, Campaign Start"
+msgstr "ex.: Lançamento, Início de campanha"
+
+msgid "Start Date"
+msgstr "Início"
+
+msgid "End Date"
+msgstr "Fim"
+
+msgid "Color"
+msgstr "Cor"
+
+msgid "Description (optional)"
+msgstr "Descrição (opcional)"
+
+msgid "Notes about this event..."
+msgstr "Notas sobre o evento..."
+
+msgid "Delete this event?"
+msgstr "Excluir este evento?"
+
+msgid "Delete Event"
+msgstr "Excluir evento"
+
+msgid "Save Changes"
+msgstr "Salvar"
+
+msgid "Add Event"
+msgstr "Pôr evento"
+
+msgid "Already showing today"
+msgstr "Já está mostrando hoje"
+
+msgid "Today"
+msgstr "Hoje"
+
+msgid "Month"
+msgstr "Mês"
+
+msgid "Week"
+msgstr "Semana"
+
+msgid "Day"
+msgstr "Dia"
+
+msgid "All Posts"
+msgstr "Todos os posts"
+
+msgid "Channels"
+msgstr "Contas"
+
+msgid "Tags"
+msgstr "Etiquetas"
+
+msgid "Pending Review"
+msgstr "Esperando revisão"
+
+msgid "Approved"
+msgstr "Aprovado"
+
+msgid "Scheduled"
+msgstr "Agendado"
+
+msgid "Publishing"
+msgstr "Publicando"
+
+msgid "Published"
+msgstr "Publicado"
+
+msgid "Failed"
+msgstr "Falhou"
+
+msgid "Queue"
+msgstr "Fila"
+
+msgid "Drafts"
+msgstr "Rascunhos"
+
+msgid "Sent"
+msgstr "Enviados"
+
+msgid "All Tags"
+msgstr "Todas as etiquetas"
+
+msgid "Custom"
+msgstr "Avulso"
+
+#, python-format
+msgid "%(t)s ago"
+msgstr "há %(t)s"
+
+msgid "No queued posts"
+msgstr "Nenhum post na fila"
+
+msgid "Queued posts will appear here when you queue them"
+msgstr "Os posts aparecem aqui quando você põe na fila"
+
+msgid "Media"
+msgstr "Mídia"
+
+msgid "Platform"
+msgstr "Rede"
+
+msgid "Last Updated"
+msgstr "Última edição"
+
+msgid "Proposed publishing time"
+msgstr "Horário sugerido de publicação"
+
+msgid "Proposed Publishing"
+msgstr "Sugestão de publicação"
+
+msgid "No drafts"
+msgstr "Nenhum rascunho"
+
+msgid "Draft posts will appear here as you create them"
+msgstr "Os rascunhos aparecem aqui conforme você cria"
+
+msgid "First comment failed"
+msgstr "Primeiro comentário falhou"
+
+msgid "No sent posts yet"
+msgstr "Nenhum post enviado ainda"
+
+msgid "Published posts will appear here after they go live"
+msgstr "Os posts publicados aparecem aqui depois que vão ao ar"
+
+msgid "All"
+msgstr "Todos"
+
+msgid "Pending Client"
+msgstr "Esperando cliente"
+
+msgid "Rejected"
+msgstr "Recusado"
+
+msgid "Changes Requested"
+msgstr "Ajuste pedido"
+
+msgid "Hold"
+msgstr "Em espera"
+
+msgid "No posts pending approval"
+msgstr "Nenhum post esperando aprovação"
+
+msgid "Posts submitted for review will appear here"
+msgstr "Os posts mandados pra revisão aparecem aqui"
+
+msgid "Approve all"
+msgstr "Aprovar todos"
+
+msgid "Reject all"
+msgstr "Recusar todos"
+
+msgid "Reject {n} posts"
+msgstr "Recusar {n} posts"
+
+msgid "Reject {n} post"
+msgstr "Recusar {n} post"
+
+msgid "Tell the creator why. This comment is shared with them."
+msgstr "Diga a quem criou o motivo. Esse comentário vai pra ele."
+
+msgid "Reason for rejection…"
+msgstr "Motivo da recusa…"
+
+msgid "Version changes"
+msgstr "Mudanças da versão"
+
+msgid "Loading…"
+msgstr "Carregando…"
+
+msgid "Version History"
+msgstr "Histórico de versões"
+
+msgid "Versions"
+msgstr "Versões"
+
+msgid "(initial)"
+msgstr "(inicial)"
+
+#, python-format
+msgid "by %(nome)s"
+msgstr "por %(nome)s"
+
+msgid "No version history available"
+msgstr "Sem histórico de versões"
+
+msgid "Proposed"
+msgstr "Sugerido"
+
+msgid "Hide"
+msgstr "Esconder"
+
+msgid "Details"
+msgstr "Detalhes"
+
+msgid "shared with client"
+msgstr "visível pro cliente"
+
+msgid "View changes"
+msgstr "Ver mudanças"
+
+msgid "Review"
+msgstr "Revisar"
+
+msgid "Resume"
+msgstr "Retomar"
+
+msgid "Reason for rejection (required), shared with the creator…"
+msgstr "Motivo da recusa (obrigatório), vai pra quem criou…"
+
+msgid "What needs to change? (required)…"
+msgstr "O que precisa mudar? (obrigatório)…"
+
+msgid "Send back for changes"
+msgstr "Devolver pra ajuste"
+
+msgid "A comment is required"
+msgstr "Escreva um comentário"
+
+msgid "Write a comment... Use @name to mention someone"
+msgstr "Escreva um comentário... Use @nome pra marcar alguém"
+
+msgid "Visible to Client"
+msgstr "Visível pro cliente"
+
+msgid "Internal Only"
+msgstr "Só a equipe"
+
+msgid "Comment"
+msgstr "Comentar"
+
+msgid "Internal"
+msgstr "Equipe"
+
+msgid "Attachment"
+msgstr "Anexo"
+
+msgid "No comments yet"
+msgstr "Nenhum comentário ainda"
+
+msgid "Caption Changes"
+msgstr "Mudanças na legenda"
+
+msgid "Added"
+msgstr "Incluído"
+
+msgid "Removed"
+msgstr "Removido"
+
+msgid "No caption changes"
+msgstr "Legenda sem mudança"
+
+msgid "Media Changes"
+msgstr "Mudanças na mídia"
+
+msgid "Platform Changes"
+msgstr "Mudanças nas redes"
+
+msgid "Target platforms have been modified."
+msgstr "As redes de destino mudaram."
+
+#, python-format
+msgid "%(n)s post"
+msgid_plural "%(n)s posts"
+msgstr[0] "%(n)s post"
+msgstr[1] "%(n)s posts"
+
+#, python-format
+msgid "Previous (%(n)s item)"
+msgid_plural "Previous (%(n)s items)"
+msgstr[0] "Anterior (%(n)s item)"
+msgstr[1] "Anterior (%(n)s itens)"
+
+#, python-format
+msgid "Current (%(n)s item)"
+msgid_plural "Current (%(n)s items)"
+msgstr[0] "Atual (%(n)s item)"
+msgstr[1] "Atual (%(n)s itens)"
+
+#: templates/composer/compose.html
+msgid "Edit Post"
+msgstr "Editar post"
+
+#: templates/composer/compose.html
+msgid "New Post"
+msgstr "Novo post"
+
+#: templates/composer/compose.html
+msgid "Preview"
+msgstr "Prévia"
+
+#: templates/composer/compose.html
+msgid "No accounts connected"
+msgstr "Nenhuma conta conectada"
+
+#: templates/composer/compose.html
+msgid "Publishing failed"
+msgstr "A publicação falhou"
+
+#: templates/composer/compose.html
+msgid "Open an editable draft copy to fix and re-queue"
+msgstr "Abre uma cópia em rascunho para corrigir e pôr na fila de novo"
+
+#: templates/composer/compose.html
+msgid "Clone to retry →"
+msgstr "Duplicar para tentar de novo →"
+
+#: templates/composer/compose.html
+msgid "First comment not posted"
+msgstr "Primeiro comentário não publicado"
+
+#: templates/composer/compose.html
+msgid "The first comment couldn't be added. Add it manually on the post."
+msgstr "Não deu para adicionar o primeiro comentário. Adicione direto no post."
+
+#: templates/composer/compose.html
+msgid "The post itself published successfully — only the comment failed."
+msgstr "O post foi publicado. Só o comentário falhou."
+
+#: templates/composer/compose.html
+msgid ""
+"This post is <span class=\"font-semibold\">scheduled</span>. Saving changes "
+"will affect the scheduled post."
+msgstr ""
+"Este post está <span class=\"font-semibold\">agendado</span>. Salvar "
+"mudanças altera o post agendado."
+
+#: templates/composer/compose.html
+msgid ""
+"This post is <span class=\"font-semibold\">%(status)s</span> and read-only. "
+"Use <span class=\"font-semibold\">Clone</span> to repost an editable copy."
+msgstr ""
+"Este post está <span class=\"font-semibold\">%(status)s</span> e não pode "
+"ser editado. Use <span class=\"font-semibold\">Duplicar</span> para publicar "
+"de novo uma cópia editável."
+
+#: templates/composer/compose.html
+msgid "Create an editable draft copy"
+msgstr "Cria uma cópia em rascunho para editar"
+
+#: templates/composer/compose.html
+msgid "Clone"
+msgstr "Duplicar"
+
+#: templates/composer/compose.html
+msgid "Already published on"
+msgstr "Já publicado em"
+
+#: templates/composer/compose.html
+msgid ""
+"Shared fields like the caption are used by that post too — editing them here "
+"changes its record."
+msgstr ""
+"Campos em comum, como a legenda, também são usados por esse post. Editar "
+"aqui muda o registro dele."
+
+#: templates/composer/compose.html
+msgid "Enter a title…"
+msgstr "Digite um título…"
+
+#: templates/composer/compose.html
+msgid "Save as Template"
+msgstr "Salvar como modelo"
+
+#: templates/composer/compose.html
+msgid "Template name…"
+msgstr "Nome do modelo…"
+
+#: templates/composer/compose.html
+msgid "Description (optional)…"
+msgstr "Descrição (opcional)…"
+
+#: templates/composer/compose.html
+msgid "Save Template"
+msgstr "Salvar modelo"
+
+#: templates/composer/compose.html
+msgid "Use Template"
+msgstr "Usar modelo"
+
+#: templates/composer/compose.html
+msgid "Loading templates…"
+msgstr "Carregando modelos…"
+
+#: templates/composer/compose.html
+msgid "What would you like to share?"
+msgstr "O que você quer publicar?"
+
+#: templates/composer/compose.html
+msgid "Drag & drop or"
+msgstr "Arraste e solte ou"
+
+#: templates/composer/compose.html
+msgid "select files"
+msgstr "escolha arquivos"
+
+#: templates/composer/compose.html
+msgid "Search Unsplash"
+msgstr "Buscar no Unsplash"
+
+#: templates/composer/compose.html
+msgid "Media Library"
+msgstr "Biblioteca de mídia"
+
+#: templates/composer/compose.html
+msgid "Video Settings"
+msgstr "Configurações do vídeo"
+
+#: templates/composer/compose.html
+msgid "Publish as"
+msgstr "Publicar como"
+
+#: templates/composer/compose.html
+msgid "Regular Page video"
+msgstr "Vídeo comum da Página"
+
+#: templates/composer/compose.html
+msgid "Facebook Reel"
+msgstr "Reel do Facebook"
+
+#: templates/composer/compose.html
+msgid ""
+"Reels use Facebook's dedicated vertical-video flow and must be 3-90 seconds. "
+"Regular Page video suits long-form and landscape uploads."
+msgstr ""
+"Reels usam o fluxo de vídeo vertical do Facebook e precisam ter de 3 a 90 "
+"segundos. O vídeo comum da Página serve para vídeo longo e na horizontal."
+
+#: templates/composer/compose.html
+msgid "Pin Settings"
+msgstr "Configurações do Pin"
+
+#: templates/composer/compose.html
+msgid "Pinterest needs an image or a video."
+msgstr "O Pinterest precisa de uma imagem ou de um vídeo."
+
+#: templates/composer/compose.html
+msgid "Add one to schedule this post, or deselect the account."
+msgstr "Adicione uma para agendar este post ou desmarque a conta."
+
+#: templates/composer/compose.html
+msgid "Select Board"
+msgstr "Escolha a pasta"
+
+#: templates/composer/compose.html
+msgid "Select a board…"
+msgstr "Escolha uma pasta…"
+
+#: templates/composer/compose.html
+msgid "Loading boards…"
+msgstr "Carregando pastas…"
+
+#: templates/composer/compose.html
+msgid "No boards found. Create a board on Pinterest first."
+msgstr "Nenhuma pasta encontrada. Crie uma pasta no Pinterest antes."
+
+#: templates/composer/compose.html
+msgid "Destination Link"
+msgstr "Link de destino"
+
+#: templates/composer/compose.html
+msgid "Where people go when they click the pin"
+msgstr "Para onde a pessoa vai quando clica no Pin"
+
+#: templates/composer/compose.html
+msgid "Tag Products"
+msgstr "Marcar produtos"
+
+#: templates/composer/compose.html
+msgid "Product URLs or IDs (comma-separated)"
+msgstr "URLs ou IDs dos produtos (separados por vírgula)"
+
+#: templates/composer/compose.html
+msgid "Requires a connected product catalog"
+msgstr "Precisa de um catálogo de produtos conectado"
+
+#: templates/composer/compose.html
+msgid "Advanced"
+msgstr "Avançado"
+
+#: templates/composer/compose.html
+msgid "Allow people to comment"
+msgstr "Permitir comentários"
+
+#: templates/composer/compose.html
+msgid "Show similar products"
+msgstr "Mostrar produtos parecidos"
+
+#: templates/composer/compose.html
+msgid "Alt Text"
+msgstr "Texto alternativo"
+
+#: templates/composer/compose.html
+msgid "Describe this pin for accessibility…"
+msgstr "Descreva este Pin para acessibilidade…"
+
+#: templates/composer/compose.html
+msgid "Video Cover Image"
+msgstr "Capa do vídeo"
+
+#: templates/composer/compose.html
+msgid "Change"
+msgstr "Trocar"
+
+#: templates/composer/compose.html
+msgid "Pick from Library"
+msgstr "Escolher na biblioteca"
+
+#: templates/composer/compose.html
+msgid "Uploading…"
+msgstr "Enviando…"
+
+#: templates/composer/compose.html
+msgid "Upload"
+msgstr "Enviar"
+
+#: templates/composer/compose.html
+msgid "Required for video pins. PNG or JPG, same dimensions as video."
+msgstr ""
+"Obrigatória em Pin de vídeo. PNG ou JPG, com as mesmas dimensões do vídeo."
+
+#: templates/composer/compose.html
+msgid "YouTube only publishes videos."
+msgstr "O YouTube só publica vídeos."
+
+#: templates/composer/compose.html
+msgid "Add a video to schedule this post, or deselect the account."
+msgstr "Adicione um vídeo para agendar este post ou desmarque a conta."
+
+#: templates/composer/compose.html
+msgid "Custom Thumbnail"
+msgstr "Miniatura personalizada"
+
+#: templates/composer/compose.html
+msgid "Drag & drop a thumbnail"
+msgstr "Arraste e solte uma miniatura"
+
+#: templates/composer/compose.html
+msgid "Remove thumbnail"
+msgstr "Remover miniatura"
+
+#: templates/composer/compose.html
+msgid "Visibility"
+msgstr "Visibilidade"
+
+#: templates/composer/compose.html
+msgid "Public"
+msgstr "Público"
+
+#: templates/composer/compose.html
+msgid "Unlisted"
+msgstr "Não listado"
+
+#: templates/composer/compose.html
+msgid "Private"
+msgstr "Privado"
+
+#: templates/composer/compose.html
+msgid "Made for Kids"
+msgstr "Feito para crianças"
+
+#: templates/composer/compose.html
+msgid "Required by COPPA - mark if this video is directed at children under 13"
+msgstr ""
+"Exigido pela COPPA. Marque se o vídeo é para crianças com menos de 13 anos"
+
+#: templates/composer/compose.html
+msgctxt "youtube"
+msgid "Tags"
+msgstr "Tags"
+
+#: templates/composer/compose.html
+msgid "vlog, travel, daily"
+msgstr "vlog, viagem, dia a dia"
+
+#: templates/composer/compose.html
+msgid "Comma-separated"
+msgstr "Separadas por vírgula"
+
+#: templates/composer/compose.html
+msgid "Everyone"
+msgstr "Todo mundo"
+
+#: templates/composer/compose.html
+msgid "Friends"
+msgstr "Amigos"
+
+#: templates/composer/compose.html
+msgid "Followers"
+msgstr "Seguidores"
+
+#: templates/composer/compose.html
+msgid "Only you"
+msgstr "Só você"
+
+#: templates/composer/compose.html
+msgid "Your photo/video will be labeled as 'Paid partnership'"
+msgstr "Sua foto ou vídeo vai ter o selo 'Parceria paga'"
+
+#: templates/composer/compose.html
+msgid "Your photo/video will be labeled as 'Promotional content'"
+msgstr "Sua foto ou vídeo vai ter o selo 'Conteúdo promocional'"
+
+#: templates/composer/compose.html
+msgid "Post Settings"
+msgstr "Configurações do post"
+
+#: templates/composer/compose.html
+msgid "Posting to"
+msgstr "Publicando em"
+
+#: templates/composer/compose.html
+msgid "TikTok only publishes videos."
+msgstr "O TikTok só publica vídeos."
+
+#: templates/composer/compose.html
+msgid "Who can see this post"
+msgstr "Quem pode ver este post"
+
+#: templates/composer/compose.html
+msgid "Select who can view this post"
+msgstr "Escolha quem pode ver este post"
+
+#: templates/composer/compose.html
+msgid "Branded content visibility cannot be set to private."
+msgstr "Conteúdo de marca não pode ficar privado."
+
+#: templates/composer/compose.html
+msgid "Loading account settings…"
+msgstr "Carregando configurações da conta…"
+
+#: templates/composer/compose.html
+msgid ""
+"This TikTok app hasn't passed TikTok's content audit yet — only private "
+"posting (\"Only you\") is available until the audit is approved."
+msgstr ""
+"Este app ainda não passou na auditoria de conteúdo do TikTok. Até ser "
+"aprovado, só dá para publicar no privado (\"Só você\")."
+
+#: templates/composer/compose.html
+msgid "Cover"
+msgstr "Capa"
+
+#: templates/composer/compose.html
+msgid "Reset to default cover"
+msgstr "Voltar para a capa padrão"
+
+#: templates/composer/compose.html
+msgid "Cover at"
+msgstr "Capa em"
+
+#: templates/composer/compose.html
+msgid "Allow users to:"
+msgstr "Permitir:"
+
+#: templates/composer/compose.html
+msgid "Duet"
+msgstr "Dueto"
+
+#: templates/composer/compose.html
+msgid "Stitch"
+msgstr "Costura"
+
+#: templates/composer/compose.html
+msgid "Disclose post content"
+msgstr "Avisar que o post é comercial"
+
+#: templates/composer/compose.html
+msgid "Let others know this post promotes a brand, product or service."
+msgstr "Mostra que este post divulga uma marca, um produto ou um serviço."
+
+#: templates/composer/compose.html
+msgid "Your brand"
+msgstr "Sua marca"
+
+#: templates/composer/compose.html
+msgid "You are promoting yourself or your own business."
+msgstr "Você está divulgando você mesmo ou seu próprio negócio."
+
+#: templates/composer/compose.html
+msgid "Branded content"
+msgstr "Conteúdo de marca"
+
+#: templates/composer/compose.html
+msgid "You are promoting another brand or a third party."
+msgstr "Você está divulgando outra marca ou um terceiro."
+
+#: templates/composer/compose.html
+msgid ""
+"Branded content isn't available until your TikTok app passes TikTok's "
+"content audit, because branded content can't be posted privately."
+msgstr ""
+"Conteúdo de marca só fica disponível quando seu app passar na auditoria de "
+"conteúdo do TikTok, porque conteúdo de marca não pode ser publicado no "
+"privado."
+
+#: templates/composer/compose.html
+msgid ""
+"Set visibility to public, friends, or followers to enable branded content."
+msgstr ""
+"Mude a visibilidade para todo mundo, amigos ou seguidores para liberar "
+"conteúdo de marca."
+
+#: templates/composer/compose.html
+msgid ""
+"You need to indicate if your content promotes yourself, a third party, or "
+"both."
+msgstr "Diga se o conteúdo divulga você, um terceiro ou os dois."
+
+#: templates/composer/compose.html
+msgid "AI-generated content"
+msgstr "Conteúdo gerado por IA"
+
+#: templates/composer/compose.html
+msgid ""
+"Add TikTok's AI-generated label if the post contains AI-generated content."
+msgstr "Põe o selo de IA do TikTok se o post tiver conteúdo gerado por IA."
+
+#: templates/composer/compose.html
+msgid "By posting, you agree to TikTok's"
+msgstr "Ao publicar, você concorda com a"
+
+#: templates/composer/compose.html
+msgid "Branded Content Policy"
+msgstr "Política de Conteúdo de Marca"
+
+#: templates/composer/compose.html
+msgid "and"
+msgstr "e"
+
+#: templates/composer/compose.html
+msgid "Music Usage Confirmation"
+msgstr "Confirmação de Uso de Música do TikTok"
+
+#: templates/composer/compose.html
+msgid ""
+"After you publish, it may take a few minutes for your video to process and "
+"appear on your TikTok profile."
+msgstr ""
+"Depois de publicar, o vídeo pode levar alguns minutos para processar e "
+"aparecer no seu perfil do TikTok."
+
+#: templates/composer/compose.html
+msgid "Customize"
+msgstr "Personalizar"
+
+#: templates/composer/compose.html
+msgid "Custom Override"
+msgstr "Texto só desta conta"
+
+#: templates/composer/compose.html
+msgid "Remove override"
+msgstr "Remover personalização"
+
+#: templates/composer/compose.html
+msgid "for this platform"
+msgstr "nesta conta"
+
+#: templates/composer/compose.html
+msgid "First Comment"
+msgstr "Primeiro comentário"
+
+#: templates/composer/compose.html
+msgid "First comment posted after the main post…"
+msgstr "Comentário publicado logo depois do post…"
+
+#: templates/composer/compose.html
+msgid "Category"
+msgstr "Categoria"
+
+#: templates/composer/compose.html
+msgid "No category"
+msgstr "Sem categoria"
+
+#: templates/composer/compose.html
+msgid "Internal team only"
+msgstr "Só a equipe vê"
+
+#: templates/composer/compose.html
+msgid "Select tags..."
+msgstr "Escolha etiquetas..."
+
+#: templates/composer/compose.html
+msgid "Search or create tag..."
+msgstr "Busque ou crie uma etiqueta..."
+
+#: templates/composer/compose.html
+msgid "No tags yet. Type to create one."
+msgstr "Nenhuma etiqueta ainda. Digite para criar."
+
+#: templates/composer/compose.html
+msgid "Create new tag"
+msgstr "Criar etiqueta"
+
+#: templates/composer/compose.html
+msgid "Tag name..."
+msgstr "Nome da etiqueta..."
+
+#: templates/composer/compose.html
+msgid "Notes"
+msgstr "Notas"
+
+#: templates/composer/compose.html
+msgid "Internal team notes - not visible to clients…"
+msgstr "Notas da equipe. O cliente não vê…"
+
+#: templates/composer/compose.html
+msgid "Saved at"
+msgstr "Salvo às"
+
+#: templates/composer/compose.html
+msgid "Not saved yet"
+msgstr "Ainda não salvo"
+
+#: templates/composer/compose.html
+msgid "Save Draft"
+msgstr "Salvar rascunho"
+
+#: templates/composer/compose.html
+msgid "Submit for Approval"
+msgstr "Enviar para aprovação"
+
+#: templates/composer/compose.html
+msgid "For Approval"
+msgstr "Para aprovação"
+
+#: templates/composer/compose.html
+msgid "Resubmit"
+msgstr "Reenviar"
+
+#: templates/composer/compose.html
+msgid "Next available"
+msgstr "Próximo horário livre"
+
+#: templates/composer/compose.html
+msgid "Add to Queue"
+msgstr "Pôr na fila"
+
+#: templates/composer/compose.html
+msgid "Next Available"
+msgstr "Próximo horário livre"
+
+#: templates/composer/compose.html
+msgid "Place in next available slot"
+msgstr "Entra no próximo horário livre da fila"
+
+#: templates/composer/compose.html
+msgid "Prioritise"
+msgstr "Priorizar"
+
+#: templates/composer/compose.html
+msgid "Add to top of queue"
+msgstr "Entra no topo da fila"
+
+#: templates/composer/compose.html
+msgid "Now"
+msgstr "Agora"
+
+#: templates/composer/compose.html
+msgid "Publish Now"
+msgstr "Publicar agora"
+
+#: templates/composer/compose.html
+msgid "Publish immediately"
+msgstr "Publica na hora"
+
+#: templates/composer/compose.html
+msgid "Schedule"
+msgstr "Agendar"
+
+#: templates/composer/compose.html
+msgid "Schedule Post"
+msgstr "Agendar post"
+
+#: templates/composer/compose.html
+msgid "Set Date and Time"
+msgstr "Escolher data e hora"
+
+#: templates/composer/compose.html
+msgid "Choose a specific time"
+msgstr "Escolha um horário"
+
+#: templates/composer/compose.html
+msgid "Time"
+msgstr "Hora"
+
+#: templates/composer/compose.html
+msgid "Timezone: %(timezone)s"
+msgstr "Fuso horário: %(timezone)s"
+
+#: templates/composer/compose.html
+msgid ""
+"Saving as a draft keeps this as a <span class=\"font-medium text-"
+"stone-500\">proposed</span> time. Use <span class=\"font-medium text-"
+"stone-500\">Set Schedule</span> to publish at this time."
+msgstr ""
+"Salvar como rascunho guarda este horário como <span class=\"font-medium text-"
+"stone-500\">sugestão</span>. Use <span class=\"font-medium text-"
+"stone-500\">Confirmar agendamento</span> para publicar nesse horário."
+
+#: templates/composer/compose.html
+msgid "Set Schedule"
+msgstr "Confirmar agendamento"
+
+#: templates/composer/compose.html
+msgid "Awaiting internal review"
+msgstr "Esperando revisão da equipe"
+
+#: templates/composer/compose.html
+msgid "Awaiting client approval"
+msgstr "Esperando aprovação do cliente"
+
+#: templates/composer/compose.html
+msgid "Changes requested - edit and resubmit"
+msgstr "Ajuste pedido. Edite e reenvie"
+
+#: templates/composer/compose.html
+msgid "Rejected - edit and resubmit or delete"
+msgstr "Recusado. Edite e reenvie, ou exclua"
+
+#: templates/composer/compose.html
+msgid "Approved - saving changes sends it back for re-approval"
+msgstr "Aprovado. Se salvar mudanças, volta para aprovação"
+
+#: templates/composer/compose.html
+msgid "On hold - a client paused this; resume it from the approvals queue"
+msgstr "Pausado pelo cliente. Retome pela fila de aprovações"
+
+#: templates/composer/compose.html
+msgid "Reviewer"
+msgstr "Revisor"
+
+#: templates/composer/compose.html
+msgid "rejected"
+msgstr "recusou"
+
+#: templates/composer/compose.html
+msgid "requested changes"
+msgstr "pediu ajuste"
+
+#: templates/composer/compose.html
+msgid "%(time)s ago"
+msgstr "há %(time)s"
+
+#: templates/composer/compose.html
+msgid "Request Changes"
+msgstr "Pedir ajuste"
+
+#: templates/composer/compose.html
+msgid "What needs to change?"
+msgstr "O que precisa mudar?"
+
+#: templates/composer/compose.html
+msgid "Submit"
+msgstr "Enviar"
+
+#: templates/composer/compose.html
+msgid "Approval History"
+msgstr "Histórico de aprovação"
+
+#: templates/composer/compose.html
+msgid "Comments"
+msgstr "Comentários"
+
+#: templates/composer/compose.html
+msgid "platform"
+msgstr "conta"
+
+#: templates/composer/compose.html
+msgid "platforms"
+msgstr "contas"
+
+#: templates/composer/compose.html
+msgid "Select Thumbnail"
+msgstr "Escolher miniatura"
+
+#: templates/composer/compose.html
+msgid "Free high-resolution photos"
+msgstr "Fotos grátis em alta resolução"
+
+#: templates/composer/compose.html
+msgid "add one or many"
+msgstr "adicione uma ou várias"
+
+#: templates/composer/compose.html
+msgid "Search free high-resolution photos…"
+msgstr "Busque fotos grátis em alta resolução…"
+
+#: templates/composer/compose.html
+msgid "Search"
+msgstr "Buscar"
+
+#: templates/composer/compose.html
+msgid "No results. Try another search."
+msgstr "Nada encontrado. Tente outra busca."
+
+#: templates/composer/compose.html
+msgid "photo selected"
+msgstr "foto escolhida"
+
+#: templates/composer/compose.html
+msgid "photos selected"
+msgstr "fotos escolhidas"
+
+#: templates/composer/compose.html
+msgid "Select photos to add"
+msgstr "Escolha fotos para adicionar"
+
+#: templates/composer/compose.html
+msgid "Adding…"
+msgstr "Adicionando…"
+
+#: templates/composer/compose.html
+msgid "Add"
+msgstr "Adicionar"
+
+#: templates/composer/compose.html
+msgid "images"
+msgstr "imagens"
+
+#: templates/composer/compose.html
+msgid "Add images"
+msgstr "Adicionar imagens"
+
+#: templates/composer/compose.html
+msgid "Choose thumbnail from video"
+msgstr "Escolher miniatura do vídeo"
+
+#: templates/composer/compose.html
+msgid "Scrub to the frame you want, then grab it"
+msgstr "Vá até o quadro que você quer e capture"
+
+#: templates/composer/compose.html
+msgid "Frame at"
+msgstr "Quadro em"
+
+#: templates/composer/compose.html
+msgid "Saving…"
+msgstr "Salvando…"
+
+#: templates/composer/compose.html
+msgid "Use this frame"
+msgstr "Usar este quadro"
+
+#: templates/composer/compose.html
+msgid "Post saved"
+msgstr "Post salvo"
+
+#: templates/composer/compose.html
+msgid "Caption / Description"
+msgstr "Legenda / Descrição"
+
+#: templates/composer/compose.html
+msgid "Thumbnail must be an image (JPG or PNG)."
+msgstr "A miniatura precisa ser uma imagem (JPG ou PNG)."
+
+#: templates/composer/compose.html
+msgid "Thumbnail upload failed."
+msgstr "O envio da miniatura falhou."
+
+#: templates/composer/compose.html
+msgid "Unsplash search failed."
+msgstr "A busca no Unsplash falhou."
+
+#: templates/composer/compose.html
+msgid "Unsplash search failed. Try again."
+msgstr "A busca no Unsplash falhou. Tente de novo."
+
+#: templates/composer/compose.html
+msgid "You cannot mix images and video in one post."
+msgstr "Não dá para misturar imagem e vídeo no mesmo post."
+
+#: templates/composer/compose.html
+msgid "Import failed. Try again."
+msgstr "A importação falhou. Tente de novo."
+
+#: templates/composer/compose.html
+msgid "Frame previews unavailable for this video — use the scrubber instead."
+msgstr "Não deu para mostrar os quadros deste vídeo. Use a barra de tempo."
+
+#: templates/composer/compose.html
+msgid "Could not load video frames."
+msgstr "Não deu para carregar os quadros do vídeo."
+
+#: templates/composer/compose.html
+msgid "Video is still loading — try again in a moment."
+msgstr "O vídeo ainda está carregando. Tente de novo daqui a pouco."
+
+#: templates/composer/compose.html
+msgid "Could not capture this frame."
+msgstr "Não deu para capturar este quadro."
+
+#: templates/composer/compose.html
+msgid ""
+"Cannot capture frames from this video (cross-origin storage). Upload a "
+"thumbnail instead."
+msgstr ""
+"Não dá para capturar quadros deste vídeo (arquivo guardado em outro "
+"domínio). Envie uma miniatura."
+
+#: templates/composer/compose.html
+msgid "Something went wrong. Please try again."
+msgstr "Algo deu errado. Tente de novo."
+
+#: templates/composer/compose.html
+msgid "Only one video file can be uploaded at a time."
+msgstr "Envie um vídeo por vez."
+
+#: templates/composer/compose.html
+msgid ""
+"You cannot mix images and video. Please upload either images or a single "
+"video."
+msgstr ""
+"Não dá para misturar imagem e vídeo. Envie só imagens ou um único vídeo."
+
+#: templates/composer/compose.html
+msgid "Retry"
+msgstr "Tentar de novo"
+
+#: templates/composer/compose.html
+msgid "Please select both a date and time."
+msgstr "Escolha a data e a hora."
+
+#: templates/composer/compose.html
+msgid "Scheduled time must be in the future."
+msgstr "O horário agendado precisa ser no futuro."
+
+#: templates/composer/compose.html
+msgid "Set date and time"
+msgstr "Data e hora definidas"
+
+msgid "Content Categories"
+msgstr "Categorias de conteúdo"
+
+msgid "Organize posts by category for calendar filtering and queue scheduling."
+msgstr ""
+"Organize os posts por categoria para filtrar o calendário e agendar pela "
+"fila."
+
+msgid "Add Category"
+msgstr "Nova categoria"
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "e.g., Educational"
+msgstr "ex.: Educativo"
+
+msgid "Delete this category?"
+msgstr "Excluir esta categoria?"
+
+msgid "No categories yet"
+msgstr "Nenhuma categoria ainda"
+
+msgid "Create categories to organize your posts."
+msgstr "Crie categorias para organizar seus posts."
+
+msgid "New Idea"
+msgstr "Nova ideia"
+
+msgid "Ideas"
+msgstr "Ideias"
+
+msgid "Templates"
+msgstr "Modelos"
+
+msgid "Feeds"
+msgstr "Feeds"
+
+msgid "Search tags..."
+msgstr "Buscar etiquetas..."
+
+msgid "No tags yet"
+msgstr "Nenhuma etiqueta ainda"
+
+msgid "No matching tags"
+msgstr "Nenhuma etiqueta encontrada"
+
+msgid "Close"
+msgstr "Fechar"
+
+msgid "Create Idea"
+msgstr "Criar ideia"
+
+msgid "Create \"<span x-text=\"createTagSearch.trim()\"></span>\""
+msgstr "Criar \"<span x-text=\"createTagSearch.trim()\"></span>\""
+
+msgid "Give your idea a title"
+msgstr "Dê um título para a ideia"
+
+msgid "Let it flow... or"
+msgstr "Escreva à vontade... ou"
+
+msgid "Drag &amp; drop"
+msgstr "Arraste e solte"
+
+msgid "Add another file"
+msgstr "Adicionar outro arquivo"
+
+msgid ""
+"or <strong style=\"color: var(--primary); cursor: pointer;\">select a file</"
+"strong>"
+msgstr ""
+"ou <strong style=\"color: var(--primary); cursor: pointer;\">escolha um "
+"arquivo</strong>"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "Search emoji..."
+msgstr "Buscar emoji..."
+
+msgid "Save Idea"
+msgstr "Salvar ideia"
+
+msgid "Edit Idea"
+msgstr "Editar ideia"
+
+msgid "Create \"<span x-text=\"editTagSearch.trim()\"></span>\""
+msgstr "Criar \"<span x-text=\"editTagSearch.trim()\"></span>\""
+
+msgid "Delete idea?"
+msgstr "Excluir ideia?"
+
+msgid ""
+"This action cannot be undone. The idea and all associated data will be "
+"permanently removed."
+msgstr ""
+"Não dá para desfazer. A ideia e tudo o que está ligado a ela serão apagados "
+"de vez."
+
+msgid "Deleting…"
+msgstr "Excluindo…"
+
+msgid "Copy to clipboard"
+msgstr "Copiar"
+
+msgid "By"
+msgstr "Por"
+
+msgid "Unassigned"
+msgstr "Sem coluna"
+
+msgid "Request validation failed."
+msgstr "Os dados enviados não passaram na validação."
+
+msgid "Request failed."
+msgstr "Não deu certo."
+
+msgid "Security token missing. Please reload the page."
+msgstr "Token de segurança ausente. Recarregue a página."
+
+msgid "Idea form is missing."
+msgstr "O formulário da ideia não foi encontrado."
+
+msgid "Idea form action is missing."
+msgstr "O formulário da ideia está sem destino."
+
+msgid "Could not refresh board."
+msgstr "Não foi possível atualizar o quadro."
+
+msgid "Could not save the idea. Please try again."
+msgstr "Não foi possível salvar a ideia. Tente de novo."
+
+msgid "Could not save the idea before creating a post."
+msgstr "Não foi possível salvar a ideia antes de criar o post."
+
+msgid "Could not open the composer for this idea."
+msgstr "Não foi possível abrir o editor para esta ideia."
+
+msgid "Could not create a post from this idea. Please try again."
+msgstr "Não foi possível criar um post a partir desta ideia. Tente de novo."
+
+msgid "Idea is missing."
+msgstr "Ideia não encontrada."
+
+msgid "Could not create a post from this idea."
+msgstr "Não foi possível criar um post a partir desta ideia."
+
+msgid "Could not delete the idea. Please try again."
+msgstr "Não foi possível excluir a ideia. Tente de novo."
+
+msgid "Could not create column. Please try again."
+msgstr "Não foi possível criar a coluna. Tente de novo."
+
+msgid "Could not delete column. Please try again."
+msgstr "Não foi possível excluir a coluna. Tente de novo."
+
+msgid "One of the files failed to upload. Please try again."
+msgstr "Um dos arquivos não subiu. Tente de novo."
+
+msgid "Import from CSV"
+msgstr "Importar de CSV"
+
+msgid "Bulk import posts from a CSV or TSV file."
+msgstr "Importe vários posts de uma vez a partir de um arquivo CSV ou TSV."
+
+msgid "Upload CSV File"
+msgstr "Enviar arquivo CSV"
+
+msgid ""
+"Drop your CSV file here, or <label for=\"csv-file\" class=\"font-semibold "
+"cursor-pointer\" style=\"color: var(--primary);\">browse</label>"
+msgstr ""
+"Solte o arquivo CSV aqui ou <label for=\"csv-file\" class=\"font-semibold "
+"cursor-pointer\" style=\"color: var(--primary);\">procure no computador</"
+"label>"
+
+msgid "Supports .csv and .tsv files"
+msgstr "Aceita arquivos .csv e .tsv"
+
+msgid "Expected columns:"
+msgstr "Colunas esperadas:"
+
+msgid "Upload &amp; Map Columns"
+msgstr "Enviar e ligar colunas"
+
+#, python-format
+msgid "%(n)s draft"
+msgid_plural "%(n)s drafts"
+msgstr[0] "%(n)s rascunho"
+msgstr[1] "%(n)s rascunhos"
+
+msgid "(No caption)"
+msgstr "(Sem legenda)"
+
+msgid "Start composing to create your first draft"
+msgstr "Comece a escrever para criar seu primeiro rascunho"
+
+msgid "Pick a frame from your video"
+msgstr "Escolha um quadro do seu vídeo"
+
+msgid "Attach a video first"
+msgstr "Anexe um vídeo primeiro"
+
+msgid "Choose from video"
+msgstr "Escolher do vídeo"
+
+msgid "Map Columns"
+msgstr "Ligar colunas"
+
+msgid ""
+"Match each CSV column to the corresponding post field. Leave unmapped "
+"columns as \"Skip\"."
+msgstr ""
+"Ligue cada coluna do CSV ao campo certo do post. O que não for usado fica "
+"como \"Ignorar\"."
+
+msgid "- Skip -"
+msgstr "- Ignorar -"
+
+msgid "Validate &amp; Preview"
+msgstr "Validar e ver prévia"
+
+msgid "Import Complete"
+msgstr "Importação concluída"
+
+msgid "post created"
+msgid_plural "posts created"
+msgstr[0] "post criado"
+msgstr[1] "posts criados"
+
+msgid "row skipped"
+msgid_plural "rows skipped"
+msgstr[0] "linha ignorada"
+msgstr[1] "linhas ignoradas"
+
+#, python-format
+msgid ""
+"%(n)s %(plataformas)s post was kept as draft on its date, because a CSV "
+"can't add the media or Pinterest board it needs. Add it in the composer, "
+"then schedule."
+msgid_plural ""
+"%(n)s %(plataformas)s posts were kept as drafts on their dates, because a "
+"CSV can't add the media or Pinterest board they need. Add them in the "
+"composer, then schedule."
+msgstr[0] ""
+"%(n)s post de %(plataformas)s ficou como rascunho na data dele, porque o CSV "
+"não consegue incluir a mídia ou a pasta do Pinterest que ele precisa. Inclua "
+"no editor e depois agende."
+msgstr[1] ""
+"%(n)s posts de %(plataformas)s ficaram como rascunho nas datas deles, porque "
+"o CSV não consegue incluir a mídia ou a pasta do Pinterest que eles "
+"precisam. Inclua no editor e depois agende."
+
+msgid ""
+"This workspace requires approval, so dated posts were saved as drafts on "
+"their dates. Submit them for review to schedule them."
+msgstr ""
+"Este escritório exige aprovação. Por isso os posts com data foram salvos "
+"como rascunho nas datas deles. Mande para revisão para poder agendar."
+
+msgid "Your imported posts are now on the calendar."
+msgstr "Os posts importados já estão no calendário."
+
+msgid "No posts were imported. Check your CSV and try again."
+msgstr "Nenhum post foi importado. Confira o CSV e tente de novo."
+
+msgid "View Calendar"
+msgstr "Ver calendário"
+
+msgid "Import More"
+msgstr "Importar mais"
+
+msgid "Validation Results"
+msgstr "Resultado da validação"
+
+#, python-format
+msgid "%(n)s valid"
+msgid_plural "%(n)s valid"
+msgstr[0] "%(n)s válido"
+msgstr[1] "%(n)s válidos"
+
+#, python-format
+msgid "%(n)s+ error"
+msgid_plural "%(n)s+ errors"
+msgstr[0] "%(n)s+ erro"
+msgstr[1] "%(n)s+ erros"
+
+#, python-format
+msgid "%(n)s error"
+msgid_plural "%(n)s errors"
+msgstr[0] "%(n)s erro"
+msgstr[1] "%(n)s erros"
+
+#, python-format
+msgid "%(n)s total row"
+msgid_plural "%(n)s total rows"
+msgstr[0] "%(n)s linha no total"
+msgstr[1] "%(n)s linhas no total"
+
+#, python-format
+msgid "Row %(linha)s"
+msgstr "Linha %(linha)s"
+
+msgid "Showing first 50 errors. Fix and re-upload for the full list."
+msgstr ""
+"Mostrando os 50 primeiros erros. Corrija e envie de novo para ver a lista "
+"toda."
+
+#, python-format
+msgid "Ready to import %(n)s post"
+msgid_plural "Ready to import %(n)s posts"
+msgstr[0] "Pronto para importar %(n)s post"
+msgstr[1] "Pronto para importar %(n)s posts"
+
+#, python-format
+msgid "%(n)s invalid row will be skipped."
+msgid_plural "%(n)s invalid rows will be skipped."
+msgstr[0] "%(n)s linha inválida vai ser ignorada."
+msgstr[1] "%(n)s linhas inválidas vão ser ignoradas."
+
+msgid "Confirm Import"
+msgstr "Confirmar importação"
+
+msgid "No valid rows to import."
+msgstr "Nenhuma linha válida para importar."
+
+msgid "Fix the errors in your CSV and re-upload."
+msgstr "Corrija os erros no CSV e envie de novo."
+
+msgid "View Entire Post"
+msgstr "Ver post inteiro"
+
+msgid "Recently"
+msgstr "Recentemente"
+
+msgid "No events found for this feed filter."
+msgstr "Nada encontrado com esse filtro de feed."
+
+msgid "Explore Feeds"
+msgstr "Explorar feeds"
+
+msgid "All feeds"
+msgstr "Todos os feeds"
+
+msgid "Add Feed"
+msgstr "Adicionar feed"
+
+msgid "Explore Curated Feeds"
+msgstr "Explorar feeds sugeridos"
+
+#, python-format
+msgid "%(n)s recent event"
+msgid_plural "%(n)s recent events"
+msgstr[0] "%(n)s novidade recente"
+msgstr[1] "%(n)s novidades recentes"
+
+#, python-format
+msgid "Last refreshed %(tempo)s ago"
+msgstr "Atualizado há %(tempo)s"
+
+#, python-format
+msgid "%(nome)s icon"
+msgstr "Ícone de %(nome)s"
+
+msgid "Delete Feed"
+msgstr "Excluir feed"
+
+#, python-format
+msgid ""
+"Remove <span class=\"font-semibold text-stone-800\">%(nome)s</span> from "
+"your feeds?"
+msgstr ""
+"Tirar <span class=\"font-semibold text-stone-800\">%(nome)s</span> dos seus "
+"feeds?"
+
+msgid "Add your First Feed"
+msgstr "Adicione seu primeiro feed"
+
+msgid ""
+"Subscribe to your favorite blogs, websites, or creators to get the latest "
+"content ideas."
+msgstr ""
+"Siga seus blogs, sites ou criadores favoritos para receber ideias de "
+"conteúdo novas."
+
+msgid "Add RSS Feed"
+msgstr "Adicionar feed RSS"
+
+msgid ""
+"RSS URLs are links to automatically get updates from a blog or news site. "
+"The link is usually made up of the website's domain name, followed by \"/"
+"feed\" or \"/rss\"."
+msgstr ""
+"O endereço RSS é um link que traz as novidades de um blog ou site de "
+"notícias sozinho. Em geral é o domínio do site seguido de \"/feed\" ou \"/"
+"rss\"."
+
+msgid "RSS URL"
+msgstr "Endereço RSS"
+
+msgid "New Group"
+msgstr "Novo grupo"
+
+msgid "Column name..."
+msgstr "Nome da coluna..."
+
+msgid "Add idea"
+msgstr "Adicionar ideia"
+
+msgid "Delete column"
+msgstr "Excluir coluna"
+
+msgid "Remove all ideas first"
+msgstr "Tire todas as ideias antes"
+
+msgid "SHARED"
+msgstr "COMPARTILHADA"
+
+msgid "No media yet"
+msgstr "Nenhuma mídia ainda"
+
+msgid "Upload files to your media library to use them here"
+msgstr "Envie arquivos para a biblioteca de mídia para usar aqui"
+
+msgid "Video thumbnail"
+msgstr "Capa do vídeo"
+
+msgid "Video title…"
+msgstr "Título do vídeo…"
+
+msgid "Publishing preview"
+msgstr "Prévia da publicação"
+
+msgid "Write a caption…"
+msgstr "Escreva uma legenda…"
+
+msgid "View all comments"
+msgstr "Ver todos os comentários"
+
+msgid "Just now"
+msgstr "Agora mesmo"
+
+msgid "Like"
+msgstr "Curtir"
+
+msgid "Share"
+msgstr "Compartilhar"
+
+msgid "Company page"
+msgstr "Página da empresa"
+
+msgid "Repost"
+msgstr "Repostar"
+
+msgid "Send"
+msgstr "Enviar"
+
+msgid "Upload a video"
+msgstr "Envie um vídeo"
+
+msgid "Original sound"
+msgstr "Som original"
+
+msgid "just now"
+msgstr "agora mesmo"
+
+msgid "Start a thread…"
+msgstr "Comece uma conversa…"
+
+msgid "now"
+msgstr "agora"
+
+msgid "What's up?"
+msgstr "O que está acontecendo?"
+
+msgid "No caption yet…"
+msgstr "Sem legenda ainda…"
+
+#, python-format
+msgid "Caption exceeds %(limite)s character limit"
+msgstr "A legenda passou do limite de %(limite)s caracteres"
+
+msgid "No preview yet"
+msgstr "Sem prévia ainda"
+
+msgid "Select a platform and start writing to see how your post will look"
+msgstr "Escolha uma rede e comece a escrever para ver como o post vai ficar"
+
+msgid "Featured templates"
+msgstr "Modelos em destaque"
+
+msgid "Our top picks"
+msgstr "Nossos favoritos"
+
+msgid "Helpful starting points to plan your next post."
+msgstr "Pontos de partida para planejar o próximo post."
+
+msgid "No templates yet."
+msgstr "Nenhum modelo ainda."
+
+msgid "Save a post as a template to see it here."
+msgstr "Salve um post como modelo para ele aparecer aqui."
+
+msgid "No images available"
+msgstr "Nenhuma imagem disponível"
+
+msgid "Upload images to your media library to use them as thumbnails"
+msgstr "Envie imagens para a biblioteca de mídia para usar como capa"
+
+msgid "Post Templates"
+msgstr "Modelos de post"
+
+msgid "Reusable templates to speed up content creation."
+msgstr "Modelos prontos para criar conteúdo mais rápido."
+
+msgid "Back to Composer"
+msgstr "Voltar ao editor"
+
+msgid "Delete this template?"
+msgstr "Excluir este modelo?"
+
+msgid "No templates yet"
+msgstr "Nenhum modelo ainda"
+
+msgid "Save a post as a template from the composer to get started."
+msgstr "No editor, salve um post como modelo para começar."
+
+msgid "Accept Terms"
+msgstr "Aceitar termos"
+
+msgid "Brightbean logo"
+msgstr "Logo da Brightbean"
+
+msgid "Almost there"
+msgstr "Falta pouco"
+
+msgid "Please review and accept our terms to continue"
+msgstr "Leia e aceite os termos para continuar"
+
+msgid "One quick step before you get started."
+msgstr "Só um passo antes de começar."
+
+msgid "I agree to the"
+msgstr "Concordo com os"
+
+msgid "Terms of Service"
+msgstr "Termos de Uso"
+
+msgid "Privacy Policy"
+msgstr "Política de Privacidade"
+
+msgid "Continue"
+msgstr "Continuar"
+
+msgid "Sign out"
+msgstr "Sair"
+
+#, python-format
+msgid "Hi %(user_display)s,"
+msgstr "Olá, %(user_display)s,"
+
+msgid ""
+"Please confirm this email address for your Brightbean Studio account by "
+"clicking the link below:"
+msgstr ""
+"Confirme este e-mail da sua conta no Brightbean Studio clicando no link "
+"abaixo:"
+
+msgid "If you didn't add this email, you can safely ignore this message."
+msgstr "Se você não cadastrou este e-mail, pode ignorar esta mensagem."
+
+msgid "- The Brightbean team"
+msgstr "Equipe Brightbean"
+
+msgid ""
+"Thanks for signing up for Brightbean. Please confirm your email address by "
+"clicking the link below:"
+msgstr ""
+"Obrigado por criar sua conta no Brightbean. Confirme seu e-mail clicando no "
+"link abaixo:"
+
+msgid "If you didn't sign up, you can safely ignore this email."
+msgstr "Se você não criou conta, pode ignorar este e-mail."
+
+msgid "— The Brightbean team"
+msgstr "Equipe Brightbean"
+
+msgid "Confirm your email for Brightbean"
+msgstr "Confirme seu e-mail no Brightbean"
+
+msgid "Confirm Email"
+msgstr "Confirmar e-mail"
+
+msgid "Confirm email address"
+msgstr "Confirmar e-mail"
+
+msgid "Please confirm that"
+msgstr "Confirme que"
+
+msgid "is your email address."
+msgstr "é o seu e-mail."
+
+msgid "This email address has already been confirmed by a different account."
+msgstr "Este e-mail já foi confirmado por outra conta."
+
+msgid "This confirmation link has expired or is invalid."
+msgstr "Este link de confirmação expirou ou não vale mais."
+
+msgid "Sign In"
+msgstr "Entrar"
+
+msgid "Back to sign in"
+msgstr "Voltar para o login"
+
+msgid "Log in"
+msgstr "Entrar"
+
+msgid "BrightBean Studio logo"
+msgstr "Logo do BrightBean Studio"
+
+msgid "Log in to BrightBean Studio | Social media scheduling & approvals."
+msgstr "Entre no BrightBean Studio | Agendamento e aprovação de posts."
+
+#, python-format
+msgid "Log in with %(name)s"
+msgstr "Entrar com %(name)s"
+
+msgid "Forgot your password?"
+msgstr "Esqueceu a senha?"
+
+msgid "Don't have an account?"
+msgstr "Ainda não tem conta?"
+
+msgid "Sign up"
+msgstr "Criar conta"
+
+msgid "Sign Out"
+msgstr "Sair"
+
+msgid "Are you sure you want to sign out?"
+msgstr "Quer mesmo sair?"
+
+msgid "Reset Password"
+msgstr "Redefinir senha"
+
+msgid "Reset your password"
+msgstr "Redefina sua senha"
+
+msgid "Enter your email and we'll send you a reset link"
+msgstr "Digite seu e-mail e mandamos um link para redefinir a senha"
+
+msgid "you@example.com"
+msgstr "voce@exemplo.com.br"
+
+msgid "Send Reset Link"
+msgstr "Enviar link"
+
+msgid "Remember your password?"
+msgstr "Lembrou a senha?"
+
+msgid "Sign in"
+msgstr "Entrar"
+
+msgid "Check Your Email"
+msgstr "Veja seu e-mail"
+
+msgid "Check your email"
+msgstr "Veja seu e-mail"
+
+msgid ""
+"We've sent you a password reset link. If you don't see the email, check your "
+"spam folder."
+msgstr ""
+"Mandamos um link para redefinir a senha. Se o e-mail não chegou, olhe a "
+"pasta de spam."
+
+msgid "Didn't receive the email?"
+msgstr "Não recebeu o e-mail?"
+
+msgid "Try again"
+msgstr "Tentar de novo"
+
+msgid "Set New Password"
+msgstr "Definir nova senha"
+
+msgid "Invalid Reset Link"
+msgstr "Link inválido"
+
+msgid "Set new password"
+msgstr "Defina a nova senha"
+
+msgid "Choose a strong password for your account"
+msgstr "Escolha uma senha forte para sua conta"
+
+msgid "This password reset link is invalid or has expired."
+msgstr "Este link para redefinir a senha é inválido ou expirou."
+
+msgid "Request a New Link"
+msgstr "Pedir novo link"
+
+msgid "Password Changed"
+msgstr "Senha alterada"
+
+msgid "Password changed"
+msgstr "Senha alterada"
+
+msgid "Your password has been updated successfully"
+msgstr "Sua senha foi atualizada"
+
+msgid "Create your account"
+msgstr "Crie sua conta"
+
+msgid ""
+"Sign up for BrightBean Studio | Schedule posts and run approvals across 10+ "
+"platforms."
+msgstr ""
+"Crie sua conta no BrightBean Studio | Agende posts e aprove conteúdo em mais "
+"de 10 redes."
+
+#, python-format
+msgid "Continue with %(name)s"
+msgstr "Continuar com %(name)s"
+
+msgid "Create Account"
+msgstr "Criar conta"
+
+msgid "By signing up, you agree to our"
+msgstr "Ao criar a conta, você concorda com os"
+
+msgid "Already have an account?"
+msgstr "Já tem conta?"
+
+msgid "Sign Up Closed"
+msgstr "Cadastro fechado"
+
+msgid "Sign-up is closed"
+msgstr "O cadastro está fechado"
+
+msgid ""
+"Your invitation has expired or was already used. Ask the person who invited "
+"you to send a new one."
+msgstr ""
+"Seu convite expirou ou já foi usado. Peça um novo a quem convidou você."
+
+msgid ""
+"New accounts need an invitation. If you have one, open the invitation link "
+"in this browser, then sign up."
+msgstr ""
+"Conta nova precisa de convite. Se você tem um, abra o link do convite neste "
+"navegador e depois crie a conta."
+
+msgid ""
+"This installation does not accept new accounts. Ask an administrator to "
+"create one for you."
+msgstr ""
+"Esta instalação não aceita contas novas. Peça a um administrador para criar "
+"a sua."
+
+msgid "Verify Your Email"
+msgstr "Confirme seu e-mail"
+
+msgid "Verify your email"
+msgstr "Confirme seu e-mail"
+
+msgid ""
+"We've sent a verification email to your address. Please follow the link in "
+"the email to activate your account."
+msgstr ""
+"Mandamos um e-mail de confirmação. Clique no link do e-mail para ativar sua "
+"conta."
+
+msgid "Check your inbox for the verification link."
+msgstr "Procure o link de confirmação na sua caixa de entrada."
+
+msgid "If you don't see it, check your spam folder."
+msgstr "Se não achar, olhe a pasta de spam."
+
+msgid "Dashboard"
+msgstr "Painel"
+
+msgid "No workspaces yet"
+msgstr "Nenhum escritório ainda"
+
+msgid ""
+"Create a workspace to start scheduling posts, managing content, and "
+"collaborating with your team."
+msgstr "Crie um escritório para começar a agendar posts com a sua equipe."
+
+msgid "Workspace name"
+msgstr "Nome do escritório"
+
+msgid "e.g. My Brand, Client Name"
+msgstr "ex.: Silva Advocacia"
+
+msgid "Create Workspace"
+msgstr "Criar escritório"
+
+msgid "Profile"
+msgstr "Perfil"
+
+msgid "Settings"
+msgstr "Configurações"
+
+msgid "Profile photo"
+msgstr "Foto de perfil"
+
+msgid "Remove photo"
+msgstr "Remover foto"
+
+msgid "Photo"
+msgstr "Foto"
+
+msgid "Please choose a photo that is at least 180×180 pixels in size."
+msgstr "Escolha uma foto de pelo menos 180×180 pixels."
+
+msgid "Upload Photo"
+msgstr "Enviar foto"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Current password"
+msgstr "Senha atual"
+
+msgid "New password"
+msgstr "Nova senha"
+
+msgid "Confirm new password"
+msgstr "Confirme a nova senha"
+
+msgid "Change Password"
+msgstr "Trocar senha"
+
+#, python-format
+msgid "in %(org)s"
+msgstr "em %(org)s"
+
+msgid "Delete your account"
+msgstr "Excluir sua conta"
+
+msgid ""
+"When you delete your account, you lose access to Brightbean Studio account "
+"services, and we permanently delete your personal data."
+msgstr ""
+"Ao excluir sua conta, você perde o acesso ao Brightbean Studio e seus dados "
+"pessoais são apagados para sempre."
+
+msgid "Delete Account"
+msgstr "Excluir conta"
+
+msgid ""
+"Are you sure you want to delete your account? This action is permanent and "
+"cannot be undone. You will lose access to all Brightbean Studio services, "
+"and your personal data will be permanently deleted."
+msgstr ""
+"Quer mesmo excluir sua conta? Não dá para desfazer. Você perde o acesso ao "
+"Brightbean Studio e seus dados pessoais são apagados para sempre."
+
+msgid "Yes, delete my account"
+msgstr "Sim, excluir minha conta"
+
+msgid "Dismiss"
+msgstr "Fechar"
+
+msgid "No workspaces"
+msgstr "Nenhum escritório"
+
+msgid "Create workspace"
+msgstr "Criar escritório"
+
+msgid "Workspace settings"
+msgstr "Configurações do escritório"
+
+msgid "New"
+msgstr "Novo"
+
+msgid "Post"
+msgstr "Post"
+
+msgid "Publish content to a channel"
+msgstr "Publicar conteúdo numa conta"
+
+msgid "Idea"
+msgstr "Ideia"
+
+msgid "Capture a content idea"
+msgstr "Anotar uma ideia de conteúdo"
+
+msgid "Drag & drop"
+msgstr "Arraste e solte"
+
+msgid "select a file"
+msgstr "escolha um arquivo"
+
+msgid "Social Inbox"
+msgstr "Caixa de entrada"
+
+msgid "Analytics"
+msgstr "Resultados"
+
+msgid "Intelligence"
+msgstr "Inteligência"
+
+msgid "Connect a channel"
+msgstr "Conectar uma conta"
+
+#, python-format
+msgid "%(n)s upcoming post"
+msgid_plural "%(n)s upcoming posts"
+msgstr[0] "%(n)s post agendado"
+msgstr[1] "%(n)s posts agendados"
+
+#, python-format
+msgid "Reconnect %(name)s"
+msgstr "Reconectar %(name)s"
+
+msgid "Reconnect"
+msgstr "Reconectar"
+
+msgid "Connect channels"
+msgstr "Conectar contas"
+
+msgid "More channels"
+msgstr "Mais contas"
+
+msgid "My Organization"
+msgstr "Minha organização"
+
+msgid "Collapse sidebar"
+msgstr "Recolher menu"
+
+msgid "Expand sidebar"
+msgstr "Abrir menu"
+
+msgid "Manage Team"
+msgstr "Gerenciar equipe"
+
+msgid "Toggle menu"
+msgstr "Abrir ou fechar o menu"
+
+msgid "Select date…"
+msgstr "Escolha a data…"
+
+msgid "Select time…"
+msgstr "Escolha o horário…"
+
+#, python-format
+msgid "%(placeholder)s — all"
+msgstr "%(placeholder)s: todos"
+
+msgid "Account"
+msgstr "Sua conta"
+
+msgid "General"
+msgstr "Geral"
+
+msgid "API Keys"
+msgstr "Chaves de API"
+
+msgid "All Calendars"
+msgstr "Todos os calendários"
+
+msgid "Workspace Settings"
+msgstr "Configurações do escritório"
+
+msgid "Social Accounts"
+msgstr "Contas"
+
+msgid "Enjoying BrightBean?"
+msgstr "Está gostando do BrightBean?"
+
+msgid ""
+"It's free for everyone. A short review on Trustpilot helps other teams find "
+"us."
+msgstr ""
+"É gratuito para todo mundo. Uma avaliação curta no Trustpilot ajuda outras "
+"equipes a achar a gente."
+
+msgid "Leave a review"
+msgstr "Deixar avaliação"
+
+msgid "Open on YouTube"
+msgstr "Abrir no YouTube"
+
+msgid "Open YouTube"
+msgstr "Abrir o YouTube"
+
+msgid "Settings management coming soon."
+msgstr "Configurações em breve."
+
+msgid ""
+"Control whether posts need to be reviewed before they can be scheduled or "
+"published."
+msgstr ""
+"Defina se o post precisa de revisão antes de ser agendado ou publicado."
+
+msgid "No approvals"
+msgstr "Sem aprovação"
+
+msgid "Optional approvals"
+msgstr "Aprovação opcional"
+
+msgid "Internal review required"
+msgstr "Revisão da equipe obrigatória"
+
+msgid "Internal review + client approval"
+msgstr "Revisão da equipe + aprovação do cliente"
+
+msgid "Anyone with publishing rights can schedule or publish directly."
+msgstr "Quem pode publicar agenda ou publica direto."
+
+msgid "Creators can choose to submit a post for review, but it's not required."
+msgstr "Quem cria pode mandar o post para revisão, mas não é obrigatório."
+
+msgid ""
+"Every post must be approved by a team member with review rights before it "
+"can go out."
+msgstr ""
+"Todo post precisa ser aprovado por um membro da equipe com permissão de "
+"revisão antes de sair."
+
+msgid ""
+"Posts go through internal review, then are sent to the client portal for "
+"final sign-off."
+msgstr ""
+"O post passa pela revisão da equipe e depois vai para o portal do cliente "
+"para a aprovação final."
+
+msgid "Reviewers are workspace members with the \"Approve posts\" permission."
+msgstr ""
+"Quem revisa são os membros do escritório com a permissão \"Aprovar posts\"."
+
+#, python-format
+msgid ""
+"Manage them on the <a href=\"%(members_url)s\" class=\"underline\" "
+"style=\"color: var(--text-secondary);\">Members</a> page."
+msgstr ""
+"Gerencie na página <a href=\"%(members_url)s\" class=\"underline\" "
+"style=\"color: var(--text-secondary);\">Membros</a>."
+
+msgid "No workspaces yet. Create your first workspace to get started."
+msgstr "Nenhum escritório ainda. Crie o primeiro para começar."
+
+msgid "New workspace"
+msgstr "Novo escritório"
+
+msgid "Workspace Name"
+msgstr "Nome do escritório"
+
+msgid "Workspace logo"
+msgstr "Logo do escritório"
+
+msgid "Remove logo"
+msgstr "Remover logo"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "JPEG, PNG, WebP, or GIF. Max 2 MB."
+msgstr "JPEG, PNG, WebP ou GIF. Até 2 MB."
+
+msgid "Upload Logo"
+msgstr "Enviar logo"
+
+msgid "Restore this workspace"
+msgstr "Restaurar este escritório"
+
+msgid "Archive this workspace"
+msgstr "Arquivar este escritório"
+
+msgid ""
+"This workspace is currently archived. Restoring it will make it visible in "
+"the sidebar and accessible to all members again."
+msgstr ""
+"Este escritório está arquivado. Ao restaurar, ele volta ao menu lateral e "
+"todos os membros voltam a ter acesso."
+
+msgid ""
+"Archiving hides this workspace from the sidebar and prevents new posts. All "
+"existing data is preserved and the workspace can be restored at any time."
+msgstr ""
+"Arquivar tira este escritório do menu lateral e impede posts novos. Nada é "
+"apagado e dá para restaurar quando quiser."
+
+msgid ""
+"You cannot archive the last active workspace in the organization. Create "
+"another workspace first."
+msgstr ""
+"Não dá para arquivar o último escritório ativo da organização. Crie outro "
+"antes."
+
+msgid "Restore Workspace"
+msgstr "Restaurar escritório"
+
+msgid "Archive Workspace"
+msgstr "Arquivar escritório"
+
+#, python-format
+msgid ""
+"Are you sure you want to archive <strong>%(name)s</strong>? The workspace "
+"will be hidden from the sidebar and no new posts can be created. All "
+"existing data will be preserved."
+msgstr ""
+"Quer mesmo arquivar <strong>%(name)s</strong>? O escritório sai do menu "
+"lateral e não aceita posts novos. Nada é apagado."
+
+msgid "Yes, archive this workspace"
+msgstr "Sim, arquivar este escritório"
+
+msgid "Delete this workspace"
+msgstr "Excluir este escritório"
+
+msgid ""
+"Permanently delete this workspace and all of its data. This includes all "
+"posts, connected social accounts, media assets, and workspace memberships. "
+"This action cannot be undone."
+msgstr ""
+"Exclui para sempre este escritório e tudo o que há nele, inclusive posts, "
+"contas conectadas, mídia e membros. Não dá para desfazer."
+
+msgid ""
+"You cannot delete the last active workspace in the organization. Create "
+"another workspace first."
+msgstr ""
+"Não dá para excluir o último escritório ativo da organização. Crie outro "
+"antes."
+
+msgid "Delete Workspace"
+msgstr "Excluir escritório"
+
+#, python-format
+msgid ""
+"Are you sure you want to permanently delete <strong>%(name)s</strong>? This "
+"action cannot be undone."
+msgstr ""
+"Quer mesmo excluir <strong>%(name)s</strong> para sempre? Não dá para "
+"desfazer."
+
+msgid "All of the following will be permanently removed:"
+msgstr "Isto tudo será apagado para sempre:"
+
+msgid "All scheduled and published posts"
+msgstr "Todos os posts agendados e publicados"
+
+msgid "Connected social accounts"
+msgstr "Contas conectadas"
+
+msgid "Media assets and files"
+msgstr "Mídia e arquivos"
+
+msgid "Workspace memberships"
+msgstr "Membros do escritório"
+
+msgid "Yes, delete this workspace"
+msgstr "Sim, excluir este escritório"
+
+msgid "Photo updated."
+msgstr "Foto atualizada."
+
+msgid "Name updated."
+msgstr "Nome atualizado."
+
+msgid "Password changed."
+msgstr "Senha alterada."
+
+msgid "Your account has been deleted."
+msgstr "Sua conta foi excluída."
+
+msgid "Photo removed."
+msgstr "Foto removida."
+
+msgid "Photo must be a JPEG, PNG, WebP, or GIF image."
+msgstr "A foto precisa ser JPEG, PNG, WebP ou GIF."
+
+msgid "Photo must be under 2 MB."
+msgstr "A foto precisa ter menos de 2 MB."
+
+msgid "Name cannot be empty."
+msgstr "O nome não pode ficar vazio."
+
+msgid "Current password is required."
+msgstr "Informe a senha atual."
+
+msgid "Current password is incorrect."
+msgstr "Senha atual incorreta."
+
+msgid "New password cannot be empty."
+msgstr "A nova senha não pode ficar vazia."
+
+msgid "New password must be at least 8 characters."
+msgstr "A nova senha precisa ter pelo menos 8 caracteres."
+
+msgid "New passwords do not match."
+msgstr "As duas senhas novas não batem."
+
+msgid "You must agree to the Terms of Service and Privacy Policy to continue."
+msgstr "Pra continuar, aceite os Termos de Uso e a Política de Privacidade."
+
+msgid "Photo must be at least 180×180 pixels."
+msgstr "A foto precisa ter pelo menos 180×180 pixels."
+
+msgid "Could not read image file."
+msgstr "Não foi possível ler a imagem."
+
+#, python-format
+msgid ""
+"You are the sole owner of: %(orgs)s. Transfer ownership or delete the "
+"organization before deleting your account."
+msgstr ""
+"Você é o único dono de %(orgs)s. Passe a organização pra outra pessoa ou "
+"exclua a organização antes de excluir sua conta."
+
+#, python-format
+msgid "%(author)s mentioned you"
+msgstr "%(author)s mencionou você"
+
+#, python-format
+msgid "In a comment on a post: \"%(body)s\""
+msgstr "Num comentário de post: \"%(body)s\""
+
+msgid "Submitted"
+msgstr "Enviado"
+
+msgid "Resubmitted"
+msgstr "Reenviado"
+
+msgid "Hold Requested"
+msgstr "Espera pedida"
+
+msgid "External"
+msgstr "Cliente"
+
+msgid "Post submitted for review"
+msgstr "Post enviado pra revisão"
+
+msgid "Post resubmitted for review"
+msgstr "Post reenviado pra revisão"
+
+msgid "Client requested a hold"
+msgstr "Cliente pediu espera"
+
+#, python-format
+msgid "%(user)s submitted a post for your review: \"%(caption)s\""
+msgstr "%(user)s mandou um post pra você revisar: \"%(caption)s\""
+
+msgid "Post approved"
+msgstr "Post aprovado"
+
+msgid "Changes requested on your post"
+msgstr "Pediram ajuste no seu post"
+
+msgid "Post rejected"
+msgstr "Post recusado"
+
+#, python-format
+msgid "%(user)s resubmitted a post: \"%(caption)s\""
+msgstr "%(user)s reenviou um post: \"%(caption)s\""
+
+#, python-format
+msgid "%(user)s put a post on hold: \"%(comment)s\""
+msgstr "%(user)s pôs um post em espera: \"%(comment)s\""
+
+msgid "Posts ready for your review"
+msgstr "Posts prontos pra sua revisão"
+
+#, python-format
+msgid "Your post \"%(caption)s\" was approved by %(user)s."
+msgstr "Seu post \"%(caption)s\" foi aprovado por %(user)s."
+
+#, python-format
+msgid "%(user)s requested changes: \"%(comment)s\""
+msgstr "%(user)s pediu ajuste: \"%(comment)s\""
+
+#, python-format
+msgid "%(user)s rejected your post: \"%(comment)s\""
+msgstr "%(user)s recusou seu post: \"%(comment)s\""
+
+#, python-format
+msgid "A post in %(workspace)s is waiting for your approval."
+msgstr "Um post de %(workspace)s está esperando sua aprovação."
+
+msgid "internal review"
+msgstr "revisão da equipe"
+
+msgid "client approval"
+msgstr "aprovação do cliente"
+
+msgid "Posts waiting for your approval"
+msgstr "Posts esperando sua aprovação"
+
+msgid "Stalled post needs attention"
+msgstr "Post parado precisa de atenção"
+
+msgid "Post awaiting your review"
+msgstr "Post esperando sua revisão"
+
+#, python-format
+msgid "Content in %(workspace)s is waiting for your review."
+msgstr "Tem conteúdo de %(workspace)s esperando sua revisão."
+
+#, python-format
+msgid ""
+"A post in %(workspace)s has been stuck in %(stage)s after multiple "
+"reminders: \"%(caption)s\""
+msgstr ""
+"Um post de %(workspace)s continua parado em %(stage)s depois de vários "
+"lembretes: \"%(caption)s\""
+
+#, python-format
+msgid "A post in %(workspace)s has been waiting for review: \"%(caption)s\""
+msgstr "Um post de %(workspace)s está esperando revisão: \"%(caption)s\""
+
+msgid "Partially Published"
+msgstr "Publicado em parte"
+
+msgid "Ready to publish"
+msgstr "Pronto pra publicar"
+
+msgid "Sent back for changes"
+msgstr "Devolvido pra ajuste"
+
+msgid "The author was notified"
+msgstr "O autor foi avisado"
+
+msgid "Hold lifted"
+msgstr "Espera liberada"
+
+msgid "Back to approved"
+msgstr "Voltou pra aprovado"
+
+msgid "Creators notified"
+msgstr "Autores avisados"
+
+msgid "Nothing to update"
+msgstr "Nada pra atualizar"
+
+msgid "This post was already actioned."
+msgstr "Alguém já tratou este post."
+
+msgid "Approved internally"
+msgstr "Aprovado pela equipe"
+
+msgid "Sent for client sign-off"
+msgstr "Foi pra aprovação do cliente"
+
+msgid "This post is not on hold."
+msgstr "Este post não está em espera."
+
+msgid "No posts selected"
+msgstr "Nenhum post selecionado"
+
+msgid "None were still pending."
+msgstr "Nenhum estava pendente."
+
+msgid "Moved to the next stage"
+msgstr "Foi pra próxima etapa"
+
+msgid "Couldn't approve"
+msgstr "Não deu pra aprovar"
+
+msgid "Couldn't send back"
+msgstr "Não deu pra devolver"
+
+msgid "Couldn't reject"
+msgstr "Não deu pra recusar"
+
+msgid "Invalid action"
+msgstr "Ação inválida"
+
+msgid "Monday"
+msgstr "Segunda-feira"
+
+msgid "Tuesday"
+msgstr "Terça-feira"
+
+msgid "Wednesday"
+msgstr "Quarta-feira"
+
+msgid "Thursday"
+msgstr "Quinta-feira"
+
+msgid "Friday"
+msgstr "Sexta-feira"
+
+msgid "Saturday"
+msgstr "Sábado"
+
+msgid "Sunday"
+msgstr "Domingo"
+
+msgid "Daily"
+msgstr "Diário"
+
+msgid "Weekly"
+msgstr "Semanal"
+
+msgid "Monthly"
+msgstr "Mensal"
+
+#, python-format
+msgid "%(workspace)s - Posts ready for your review"
+msgstr "%(workspace)s - Posts prontos pra sua revisão"
+
+msgid "Couldn't complete that"
+msgstr "Não deu pra concluir"
+
+msgid "Thanks — scheduled to publish."
+msgstr "Obrigado. O post vai sair na data marcada."
+
+msgid "Feedback sent"
+msgstr "Retorno enviado"
+
+msgid "The team will take a look."
+msgstr "A equipe vai olhar."
+
+msgid "The team was notified."
+msgstr "A equipe foi avisada."
+
+msgid "Hold requested"
+msgstr "Espera pedida"
+
+msgid "The team was notified. Nothing publishes while held."
+msgstr "A equipe foi avisada. Nada é publicado enquanto estiver em espera."
+
+msgid "Color must be a 6-digit hex value like #3B82F6."
+msgstr "A cor precisa ser um hex de 6 dígitos, tipo #3B82F6."
+
+msgid "Write your post caption..."
+msgstr "Escreva a legenda do post..."
+
+msgid "First comment (optional)..."
+msgstr "Primeiro comentário (opcional)..."
+
+msgid "Internal notes (not visible to clients)..."
+msgstr "Notas da equipe (o cliente não vê)..."
+
+msgid "To Do"
+msgstr "A fazer"
+
+msgid "In Progress"
+msgstr "Em andamento"
+
+msgid "On Hold"
+msgstr "Em espera"
+
+msgid "Not requested"
+msgstr "Não pedido"
+
+msgid "Pending"
+msgstr "Pendente"
+
+msgid "Posted"
+msgstr "Publicado"
+
+msgid "Processing"
+msgstr "Processando"
+
+msgid "Completed"
+msgstr "Concluído"
+
+msgid "Mention"
+msgstr "Menção"
+
+msgid "Direct Message"
+msgstr "Mensagem direta"
+
+msgid "Unread"
+msgstr "Não lida"
+
+msgid "Open"
+msgstr "Aberta"
+
+msgid "Resolved"
+msgstr "Resolvida"
+
+msgid "Archived"
+msgstr "Arquivada"
+
+msgid "Positive"
+msgstr "Positivo"
+
+msgid "Neutral"
+msgstr "Neutro"
+
+msgid "Negative"
+msgstr "Negativo"
+
+msgid "Auto"
+msgstr "Automático"
+
+msgid "Manual"
+msgstr "Manual"
+
+#, python-format
+msgid "New %(type)s from %(sender)s"
+msgstr "Caixa de entrada: %(type)s de %(sender)s"
+
+#, python-format
+msgid "SLA overdue: %(type)s from %(sender)s"
+msgstr "Prazo de resposta vencido: %(type)s de %(sender)s"
+
+#, python-format
+msgid "Response target of %(minutes)s minutes exceeded."
+msgstr "Passou do prazo de resposta de %(minutes)s minutos."
+
+#, python-format
+msgid "You were assigned a %(type)s"
+msgstr "Item atribuído a você: %(type)s"
+
+#, python-format
+msgid "From %(sender)s: %(body)s"
+msgstr "De %(sender)s: %(body)s"
+
+msgid "Checkout discarded. Pick a plan to start a new one."
+msgstr "Pagamento descartado. Escolha um plano pra começar outro."
+
+msgid "Billing contact updated."
+msgstr "Contato de cobrança atualizado."
+
+msgid "No pending activation found."
+msgstr "Nenhuma ativação pendente."
+
+msgid "We couldn't reach the billing service. Try again in a moment."
+msgstr ""
+"Não foi possível falar com o serviço de cobrança. Tente de novo daqui a "
+"pouco."
+
+msgid "No checkout to discard."
+msgstr "Não há pagamento pra descartar."
+
+msgid "We couldn't open the billing portal. Try again in a moment."
+msgstr ""
+"Não foi possível abrir o portal de cobrança. Tente de novo daqui a pouco."
+
+msgid "Resuming the checkout your teammate started for this org."
+msgstr ""
+"Retomando o pagamento que alguém da equipe começou pra esta organização."
+
+msgid ""
+"We couldn't reach the billing service. Your change has NOT been saved, "
+"please try again in a moment."
+msgstr ""
+"Não foi possível falar com o serviço de cobrança. Sua alteração NÃO foi "
+"salva. Tente de novo daqui a pouco."
+
+msgid "Couldn't start checkout: {}"
+msgstr "Não deu pra iniciar o pagamento: {}"
+
+msgid "Manager"
+msgstr "Gestor"
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Contributor"
+msgstr "Colaborador"
+
+msgid "Viewer"
+msgstr "Leitor"
+
+#, python-format
+msgid "You've been invited to join %(org)s on Brightbean"
+msgstr "Você foi convidado pra entrar em %(org)s no Brightbean"
+
+msgid "Post submitted for approval"
+msgstr "Post enviado pra aprovação"
+
+msgid "Post changes requested"
+msgstr "Ajuste pedido no post"
+
+msgid "Post published"
+msgstr "Post publicado"
+
+msgid "Post failed"
+msgstr "Post falhou"
+
+msgid "New inbox message"
+msgstr "Mensagem nova na caixa de entrada"
+
+msgid "Inbox SLA overdue"
+msgstr "Prazo de resposta vencido na caixa de entrada"
+
+msgid "Client approval requested"
+msgstr "Aprovação do cliente pedida"
+
+msgid "Team member invited"
+msgstr "Membro da equipe convidado"
+
+msgid "Social account disconnected"
+msgstr "Conta desconectada"
+
+msgid "Report generated"
+msgstr "Relatório gerado"
+
+msgid "Engagement alert"
+msgstr "Alerta de engajamento"
+
+msgid "Mentioned in a comment"
+msgstr "Mencionado num comentário"
+
+msgid "Approval reminder"
+msgstr "Lembrete de aprovação"
+
+msgid "Stalled approval escalation"
+msgstr "Aviso de aprovação parada"
+
+msgid "Client connected accounts"
+msgstr "Cliente conectou contas"
+
+msgid "In-App"
+msgstr "No app"
+
+msgid "Webhook"
+msgstr "Webhook"
+
+msgid "Delivered"
+msgstr "Entregue"
+
+msgid "Notification preferences saved."
+msgstr "Preferências de notificação salvas."
+
+msgid "Connection link created."
+msgstr "Link de conexão criado."
+
+msgid "Connection link revoked."
+msgstr "Link de conexão revogado."
+
+msgid "Email address is required."
+msgstr "Informe o e-mail."
+
+msgid "This connection link is no longer active."
+msgstr "Este link de conexão não está mais ativo."
+
+msgid "We could not send that link right now. Please try again shortly."
+msgstr "Não deu pra enviar o link agora. Tente de novo daqui a pouco."
+
+#, python-format
+msgid "Connection link sent to %(email)s."
+msgstr "Link de conexão enviado pra %(email)s."
+
+#, python-format
+msgid "%(org)s - Connect your social accounts"
+msgstr "%(org)s - Conecte suas redes sociais"
+
+msgid "Organization name updated."
+msgstr "Nome da organização atualizado."
+
+msgid "Default timezone updated."
+msgstr "Fuso horário padrão atualizado."
+
+msgid "Organization scheduled for deletion in 14 days."
+msgstr "A organização será excluída em 14 dias."
+
+msgid ""
+"Organization deletion cancelled. Reconnect any YouTube channels removed when "
+"deletion was requested."
+msgstr ""
+"Exclusão da organização cancelada. Conecte de novo os canais do YouTube "
+"removidos quando a exclusão foi pedida."
+
+msgid "Organization name cannot be empty."
+msgstr "O nome da organização não pode ficar vazio."
+
+msgid "Invalid timezone."
+msgstr "Fuso horário inválido."
+
+#, python-format
+msgid "%(platform)s post failed to publish"
+msgstr "Falhou a publicação no %(platform)s"
+
+msgid "Not checked"
+msgstr "Não verificada"
+
+msgid "Checking"
+msgstr "Verificando"
+
+msgid "Ready"
+msgstr "Pronta"
+
+msgid "Reconnect required"
+msgstr "Precisa conectar de novo"
+
+msgid "Operator attention required"
+msgstr "Precisa de atenção da equipe"
+
+msgid "Temporary failure"
+msgstr "Falha temporária"
+
+msgid "Connected"
+msgstr "Conectada"
+
+msgid "Token Expiring"
+msgstr "Token vencendo"
+
+msgid "Disconnected"
+msgstr "Desconectada"
+
+msgid "Error"
+msgstr "Erro"
+
+msgid "This platform is not available."
+msgstr "Esta rede não está disponível."
+
+msgid "Missing authorization code or state parameter."
+msgstr "Faltou o código de autorização ou o parâmetro state."
+
+msgid "OAuth session mismatch. Please try again."
+msgstr "A sessão de autorização não confere. Tente de novo."
+
+msgid "Platform mismatch in OAuth callback."
+msgstr "A rede que voltou da autorização não confere."
+
+msgid "No accounts to select. Please start over."
+msgstr "Não há contas pra escolher. Comece de novo."
+
+msgid "Please select at least one account."
+msgstr "Escolha pelo menos uma conta."
+
+msgid "Handle and app password are required."
+msgstr "Informe o usuário e a senha de app."
+
+msgid "A DEV.to API key is required."
+msgstr "Informe a chave de API do DEV.to."
+
+msgid "Instance URL is required."
+msgstr "Informe a URL da instância."
+
+msgid "Invalid instance URL. Private or reserved addresses are not allowed."
+msgstr "URL da instância inválida. Endereço privado ou reservado não é aceito."
+
+#, python-format
+msgid "Disconnected %(name)s."
+msgstr "%(name)s desconectada."
+
+#, python-format
+msgid ""
+"Platform credentials for %(platform)s are not configured. Please contact "
+"your administrator."
+msgstr ""
+"As credenciais de %(platform)s não estão configuradas. Fale com o "
+"administrador."
+
+#, python-format
+msgid "OAuth error: %(error)s"
+msgstr "Erro na autorização: %(error)s"
+
+msgid "Invalid or expired OAuth state. Please try again."
+msgstr "A autorização expirou ou é inválida. Tente de novo."
+
+#, python-format
+msgid "Connected %(name)s successfully."
+msgstr "Conta %(name)s conectada."
+
+msgid "Failed to connect account. Please try again."
+msgstr "Não deu pra conectar a conta. Tente de novo."
+
+#, python-format
+msgid "Connected: %(names)s"
+msgstr "Contas conectadas: %(names)s"
+
+#, python-format
+msgid "Connected %(name)s on Bluesky."
+msgstr "Conta %(name)s conectada no Bluesky."
+
+msgid "Failed to connect Bluesky account. Check your handle and app password."
+msgstr ""
+"Não deu pra conectar a conta do Bluesky. Confira o usuário e a senha de app."
+
+#, python-format
+msgid "Connected %(name)s on DEV.to."
+msgstr "Conta %(name)s conectada no DEV.to."
+
+msgid "Failed to connect DEV.to account. Check your API key."
+msgstr "Não deu pra conectar a conta do DEV.to. Confira a chave de API."
+
+#, python-format
+msgid "Reconnect %(account)s first — its connection isn't healthy."
+msgstr "Conecte %(account)s de novo antes. A conexão dela está com problema."
+
+#, python-format
+msgid "Real-time updates are back on for %(account)s."
+msgstr "Atualizações em tempo real ligadas de novo pra %(account)s."
+
+msgid "Couldn't set up real-time updates. Please try again."
+msgstr "Não deu pra ligar as atualizações em tempo real. Tente de novo."
+
+#, python-format
+msgid "Disconnected %(name)s. YouTube data was deleted immediately."
+msgstr "%(name)s desconectada. Os dados do YouTube foram apagados na hora."
+
+msgid ""
+"No LinkedIn Company Pages were found for your account. Only Company Pages "
+"you administer can be connected — personal profiles connect via the LinkedIn "
+"(Personal) option. If you expected to see a Page, ask the page owner to "
+"grant you Admin access in LinkedIn → Admin tools → Manage admins, then "
+"reconnect."
+msgstr ""
+"Nenhuma Página de empresa do LinkedIn foi encontrada na sua conta. Só dá pra "
+"conectar Páginas de empresa que você administra. Perfil pessoal conecta pela "
+"opção LinkedIn (Personal). Se esperava ver uma Página, peça ao dono dela "
+"acesso de Admin em LinkedIn → Admin tools → Manage admins e conecte de novo."
+
+msgid ""
+"No Instagram Business accounts were found for your account. Only Instagram "
+"Business or Creator accounts linked to a Facebook Page can be connected "
+"through this Instagram option. If you expected to see an account, make sure "
+"it is linked to a Page you manage, then reconnect."
+msgstr ""
+"Nenhuma conta Instagram Business foi encontrada no seu perfil. Por esta "
+"opção só dá pra conectar contas Instagram Business ou Creator ligadas a uma "
+"Página do Facebook. Se esperava ver uma conta, confira se ela está ligada a "
+"uma Página que você gerencia e conecte de novo."
+
+msgid ""
+"No Facebook Pages were found for your account. Only Pages can be connected — "
+"personal profiles are not supported by the Facebook API. If you expected to "
+"see a Page, make sure you have admin access and try removing the app in "
+"Facebook Settings → Business Integrations, then reconnect."
+msgstr ""
+"Nenhuma Página do Facebook foi encontrada na sua conta. Só dá pra conectar "
+"Páginas, porque a API do Facebook não aceita perfil pessoal. Se esperava ver "
+"uma Página, confira se você é admin, remova o app em Configurações do "
+"Facebook → Integrações comerciais e conecte de novo."
+
+#, python-format
+msgid ""
+"Could not connect %(name)s: your Facebook access cannot create content for "
+"this Page."
+msgstr ""
+"Não deu pra conectar %(name)s. Seu acesso no Facebook não permite criar "
+"conteúdo nesta Página."
+
+#, python-format
+msgid ""
+"Could not connect %(name)s: the platform did not provide an account token."
+msgstr "Não deu pra conectar %(name)s. A rede não mandou o token da conta."
+
+#, python-format
+msgid "Failed to register with %(url)s. Check the URL."
+msgstr "Não deu pra registrar em %(url)s. Confira a URL."
+
+msgid "None"
+msgstr "Nenhuma"
+
+msgid "Optional"
+msgstr "Opcional"
+
+msgid "Required (Internal)"
+msgstr "Obrigatória (equipe)"
+
+msgid "Required (Internal + Client)"
+msgstr "Obrigatória (equipe + cliente)"
+
+msgid "Workspace settings updated."
+msgstr "Configurações do escritório atualizadas."
+
+msgid "Approval workflow updated."
+msgstr "Fluxo de aprovação atualizado."
+
+msgid "Invalid approval workflow mode."
+msgstr "Modo de aprovação inválido."
+
+#, python-format
+msgid "Workspace \"%(name)s\" has been archived."
+msgstr "Escritório \"%(name)s\" arquivado."
+
+#, python-format
+msgid "Workspace \"%(name)s\" has been restored."
+msgstr "Escritório \"%(name)s\" restaurado."
+
+#, python-format
+msgid "Workspace \"%(name)s\" has been permanently deleted."
+msgstr "Escritório \"%(name)s\" excluído de vez."
+
+msgid "Cannot archive the last workspace in the organization."
+msgstr "Não dá pra arquivar o último escritório da organização."
+
+msgid "Cannot delete the last workspace in the organization."
+msgstr "Não dá pra excluir o último escritório da organização."
+
+msgid "Logo must be a JPEG, PNG, WebP, or GIF image."
+msgstr "O logo precisa ser JPEG, PNG, WebP ou GIF."
+
+msgid "Logo must be under 2 MB."
+msgstr "O logo precisa ter menos de 2 MB."
+
+msgid "A comment is required for bulk rejection."
+msgstr "Escreva um comentário pra recusar em lote."
+
+msgid "A comment is required when rejecting a post."
+msgstr "Escreva um comentário pra recusar o post."
+
+msgid "A comment is required when requesting a hold."
+msgstr "Escreva um comentário pra pedir espera."
+
+msgid "A comment is required when requesting changes."
+msgstr "Escreva um comentário pra pedir ajuste."
+
+#, python-format
+msgid "%(n)s post approved"
+msgid_plural "%(n)s posts approved"
+msgstr[0] "%(n)s post aprovado"
+msgstr[1] "%(n)s posts aprovados"
+
+#, python-format
+msgid "%(n)s post rejected"
+msgid_plural "%(n)s posts rejected"
+msgstr[0] "%(n)s post recusado"
+msgstr[1] "%(n)s posts recusados"
+
+msgid "{n} post failed to publish"
+msgid_plural "{n} posts failed to publish"
+msgstr[0] "{n} post não foi publicado"
+msgstr[1] "{n} posts não foram publicados"
+
+msgid "Your daily digest: {n} notification"
+msgid_plural "Your daily digest: {n} notifications"
+msgstr[0] "Resumo do dia: {n} notificação"
+msgstr[1] "Resumo do dia: {n} notificações"
+
+#: apps/calendar/views.py
+msgid "workspace"
+msgstr "escritório"
+
+#. Formato de data do Django (mês e ano no cabeçalho do calendário)
+#: apps/calendar/views.py
+msgid "F Y"
+msgstr "F \\d\\e Y"
+
+#: apps/calendar/views.py
+msgid "M d"
+msgstr "d M"
+
+#: apps/calendar/views.py
+msgid "M d, Y"
+msgstr "d M Y"
+
+#: apps/calendar/views.py
+msgid "l, F d, Y"
+msgstr "l, d \\d\\e F \\d\\e Y"
+
+#. Formatos de data do filtro date do Django, no jeito brasileiro.
+msgid "M j, g:i A"
+msgstr "j M, H:i"
+
+msgid "F j, Y"
+msgstr "j \\d\\e F \\d\\e Y"
+
+msgid "M j, Y g:i A"
+msgstr "j M Y, H:i"
+
+msgid "l, j F"
+msgstr "l, j \\d\\e F"
+
+msgid "N j, Y g:i A"
+msgstr "j M Y, H:i"
+
+msgid "subscribers"
+msgstr "inscritos"
+
+msgid "followers"
+msgstr "seguidores"
+
+msgid "Disconnect"
+msgstr "Desconectar"
+
+msgid "Disconnect <strong>%(nome)s</strong>?"
+msgstr "Desconectar <strong>%(nome)s</strong>?"
+
+msgid "This revokes BrightBean's access to the account."
+msgstr "Isso tira o acesso do BrightBean a esta conta."
+
+msgid ""
+"This removes the account from BrightBean only. To revoke our access "
+"entirely, remove BrightBean in Facebook &rsaquo; Settings &rsaquo; Apps and "
+"Websites."
+msgstr ""
+"Isso tira a conta só do BrightBean. Pra cortar o acesso de vez, remova o "
+"BrightBean no Facebook em Configurações › Apps e sites."
+
+msgid ""
+"This removes the account from BrightBean only. To revoke our access "
+"entirely, remove BrightBean in your %(rede)s settings."
+msgstr ""
+"Isso tira a conta só do BrightBean. Pra cortar o acesso de vez, remova o "
+"BrightBean nas configurações do %(rede)s."
+
+msgid ""
+"YouTube data, analytics and copied comments are deleted immediately, "
+"including notification copies. Your original uploads and posts shared with "
+"other channels stay."
+msgstr ""
+"Os dados do YouTube, os resultados e os comentários copiados são apagados na "
+"hora, junto com as cópias nos avisos. Os vídeos originais e os posts que "
+"também foram pra outras contas ficam."
+
+msgid ""
+"Its analytics, inbox messages and posts made only for it are deleted from "
+"BrightBean. Posts shared with other channels stay."
+msgstr ""
+"Os resultados, as mensagens da caixa de entrada e os posts feitos só pra "
+"esta conta são apagados do BrightBean. Os posts que também foram pra outras "
+"contas ficam."
+
+msgid "Disconnecting…"
+msgstr "Desconectando…"
+
+msgid "Some features are unavailable."
+msgstr "Algumas funções não estão disponíveis."
+
+msgid "This account was connected without %(escopos)s."
+msgstr "Esta conta foi conectada sem %(escopos)s."
+
+msgid ""
+"Anything relying on them will fail until the permission is granted — "
+"reconnect to try again."
+msgstr ""
+"O que depende disso vai falhar até a permissão ser dada. Reconecte pra "
+"tentar de novo."
+
+msgid ""
+"Instagram DM access is unavailable for this connection. Contact your "
+"administrator to enable it."
+msgstr ""
+"As mensagens diretas do Instagram não estão liberadas nesta conexão. Fale "
+"com o administrador."
+
+msgid ""
+"DMs unavailable: grant messaging access on the linked Facebook Page, then "
+"reconnect this account."
+msgstr ""
+"Mensagens diretas indisponíveis. Libere as mensagens na página do Facebook "
+"ligada a esta conta e reconecte."
+
+msgid "Some real-time inbox updates are unavailable."
+msgstr "Parte das novidades da caixa de entrada não chega na hora."
+
+msgid "We couldn't set up real-time updates for this account."
+msgstr "Não deu pra ligar as novidades na hora nesta conta."
+
+msgid ""
+"Activity with the required permissions can still arrive through polling."
+msgstr ""
+"O que tem permissão continua chegando, só que com alguns minutos de atraso."
+
+msgid "Trying…"
+msgstr "Tentando…"
+
+msgid ""
+"Set recurring time slots for when queued posts are automatically published."
+msgstr "Marque os horários fixos em que os posts da fila são publicados."
+
+msgid "Disable %(dia)s"
+msgstr "Desligar %(dia)s"
+
+msgid "Enable %(dia)s"
+msgstr "Ligar %(dia)s"
+
+msgid "Click to edit"
+msgstr "Clique pra editar"
+
+msgid "Remove slot"
+msgstr "Tirar horário"
+
+msgid "Add time slot"
+msgstr "Pôr horário"
+
+msgid "Select Account"
+msgid_plural "Select Accounts"
+msgstr[0] "Escolha a conta"
+msgstr[1] "Escolha as contas"
+
+msgid ""
+"Your %(rede_nome)s login has access to multiple accounts. Select which one "
+"to connect."
+msgid_plural ""
+"Your %(rede_nome)s login has access to multiple accounts. Select which ones "
+"to connect."
+msgstr[0] ""
+"Seu login do %(rede_nome)s tem acesso a mais de uma conta. Escolha qual "
+"conectar."
+msgstr[1] ""
+"Seu login do %(rede_nome)s tem acesso a mais de uma conta. Escolha quais "
+"conectar."
+
+msgid "Select all publishable"
+msgstr "Marcar todas que publicam"
+
+msgid "Clear"
+msgstr "Limpar"
+
+msgid "Missing Facebook content publishing access"
+msgstr "Falta a permissão de publicar no Facebook"
+
+msgid "Already connected &middot; select to refresh"
+msgstr "Já conectada · marque pra atualizar"
+
+msgid ""
+"DMs unavailable: grant messaging access on the linked Facebook Page, then "
+"reconnect."
+msgstr ""
+"Mensagens diretas indisponíveis. Libere as mensagens na página do Facebook "
+"ligada e reconecte."
+
+msgid "Connect Selected"
+msgstr "Conectar as marcadas"
+
+msgid "Connecting…"
+msgstr "Conectando…"
+
+msgid "Back"
+msgstr "Voltar"
+
+msgid ""
+"Bluesky uses app passwords for authentication. You can create one in your "
+"Bluesky account settings."
+msgstr ""
+"O Bluesky entra com senha de app. Você cria uma nas configurações da sua "
+"conta do Bluesky."
+
+msgid "Your full Bluesky handle including domain"
+msgstr "Seu usuário do Bluesky completo, com o domínio"
+
+msgid ""
+"Generate one in Bluesky at Settings &rarr; Privacy and Security &rarr; App "
+"Passwords"
+msgstr ""
+"Crie uma no Bluesky em Configurações → Privacidade e segurança → Senhas de "
+"app"
+
+msgid ""
+"App passwords are separate from your main password. They can be revoked at "
+"any time without affecting your Bluesky account."
+msgstr ""
+"A senha de app é separada da senha principal. Dá pra cancelar a qualquer "
+"hora sem mexer na sua conta do Bluesky."
+
+msgid "Connect Social Account"
+msgstr "Conectar conta"
+
+msgid "Back to Social Accounts"
+msgstr "Voltar para contas"
+
+msgid "Connect a Platform"
+msgstr "Conectar uma rede"
+
+msgid "Select a platform to connect your social media account."
+msgstr "Escolha a rede que você quer conectar."
+
+msgid "Your Pages &amp; Groups"
+msgstr "Suas páginas e grupos"
+
+msgid "For accounts linked to a Facebook Page"
+msgstr "Pra conta ligada a uma página do Facebook"
+
+msgid "Sign in with Instagram &middot; no Facebook needed"
+msgstr "Entra pelo Instagram · sem Facebook"
+
+msgid "Videos &amp; Shorts"
+msgstr "Vídeos e Shorts"
+
+msgid "Pins &amp; Boards"
+msgstr "Pins e pastas"
+
+msgid "Text &amp; Media"
+msgstr "Texto e mídia"
+
+msgid "Articles &amp; posts"
+msgstr "Artigos e posts"
+
+msgid "Not Configured"
+msgstr "Não configurada"
+
+msgid "Platform credentials not configured. Contact your administrator."
+msgstr "Essa rede ainda não foi ligada no servidor. Fale com o administrador."
+
+msgid "Connect DEV.to"
+msgstr "Conectar DEV.to"
+
+msgid ""
+"DEV.to authenticates with a personal API key. Generate one under Settings "
+"&rarr; Extensions &rarr; DEV Community API Keys."
+msgstr ""
+"O DEV.to entra com uma chave da API pessoal. Crie uma em Settings → "
+"Extensions → DEV Community API Keys."
+
+msgid "API Key"
+msgstr "Chave da API"
+
+msgid "your DEV.to API key"
+msgstr "sua chave da API do DEV.to"
+
+msgid ""
+"Create one at DEV.to &rarr; Settings &rarr; Extensions &rarr; DEV Community "
+"API Keys."
+msgstr "Crie uma no DEV.to em Settings → Extensions → DEV Community API Keys."
+
+msgid ""
+"Posts publish as DEV.to articles (title + Markdown body). The API key can be "
+"revoked at any time from your DEV.to settings."
+msgstr ""
+"Os posts saem como artigos do DEV.to (título e texto em Markdown). Dá pra "
+"cancelar a chave a qualquer hora nas configurações do DEV.to."
+
+msgid "Manage connected social media accounts for this workspace."
+msgstr "As redes conectadas a este escritório."
+
+msgid "Connect Account"
+msgstr "Conectar conta"
+
+msgid "%(n)s account connected."
+msgid_plural "%(n)s accounts connected."
+msgstr[0] "%(n)s conta conectada."
+msgstr[1] "%(n)s contas conectadas."
+
+msgid "Health checks run automatically every 6 hours."
+msgstr "A conexão é conferida sozinha a cada 6 horas."
+
+msgid "No accounts connected yet"
+msgstr "Nenhuma conta conectada ainda"
+
+msgid ""
+"Connect your social media accounts to start publishing content, tracking "
+"engagement, and managing your inbox."
+msgstr ""
+"Conecte as redes do escritório pra publicar, ver os resultados e responder "
+"mensagens."
+
+msgid "Connect Your First Account"
+msgstr "Conectar a primeira conta"
+
+msgid ""
+"Mastodon is federated, enter your profile URL to begin the connection "
+"process."
+msgstr "O Mastodon é federado. Digite o endereço do seu perfil pra começar."
+
+msgid "Profile URL"
+msgstr "Endereço do perfil"
+
+msgid "The Mastodon instance where your account lives"
+msgstr "O servidor do Mastodon onde fica sua conta"
+
+msgid ""
+"After entering your instance URL, you'll be redirected to your Mastodon "
+"instance to authorize access. We request <strong>read</strong>, "
+"<strong>write</strong>, and <strong>follow</strong> permissions."
+msgstr ""
+"Depois de digitar o endereço, você vai pro seu servidor do Mastodon pra "
+"liberar o acesso. Pedimos permissão de <strong>ler</strong>, "
+"<strong>escrever</strong> e <strong>seguir</strong>."
+
+msgid "Continue to Mastodon"
+msgstr "Seguir pro Mastodon"
+
+msgid "Mon"
+msgstr "Seg"
+
+msgid "Tue"
+msgstr "Ter"
+
+msgid "Wed"
+msgstr "Qua"
+
+msgid "Thu"
+msgstr "Qui"
+
+msgid "Fri"
+msgstr "Sex"
+
+msgid "Sat"
+msgstr "Sáb"
+
+msgid "Sun"
+msgstr "Dom"

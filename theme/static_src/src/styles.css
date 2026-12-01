@@ -4,6 +4,21 @@
 @source "../../../templates/**/*.html";
 @source "../../../apps/**/templates/**/*.html";
 
+/* Ciranda: as classes orange-* do Tailwind usadas nos templates viram o mesmo verde. */
+@theme {
+  --color-orange-50: #ECF5F0;
+  --color-orange-100: #D3E8DC;
+  --color-orange-200: #A8D1BA;
+  --color-orange-300: #74B492;
+  --color-orange-400: #3F8F69;
+  --color-orange-500: #0F5D3E;
+  --color-orange-600: #0C4D33;
+  --color-orange-700: #0A3F2A;
+  --color-orange-800: #083221;
+  --color-orange-900: #062619;
+  --color-orange-950: #03160E;
+}
+
 /* ═══════════════════════════════════════════════════════════════
    WHITE-LABEL TOKEN ARCHITECTURE
    Layer 1 → Brand Tokens   (swap these to white-label)
@@ -13,17 +28,17 @@
    ═══════════════════════════════════════════════════════════════ */
 
 :root {
-  /* Brand Tokens - BrightBean Orange */
-  --brand-50:  #FFF7ED;
-  --brand-100: #FFEDD5;
-  --brand-200: #FED7AA;
-  --brand-300: #FDBA74;
-  --brand-400: #FB923C;
-  --brand-500: #F97316;
-  --brand-600: #EA580C;
-  --brand-700: #C2410C;
-  --brand-800: #9A3412;
-  --brand-900: #7C2D12;
+  /* Brand Tokens - Ciranda (verde do Lex #0F5D3E, troca de 01/12/2026) */
+  --brand-50:  #ECF5F0;
+  --brand-100: #D3E8DC;
+  --brand-200: #A8D1BA;
+  --brand-300: #74B492;
+  --brand-400: #3F8F69;
+  --brand-500: #0F5D3E;
+  --brand-600: #0C4D33;
+  --brand-700: #0A3F2A;
+  --brand-800: #083221;
+  --brand-900: #062619;
 
   /* Brand Tokens - BrightBean Green (the bean in the logo) — used for
      selection controls (checkboxes, toggle switches) */
@@ -99,7 +114,7 @@
   --shadow-md:  0 4px 6px rgba(23,20,18,0.06), 0 2px 4px rgba(23,20,18,0.04);
   --shadow-lg:  0 10px 15px rgba(23,20,18,0.08), 0 4px 6px rgba(23,20,18,0.04);
   --shadow-xl:  0 20px 25px rgba(23,20,18,0.08), 0 8px 10px rgba(23,20,18,0.04);
-  --shadow-primary: 0 4px 14px rgba(249,115,22,0.28);
+  --shadow-primary: 0 4px 14px rgba(15, 93, 62,0.28);
 
   /* Radii */
   --radius-sm:   0.25rem;
@@ -132,7 +147,7 @@ body {
 .auth-bg {
   background-color: var(--surface-1);
   background-image:
-    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(249,115,22,0.08), transparent),
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(15, 93, 62,0.08), transparent),
     radial-gradient(ellipse 60% 40% at 100% 100%, rgba(20,184,166,0.04), transparent);
 }
 
@@ -272,7 +287,7 @@ img.sidebar-logo-mark {
 .btn-primary-lift:hover {
   background: var(--primary-hover) !important;
   transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(249,115,22,0.35);
+  box-shadow: 0 6px 20px rgba(15, 93, 62,0.35);
 }
 
 .card-hover-lift {
@@ -424,7 +439,7 @@ img.sidebar-logo-mark {
 .btn-brand:hover {
   background: var(--primary-hover);
   transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(249,115,22,0.35);
+  box-shadow: 0 6px 20px rgba(15, 93, 62,0.35);
 }
 .btn-brand:active {
   transform: translateY(0);

@@ -67,7 +67,7 @@
             <div>
                 <h3 class="text-sm font-semibold mb-1" style="color: var(--error-500, #EF4444);">Deletion scheduled</h3>
                 <p class="text-sm" style="color: var(--text-secondary);">
-                    This organization is scheduled for deletion on <strong>{{ organization.deletion_scheduled_for|date:"F j, Y" }}</strong>.
+                    This organization is scheduled for deletion on <strong>{{ organization.deletion_scheduled_for|date:_("F j, Y") }}</strong>.
                     All workspaces, posts, social accounts, media, and team data will be permanently removed after this date.
                     YouTube connections and API data have already been deleted. Cancelling will require reconnecting YouTube.
                 </p>

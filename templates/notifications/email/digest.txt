@@ -1,12 +1,12 @@
-{{ heading }}
-{{ date|date:"N j, Y" }} - {{ total }} item{{ total|pluralize }}
+{% load i18n %}{{ heading }}
+{{ date|date:_("N j, Y") }} - {% blocktranslate count n=total trimmed %}{{ n }} item{% plural %}{{ n }} items{% endblocktranslate %}
 {% for n in notifications %}
-- {{ n.title }}{% if n.body %}: {{ n.body|truncatewords:20 }}{% endif %} ({{ n.created_at|timesince }} ago)
+- {{ n.title }}{% if n.body %}: {{ n.body|truncatewords:20 }}{% endif %} ({% blocktranslate with tempo=n.created_at|timesince trimmed %}{{ tempo }} ago{% endblocktranslate %})
 {% endfor %}{% if overflow %}
-...and {{ overflow }} more.
+...{% blocktranslate with resto=overflow trimmed %}and {{ resto }} more.{% endblocktranslate %}
 {% endif %}
-View all: {{ app_url }}/notifications/
+{% translate "View all:" %} {{ app_url }}/notifications/
 
 ---
-You received this because of your notification settings.
-Manage preferences: {{ app_url }}/notifications/preferences/
+{% translate "You received this because of your notification settings." %}
+{% translate "Manage preferences:" %} {{ app_url }}/notifications/preferences/

@@ -23,6 +23,7 @@ from django.core.mail import EmailMultiAlternatives
 from django.db.models import Count, F, Min, Q
 from django.template.loader import render_to_string
 from django.utils import timezone
+from django.utils.translation import ngettext
 
 from apps.common.mail import EmailNotSentError, send_or_raise
 from apps.settings_manager.defaults import APP_DEFAULTS
@@ -502,7 +503,8 @@ def _digest_heading(event_type: str | None, count: int) -> str:
     has no per-event heading to use.
     """
     singular, plural = DAILY_DIGEST_HEADINGS if event_type is None else BATCH_HEADINGS[event_type]
-    return (singular if count == 1 else plural).format(n=count)
+    # Os textos são msgids do catálogo: ngettext devolve a forma certa já traduzida.
+    return ngettext(singular, plural, count).format(n=count)
 
 
 def _last_daily_send_boundary(now, tz_name: str):

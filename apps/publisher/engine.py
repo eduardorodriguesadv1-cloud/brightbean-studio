@@ -30,6 +30,7 @@ from django.db import transaction
 from django.db.models import F
 from django.db.models.functions import Coalesce
 from django.utils import timezone
+from django.utils.translation import gettext as _
 
 from apps.common.db import in_worker_thread, release_idle_connection
 from apps.common.worker import SHUTDOWN_REQUESTED
@@ -1094,7 +1095,7 @@ class PublishEngine:
             notify(
                 author,
                 EventType.POST_FAILED,
-                title=f"{platform} post failed to publish",
+                title=_("%(platform)s post failed to publish") % {"platform": platform},
                 body=platform_post.publish_error,
                 data={
                     "post_id": str(platform_post.post_id),

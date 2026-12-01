@@ -68,7 +68,7 @@
         {% if cancel_at %}
         <div class="mt-4">
             <div class="text-xs font-semibold uppercase tracking-wide mb-1.5" style="color: var(--text-tertiary);">Access ends</div>
-            <div class="text-sm" style="color: var(--text-primary);">{{ cancel_at|date:"F j, Y" }}</div>
+            <div class="text-sm" style="color: var(--text-primary);">{{ cancel_at|date:_("F j, Y") }}</div>
             <div class="text-xs mt-1" style="color: var(--text-secondary);">
                 You'll keep full Intelligence access until then, after which the subscription will be canceled and tool calls will stop.
             </div>
@@ -76,7 +76,7 @@
         {% elif subscription.current_period_end %}
         <div class="mt-4">
             <div class="text-xs font-semibold uppercase tracking-wide mb-1.5" style="color: var(--text-tertiary);">Current period ends</div>
-            <div class="text-sm" style="color: var(--text-primary);">{{ subscription.current_period_end|date:"F j, Y" }}</div>
+            <div class="text-sm" style="color: var(--text-primary);">{{ subscription.current_period_end|date:_("F j, Y") }}</div>
         </div>
         {% endif %}
     </div>

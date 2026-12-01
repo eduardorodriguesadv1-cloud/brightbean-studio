@@ -6,6 +6,7 @@ import re
 from django.contrib.auth.decorators import login_required
 from django.http import FileResponse, Http404, HttpResponse
 from django.shortcuts import get_object_or_404, render
+from django.utils.translation import gettext, ngettext
 from django.views.decorators.http import require_GET, require_POST
 
 from apps.common.htmx import toast_response
@@ -29,6 +30,17 @@ def _get_workspace(request, workspace_id):
     if not WorkspaceMembership.objects.filter(user=request.user, workspace=workspace).exists():
         raise PermissionDenied("You do not have access to this workspace.")
     return workspace
+
+
+def _error_text(exc):
+    """Translated text of a service ``ValueError`` for the toast.
+
+    The services raise English sentences (the API shows them as they are).
+    They are msgids in the catalog, so the screen gets them translated here.
+    ``gettext("")`` would return the catalog header, hence the guard.
+    """
+    text = str(exc)
+    return gettext(text) if text else text
 
 
 def _toast_response(*, tone, title, body="", refresh=None):
@@ -58,16 +70,19 @@ def approve(request, workspace_id, post_id):
     try:
         moved = services.approve_post(post, request.user, workspace, comment_text)
     except ValueError as e:
-        return _toast_response(tone="error", title="Couldn't approve", body=str(e))
+        return _toast_response(tone="error", title=gettext("Couldn't approve"), body=_error_text(e))
 
     if not moved:
-        return _toast_response(tone="warn", title="Nothing to update", body="This post was already actioned.")
+        return _toast_response(tone="warn", title=gettext("Nothing to update"), body=gettext("This post was already actioned."))
 
     if post.platform_posts.filter(status="pending_client").exists():
         return _toast_response(
-            tone="success", title="Approved internally", body="Sent for client sign-off", refresh="approvalAction"
+            tone="success",
+            title=gettext("Approved internally"),
+            body=gettext("Sent for client sign-off"),
+            refresh="approvalAction",
         )
-    return _toast_response(tone="success", title="Approved", body="Ready to publish", refresh="approvalAction")
+    return _toast_response(tone="success", title=gettext("Approved"), body=gettext("Ready to publish"), refresh="approvalAction")
 
 
 @login_required
@@ -82,13 +97,16 @@ def request_changes_view(request, workspace_id, post_id):
     try:
         moved = services.request_changes(post, request.user, workspace, comment_text)
     except ValueError as e:
-        return _toast_response(tone="error", title="Couldn't send back", body=str(e))
+        return _toast_response(tone="error", title=gettext("Couldn't send back"), body=_error_text(e))
 
     if not moved:
-        return _toast_response(tone="warn", title="Nothing to update", body="This post was already actioned.")
+        return _toast_response(tone="warn", title=gettext("Nothing to update"), body=gettext("This post was already actioned."))
 
     return _toast_response(
-        tone="info", title="Sent back for changes", body="The author was notified", refresh="approvalAction"
+        tone="info",
+        title=gettext("Sent back for changes"),
+        body=gettext("The author was notified"),
+        refresh="approvalAction",
     )
 
 
@@ -104,13 +122,16 @@ def reject(request, workspace_id, post_id):
     try:
         moved = services.reject_post(post, request.user, workspace, comment_text)
     except ValueError as e:
-        return _toast_response(tone="error", title="Couldn't reject", body=str(e))
+        return _toast_response(tone="error", title=gettext("Couldn't reject"), body=_error_text(e))
 
     if not moved:
-        return _toast_response(tone="warn", title="Nothing to update", body="This post was already actioned.")
+        return _toast_response(tone="warn", title=gettext("Nothing to update"), body=gettext("This post was already actioned."))
 
     return _toast_response(
-        tone="error", title="Post rejected", body="The author was notified", refresh="approvalAction"
+        tone="error",
+        title=gettext("Post rejected"),
+        body=gettext("The author was notified"),
+        refresh="approvalAction",
     )
 
 
@@ -124,9 +145,9 @@ def resume(request, workspace_id, post_id):
 
     moved = services.resume_hold(post, request.user, workspace)
     if not moved:
-        return _toast_response(tone="warn", title="Nothing to update", body="This post is not on hold.")
+        return _toast_response(tone="warn", title=gettext("Nothing to update"), body=gettext("This post is not on hold."))
 
-    return _toast_response(tone="success", title="Hold lifted", body="Back to approved", refresh="approvalAction")
+    return _toast_response(tone="success", title=gettext("Hold lifted"), body=gettext("Back to approved"), refresh="approvalAction")
 
 
 @login_required
@@ -139,7 +160,7 @@ def bulk_action(request, workspace_id):
     post_ids = request.POST.getlist("post_ids")
 
     if not post_ids:
-        return _toast_response(tone="warn", title="No posts selected")
+        return _toast_response(tone="warn", title=gettext("No posts selected"))
 
     if action == "approve":
         results = services.bulk_approve(post_ids, request.user, workspace)
@@ -148,26 +169,31 @@ def bulk_action(request, workspace_id):
         try:
             results = services.bulk_reject(post_ids, request.user, workspace, comment_text)
         except ValueError as e:
-            return _toast_response(tone="error", title="Couldn't reject", body=str(e))
+            return _toast_response(tone="error", title=gettext("Couldn't reject"), body=_error_text(e))
     else:
-        return _toast_response(tone="error", title="Invalid action")
+        return _toast_response(tone="error", title=gettext("Invalid action"))
 
     n = sum(1 for _, success, _ in results if success)
-    plural = "s" if n != 1 else ""
 
     if n == 0:
         return _toast_response(
-            tone="warn", title="Nothing to update", body="None were still pending.", refresh="bulkActionComplete"
+            tone="warn",
+            title=gettext("Nothing to update"),
+            body=gettext("None were still pending."),
+            refresh="bulkActionComplete",
         )
     if action == "approve":
         return _toast_response(
             tone="success",
-            title=f"{n} post{plural} approved",
-            body="Moved to the next stage",
+            title=ngettext("%(n)s post approved", "%(n)s posts approved", n) % {"n": n},
+            body=gettext("Moved to the next stage"),
             refresh="bulkActionComplete",
         )
     return _toast_response(
-        tone="error", title=f"{n} post{plural} rejected", body="Creators notified", refresh="bulkActionComplete"
+        tone="error",
+        title=ngettext("%(n)s post rejected", "%(n)s posts rejected", n) % {"n": n},
+        body=gettext("Creators notified"),
+        refresh="bulkActionComplete",
     )
 
 

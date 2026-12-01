@@ -4,15 +4,16 @@ import uuid
 from django.conf import settings
 from django.db import models
 from django.utils import timezone
+from django.utils.translation import gettext_lazy as _
 
 from apps.common.managers import OrgScopedManager
 
 
 class OrgMembership(models.Model):
     class OrgRole(models.TextChoices):
-        OWNER = "owner", "Owner"
-        ADMIN = "admin", "Admin"
-        MEMBER = "member", "Member"
+        OWNER = "owner", _("Owner")
+        ADMIN = "admin", _("Admin")
+        MEMBER = "member", _("Member")
 
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     user = models.ForeignKey(
@@ -41,12 +42,12 @@ class OrgMembership(models.Model):
 
 class WorkspaceMembership(models.Model):
     class WorkspaceRole(models.TextChoices):
-        OWNER = "owner", "Owner"
-        MANAGER = "manager", "Manager"
-        EDITOR = "editor", "Editor"
-        CONTRIBUTOR = "contributor", "Contributor"
-        CLIENT = "client", "Client"
-        VIEWER = "viewer", "Viewer"
+        OWNER = "owner", _("Owner")
+        MANAGER = "manager", _("Manager")
+        EDITOR = "editor", _("Editor")
+        CONTRIBUTOR = "contributor", _("Contributor")
+        CLIENT = "client", _("Client")
+        VIEWER = "viewer", _("Viewer")
 
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     user = models.ForeignKey(

@@ -1,0 +1,569 @@
+# Fragmento composer (templates/composer menos compose.html), Ciranda Juridica 01/12/2026
+msgid ""
+msgstr ""
+"Project-Id-Version: brightbean composer\n"
+"PO-Revision-Date: 2026-12-01 00:00-0300\n"
+"Last-Translator: Ciranda\n"
+"Language-Team: pt-BR\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Content Categories"
+msgstr "Categorias de conteúdo"
+
+msgid "Organize posts by category for calendar filtering and queue scheduling."
+msgstr "Organize os posts por categoria para filtrar o calendário e agendar pela fila."
+
+msgid "Back to Calendar"
+msgstr "Voltar ao calendário"
+
+msgid "Add Category"
+msgstr "Nova categoria"
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "e.g., Educational"
+msgstr "ex.: Educativo"
+
+msgid "Color"
+msgstr "Cor"
+
+msgid "Save"
+msgstr "Salvar"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+#, python-format
+msgid "%(n)s post"
+msgid_plural "%(n)s posts"
+msgstr[0] "%(n)s post"
+msgstr[1] "%(n)s posts"
+
+msgid "Delete this category?"
+msgstr "Excluir esta categoria?"
+
+msgid "No categories yet"
+msgstr "Nenhuma categoria ainda"
+
+msgid "Create categories to organize your posts."
+msgstr "Crie categorias para organizar seus posts."
+
+msgid "Create"
+msgstr "Criar"
+
+msgid "New Idea"
+msgstr "Nova ideia"
+
+msgid "Ideas"
+msgstr "Ideias"
+
+msgid "Templates"
+msgstr "Modelos"
+
+msgid "Feeds"
+msgstr "Feeds"
+
+msgid "Tags"
+msgstr "Etiquetas"
+
+msgid "Search tags..."
+msgstr "Buscar etiquetas..."
+
+msgid "No tags yet"
+msgstr "Nenhuma etiqueta ainda"
+
+msgid "No matching tags"
+msgstr "Nenhuma etiqueta encontrada"
+
+msgid "Create new tag"
+msgstr "Criar etiqueta"
+
+msgid "Tag name..."
+msgstr "Nome da etiqueta..."
+
+msgid "Close"
+msgstr "Fechar"
+
+msgid "Create Idea"
+msgstr "Criar ideia"
+
+msgid "Search or create tag..."
+msgstr "Busque ou crie uma etiqueta..."
+
+msgid "No tags yet. Type to create one."
+msgstr "Nenhuma etiqueta ainda. Digite para criar uma."
+
+msgid "Create \"<span x-text=\"createTagSearch.trim()\"></span>\""
+msgstr "Criar \"<span x-text=\"createTagSearch.trim()\"></span>\""
+
+msgid "Give your idea a title"
+msgstr "Dê um título para a ideia"
+
+msgid "Let it flow... or"
+msgstr "Escreva à vontade... ou"
+
+msgid "Preview"
+msgstr "Prévia"
+
+msgid "Remove"
+msgstr "Remover"
+
+msgid "Drag &amp; drop"
+msgstr "Arraste e solte"
+
+msgid "Add another file"
+msgstr "Adicionar outro arquivo"
+
+msgid "or <strong style=\"color: var(--primary); cursor: pointer;\">select a file</strong>"
+msgstr "ou <strong style=\"color: var(--primary); cursor: pointer;\">escolha um arquivo</strong>"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "Search emoji..."
+msgstr "Buscar emoji..."
+
+msgid "Create Post"
+msgstr "Criar post"
+
+msgid "Save Idea"
+msgstr "Salvar ideia"
+
+msgid "Edit Idea"
+msgstr "Editar ideia"
+
+msgid "Create \"<span x-text=\"editTagSearch.trim()\"></span>\""
+msgstr "Criar \"<span x-text=\"editTagSearch.trim()\"></span>\""
+
+msgid "Delete"
+msgstr "Excluir"
+
+msgid "Delete idea?"
+msgstr "Excluir ideia?"
+
+msgid "This action cannot be undone. The idea and all associated data will be permanently removed."
+msgstr "Não dá para desfazer. A ideia e tudo o que está ligado a ela serão apagados de vez."
+
+msgid "Deleting…"
+msgstr "Excluindo…"
+
+msgid "Copy to clipboard"
+msgstr "Copiar"
+
+msgid "Use Template"
+msgstr "Usar modelo"
+
+msgid "By"
+msgstr "Por"
+
+msgid "Unassigned"
+msgstr "Sem coluna"
+
+msgid "Request validation failed."
+msgstr "Os dados enviados não passaram na validação."
+
+msgid "Request failed."
+msgstr "Não deu certo."
+
+msgid "Security token missing. Please reload the page."
+msgstr "Token de segurança ausente. Recarregue a página."
+
+msgid "Idea form is missing."
+msgstr "O formulário da ideia não foi encontrado."
+
+msgid "Idea form action is missing."
+msgstr "O formulário da ideia está sem destino."
+
+msgid "Could not refresh board."
+msgstr "Não foi possível atualizar o quadro."
+
+msgid "Could not save the idea. Please try again."
+msgstr "Não foi possível salvar a ideia. Tente de novo."
+
+msgid "Could not save the idea before creating a post."
+msgstr "Não foi possível salvar a ideia antes de criar o post."
+
+msgid "Could not open the composer for this idea."
+msgstr "Não foi possível abrir o editor para esta ideia."
+
+msgid "Could not create a post from this idea. Please try again."
+msgstr "Não foi possível criar um post a partir desta ideia. Tente de novo."
+
+msgid "Idea is missing."
+msgstr "Ideia não encontrada."
+
+msgid "Could not create a post from this idea."
+msgstr "Não foi possível criar um post a partir desta ideia."
+
+msgid "Could not delete the idea. Please try again."
+msgstr "Não foi possível excluir a ideia. Tente de novo."
+
+msgid "Could not create column. Please try again."
+msgstr "Não foi possível criar a coluna. Tente de novo."
+
+msgid "Could not delete column. Please try again."
+msgstr "Não foi possível excluir a coluna. Tente de novo."
+
+msgid "One of the files failed to upload. Please try again."
+msgstr "Um dos arquivos não subiu. Tente de novo."
+
+msgid "Import from CSV"
+msgstr "Importar de CSV"
+
+msgid "Bulk import posts from a CSV or TSV file."
+msgstr "Importe vários posts de uma vez a partir de um arquivo CSV ou TSV."
+
+msgid "Upload CSV File"
+msgstr "Enviar arquivo CSV"
+
+msgid "Drop your CSV file here, or <label for=\"csv-file\" class=\"font-semibold cursor-pointer\" style=\"color: var(--primary);\">browse</label>"
+msgstr "Solte o arquivo CSV aqui ou <label for=\"csv-file\" class=\"font-semibold cursor-pointer\" style=\"color: var(--primary);\">procure no computador</label>"
+
+msgid "Supports .csv and .tsv files"
+msgstr "Aceita arquivos .csv e .tsv"
+
+msgid "Expected columns:"
+msgstr "Colunas esperadas:"
+
+msgid "Upload &amp; Map Columns"
+msgstr "Enviar e ligar colunas"
+
+msgid "Drafts"
+msgstr "Rascunhos"
+
+#, python-format
+msgid "%(n)s draft"
+msgid_plural "%(n)s drafts"
+msgstr[0] "%(n)s rascunho"
+msgstr[1] "%(n)s rascunhos"
+
+msgid "New Post"
+msgstr "Novo post"
+
+msgid "(No caption)"
+msgstr "(Sem legenda)"
+
+#, python-format
+msgid "%(tempo)s ago"
+msgstr "há %(tempo)s"
+
+#, python-format
+msgid "by %(nome)s"
+msgstr "por %(nome)s"
+
+msgid "Proposed publishing time"
+msgstr "Horário sugerido de publicação"
+
+msgid "Proposed Publishing"
+msgstr "Sugestão de publicação"
+
+msgid "No drafts"
+msgstr "Nenhum rascunho"
+
+msgid "Start composing to create your first draft"
+msgstr "Comece a escrever para criar seu primeiro rascunho"
+
+msgid "Pick a frame from your video"
+msgstr "Escolha um quadro do seu vídeo"
+
+msgid "Attach a video first"
+msgstr "Anexe um vídeo primeiro"
+
+msgid "Choose from video"
+msgstr "Escolher do vídeo"
+
+msgid "Map Columns"
+msgstr "Ligar colunas"
+
+msgid "Match each CSV column to the corresponding post field. Leave unmapped columns as \"Skip\"."
+msgstr "Ligue cada coluna do CSV ao campo certo do post. O que não for usado fica como \"Ignorar\"."
+
+msgid "- Skip -"
+msgstr "- Ignorar -"
+
+msgid "Validate &amp; Preview"
+msgstr "Validar e ver prévia"
+
+msgid "Import Complete"
+msgstr "Importação concluída"
+
+msgid "post created"
+msgid_plural "posts created"
+msgstr[0] "post criado"
+msgstr[1] "posts criados"
+
+msgid "row skipped"
+msgid_plural "rows skipped"
+msgstr[0] "linha ignorada"
+msgstr[1] "linhas ignoradas"
+
+#, python-format
+msgid "%(n)s %(plataformas)s post was kept as draft on its date, because a CSV can't add the media or Pinterest board it needs. Add it in the composer, then schedule."
+msgid_plural "%(n)s %(plataformas)s posts were kept as drafts on their dates, because a CSV can't add the media or Pinterest board they need. Add them in the composer, then schedule."
+msgstr[0] "%(n)s post de %(plataformas)s ficou como rascunho na data dele, porque o CSV não consegue incluir a mídia ou a pasta do Pinterest que ele precisa. Inclua no editor e depois agende."
+msgstr[1] "%(n)s posts de %(plataformas)s ficaram como rascunho nas datas deles, porque o CSV não consegue incluir a mídia ou a pasta do Pinterest que eles precisam. Inclua no editor e depois agende."
+
+msgid "This workspace requires approval, so dated posts were saved as drafts on their dates. Submit them for review to schedule them."
+msgstr "Este escritório exige aprovação. Por isso os posts com data foram salvos como rascunho nas datas deles. Mande para revisão para poder agendar."
+
+msgid "Your imported posts are now on the calendar."
+msgstr "Os posts importados já estão no calendário."
+
+msgid "No posts were imported. Check your CSV and try again."
+msgstr "Nenhum post foi importado. Confira o CSV e tente de novo."
+
+msgid "View Calendar"
+msgstr "Ver calendário"
+
+msgid "Import More"
+msgstr "Importar mais"
+
+msgid "Validation Results"
+msgstr "Resultado da validação"
+
+#, python-format
+msgid "%(n)s valid"
+msgid_plural "%(n)s valid"
+msgstr[0] "%(n)s válido"
+msgstr[1] "%(n)s válidos"
+
+#, python-format
+msgid "%(n)s+ error"
+msgid_plural "%(n)s+ errors"
+msgstr[0] "%(n)s+ erro"
+msgstr[1] "%(n)s+ erros"
+
+#, python-format
+msgid "%(n)s error"
+msgid_plural "%(n)s errors"
+msgstr[0] "%(n)s erro"
+msgstr[1] "%(n)s erros"
+
+#, python-format
+msgid "%(n)s total row"
+msgid_plural "%(n)s total rows"
+msgstr[0] "%(n)s linha no total"
+msgstr[1] "%(n)s linhas no total"
+
+#, python-format
+msgid "Row %(linha)s"
+msgstr "Linha %(linha)s"
+
+msgid "Showing first 50 errors. Fix and re-upload for the full list."
+msgstr "Mostrando os 50 primeiros erros. Corrija e envie de novo para ver a lista toda."
+
+#, python-format
+msgid "Ready to import %(n)s post"
+msgid_plural "Ready to import %(n)s posts"
+msgstr[0] "Pronto para importar %(n)s post"
+msgstr[1] "Pronto para importar %(n)s posts"
+
+#, python-format
+msgid "%(n)s invalid row will be skipped."
+msgid_plural "%(n)s invalid rows will be skipped."
+msgstr[0] "%(n)s linha inválida vai ser ignorada."
+msgstr[1] "%(n)s linhas inválidas vão ser ignoradas."
+
+msgid "Confirm Import"
+msgstr "Confirmar importação"
+
+msgid "No valid rows to import."
+msgstr "Nenhuma linha válida para importar."
+
+msgid "Fix the errors in your CSV and re-upload."
+msgstr "Corrija os erros no CSV e envie de novo."
+
+msgid "View Entire Post"
+msgstr "Ver post inteiro"
+
+msgid "Recently"
+msgstr "Recentemente"
+
+msgid "No events found for this feed filter."
+msgstr "Nada encontrado com esse filtro de feed."
+
+msgid "Explore Feeds"
+msgstr "Explorar feeds"
+
+msgid "All feeds"
+msgstr "Todos os feeds"
+
+msgid "Add Feed"
+msgstr "Adicionar feed"
+
+msgid "Explore Curated Feeds"
+msgstr "Explorar feeds sugeridos"
+
+#, python-format
+msgid "%(n)s recent event"
+msgid_plural "%(n)s recent events"
+msgstr[0] "%(n)s novidade recente"
+msgstr[1] "%(n)s novidades recentes"
+
+#, python-format
+msgid "Last refreshed %(tempo)s ago"
+msgstr "Atualizado há %(tempo)s"
+
+#, python-format
+msgid "%(nome)s icon"
+msgstr "Ícone de %(nome)s"
+
+msgid "Delete Feed"
+msgstr "Excluir feed"
+
+#, python-format
+msgid "Remove <span class=\"font-semibold text-stone-800\">%(nome)s</span> from your feeds?"
+msgstr "Tirar <span class=\"font-semibold text-stone-800\">%(nome)s</span> dos seus feeds?"
+
+msgid "Add your First Feed"
+msgstr "Adicione seu primeiro feed"
+
+msgid "Subscribe to your favorite blogs, websites, or creators to get the latest content ideas."
+msgstr "Siga seus blogs, sites ou criadores favoritos para receber ideias de conteúdo novas."
+
+msgid "Add RSS Feed"
+msgstr "Adicionar feed RSS"
+
+msgid "RSS URLs are links to automatically get updates from a blog or news site. The link is usually made up of the website's domain name, followed by \"/feed\" or \"/rss\"."
+msgstr "O endereço RSS é um link que traz as novidades de um blog ou site de notícias sozinho. Em geral é o domínio do site seguido de \"/feed\" ou \"/rss\"."
+
+msgid "RSS URL"
+msgstr "Endereço RSS"
+
+msgid "New Group"
+msgstr "Novo grupo"
+
+msgid "Column name..."
+msgstr "Nome da coluna..."
+
+msgid "Add"
+msgstr "Adicionar"
+
+msgid "Add idea"
+msgstr "Adicionar ideia"
+
+msgid "Delete column"
+msgstr "Excluir coluna"
+
+msgid "Remove all ideas first"
+msgstr "Tire todas as ideias antes"
+
+msgid "SHARED"
+msgstr "COMPARTILHADA"
+
+msgid "No media yet"
+msgstr "Nenhuma mídia ainda"
+
+msgid "Upload files to your media library to use them here"
+msgstr "Envie arquivos para a biblioteca de mídia para usar aqui"
+
+msgid "Video thumbnail"
+msgstr "Capa do vídeo"
+
+msgid "Video title…"
+msgstr "Título do vídeo…"
+
+msgid "Publishing preview"
+msgstr "Prévia da publicação"
+
+msgid "Write a caption…"
+msgstr "Escreva uma legenda…"
+
+msgid "View all comments"
+msgstr "Ver todos os comentários"
+
+msgid "Just now"
+msgstr "Agora mesmo"
+
+msgid "Like"
+msgstr "Curtir"
+
+msgid "Comment"
+msgstr "Comentar"
+
+msgid "Share"
+msgstr "Compartilhar"
+
+msgid "Company page"
+msgstr "Página da empresa"
+
+msgid "Repost"
+msgstr "Repostar"
+
+msgid "Send"
+msgstr "Enviar"
+
+msgid "Upload a video"
+msgstr "Envie um vídeo"
+
+msgid "Original sound"
+msgstr "Som original"
+
+msgid "just now"
+msgstr "agora mesmo"
+
+msgid "Start a thread…"
+msgstr "Comece uma conversa…"
+
+msgid "now"
+msgstr "agora"
+
+msgid "What's up?"
+msgstr "O que está acontecendo?"
+
+msgid "No caption yet…"
+msgstr "Sem legenda ainda…"
+
+#, python-format
+msgid "Caption exceeds %(limite)s character limit"
+msgstr "A legenda passou do limite de %(limite)s caracteres"
+
+msgid "No preview yet"
+msgstr "Sem prévia ainda"
+
+msgid "Select a platform and start writing to see how your post will look"
+msgstr "Escolha uma rede e comece a escrever para ver como o post vai ficar"
+
+msgid "Featured templates"
+msgstr "Modelos em destaque"
+
+msgid "Our top picks"
+msgstr "Nossos favoritos"
+
+msgid "Helpful starting points to plan your next post."
+msgstr "Pontos de partida para planejar o próximo post."
+
+msgid "No templates yet."
+msgstr "Nenhum modelo ainda."
+
+msgid "Save a post as a template to see it here."
+msgstr "Salve um post como modelo para ele aparecer aqui."
+
+msgid "No images available"
+msgstr "Nenhuma imagem disponível"
+
+msgid "Upload images to your media library to use them as thumbnails"
+msgstr "Envie imagens para a biblioteca de mídia para usar como capa"
+
+msgid "Post Templates"
+msgstr "Modelos de post"
+
+msgid "Reusable templates to speed up content creation."
+msgstr "Modelos prontos para criar conteúdo mais rápido."
+
+msgid "Back to Composer"
+msgstr "Voltar ao editor"
+
+msgid "Delete this template?"
+msgstr "Excluir este modelo?"
+
+msgid "No templates yet"
+msgstr "Nenhum modelo ainda"
+
+msgid "Save a post as a template from the composer to get started."
+msgstr "No editor, salve um post como modelo para começar."

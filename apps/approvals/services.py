@@ -13,6 +13,7 @@ the audit trail remembers exactly which target was acted on.
 import logging
 
 from django.db import transaction
+from django.utils.translation import gettext as _
 
 from apps.composer.models import PlatformPost, Post
 from apps.members.models import WorkspaceMembership
@@ -126,8 +127,9 @@ def submit_for_review(target, user, workspace):
         user,
         post=post,
         event_type=EventType.POST_SUBMITTED,
-        title="Post submitted for review",
-        body=f'{user.display_name} submitted a post for your review: "{post.caption_snippet}"',
+        title=_("Post submitted for review"),
+        body=_('%(user)s submitted a post for your review: "%(caption)s"')
+        % {"user": user.display_name, "caption": post.caption_snippet},
     )
 
     return post
@@ -180,8 +182,9 @@ def approve_post(target, user, workspace, comment=""):
         notify(
             user=post.author,
             event_type=EventType.POST_APPROVED,
-            title="Post approved",
-            body=f'Your post "{post.caption_snippet}" was approved by {user.display_name}.',
+            title=_("Post approved"),
+            body=_('Your post "%(caption)s" was approved by %(user)s.')
+            % {"caption": post.caption_snippet, "user": user.display_name},
             data={
                 "post_id": str(post.id),
                 "workspace_id": str(workspace.id),
@@ -216,8 +219,8 @@ def request_changes(target, user, workspace, comment):
         notify(
             user=post.author,
             event_type=EventType.POST_CHANGES_REQUESTED,
-            title="Changes requested on your post",
-            body=f'{user.display_name} requested changes: "{comment[:100]}"',
+            title=_("Changes requested on your post"),
+            body=_('%(user)s requested changes: "%(comment)s"') % {"user": user.display_name, "comment": comment[:100]},
             data={
                 "post_id": str(post.id),
                 "workspace_id": str(workspace.id),
@@ -252,8 +255,8 @@ def reject_post(target, user, workspace, comment):
         notify(
             user=post.author,
             event_type=EventType.POST_REJECTED,
-            title="Post rejected",
-            body=f'{user.display_name} rejected your post: "{comment[:100]}"',
+            title=_("Post rejected"),
+            body=_('%(user)s rejected your post: "%(comment)s"') % {"user": user.display_name, "comment": comment[:100]},
             data={
                 "post_id": str(post.id),
                 "workspace_id": str(workspace.id),
@@ -349,8 +352,8 @@ def resubmit_post(target, user, workspace):
         user,
         post=post,
         event_type=EventType.POST_SUBMITTED,
-        title="Post resubmitted for review",
-        body=f'{user.display_name} resubmitted a post: "{post.caption_snippet}"',
+        title=_("Post resubmitted for review"),
+        body=_('%(user)s resubmitted a post: "%(caption)s"') % {"user": user.display_name, "caption": post.caption_snippet},
     )
 
     return post
@@ -404,8 +407,8 @@ def _notify_reviewers_of_hold(post, workspace, user, comment):
         user,
         post=post,
         event_type=EventType.APPROVAL_HOLD_REQUESTED,
-        title="Client requested a hold",
-        body=f'{user.display_name} put a post on hold: "{comment[:100]}"',
+        title=_("Client requested a hold"),
+        body=_('%(user)s put a post on hold: "%(comment)s"') % {"user": user.display_name, "comment": comment[:100]},
     )
 
 
@@ -420,8 +423,8 @@ def _notify_clients(post, workspace):
         notify(
             user=membership.user,
             event_type=EventType.CLIENT_APPROVAL_REQUESTED,
-            title="Posts ready for your review",
-            body=f"A post in {workspace.name} is waiting for your approval.",
+            title=_("Posts ready for your review"),
+            body=_("A post in %(workspace)s is waiting for your approval.") % {"workspace": workspace.name},
             data={
                 "post_id": str(post.id),
                 "workspace_id": str(workspace.id),

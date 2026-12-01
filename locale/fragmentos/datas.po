@@ -1,0 +1,29 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. Formatos de data do filtro date do Django, no jeito brasileiro.
+msgid "M j, g:i A"
+msgstr "j M, H:i"
+
+msgid "F j, Y"
+msgstr "j \\d\\e F \\d\\e Y"
+
+msgid "M j, Y"
+msgstr "j M Y"
+
+msgid "M j, Y g:i A"
+msgstr "j M Y, H:i"
+
+msgid "M d, Y"
+msgstr "d M Y"
+
+msgid "l, j F"
+msgstr "l, j \\d\\e F"
+
+msgid "g:i A"
+msgstr "H:i"
+
+msgid "N j, Y g:i A"
+msgstr "j M Y, H:i"

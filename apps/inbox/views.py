@@ -7,6 +7,7 @@ from django.core.exceptions import PermissionDenied
 from django.db.models import Q
 from django.http import HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
+from django.utils.translation import gettext as _
 from django.views.decorators.http import require_POST
 
 from apps.members.decorators import require_permission
@@ -399,8 +400,8 @@ def assign_message(request, workspace_id, message_id):
         notify(
             user=message.assigned_to,
             event_type=EventType.NEW_INBOX_MESSAGE,
-            title=f"You were assigned a {message.get_message_type_display()}",
-            body=f"From {message.sender_name}: {message.body[:100]}",
+            title=_("You were assigned a %(type)s") % {"type": message.get_message_type_display()},
+            body=_("From %(sender)s: %(body)s") % {"sender": message.sender_name, "body": message.body[:100]},
             data={
                 "message_id": str(message.id),
                 "workspace_id": str(workspace.id),

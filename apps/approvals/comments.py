@@ -7,6 +7,7 @@ import re
 
 from django.db.models import Prefetch
 from django.utils import timezone
+from django.utils.translation import gettext as _
 
 from apps.members.models import WorkspaceMembership
 from apps.notifications.engine import notify
@@ -205,8 +206,8 @@ def _notify_mentions(mentions, post, author, workspace, body, *, internal=False)
             notify(
                 user=target_user,
                 event_type=EventType.COMMENT_MENTION,
-                title=f"{author.display_name} mentioned you",
-                body=f'In a comment on a post: "{body[:100]}"',
+                title=_("%(author)s mentioned you") % {"author": author.display_name},
+                body=_('In a comment on a post: "%(body)s"') % {"body": body[:100]},
                 data={
                     "post_id": str(post.id),
                     "workspace_id": str(workspace.id),

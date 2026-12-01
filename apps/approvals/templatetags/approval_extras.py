@@ -1,6 +1,7 @@
 """Template helpers for the approval-workflow UI."""
 
 from django import template
+from django.utils.translation import gettext_lazy as _
 
 register = template.Library()
 
@@ -9,34 +10,41 @@ register = template.Library()
 # every approval surface (publish tab, composer panel, client portal) renders an
 # identical badge from one source.
 STATUS_META = {
-    "draft": {"label": "Draft", "dot": "#A8A29E", "bg": "#F5F5F4", "fg": "#57534E", "bd": "#E7E5E4"},
-    "pending_review": {"label": "Pending Review", "dot": "#F97316", "bg": "#FFF7ED", "fg": "#C2410C", "bd": "#FED7AA"},
-    "pending_client": {"label": "Pending Client", "dot": "#F97316", "bg": "#FFF7ED", "fg": "#C2410C", "bd": "#FED7AA"},
-    "approved": {"label": "Approved", "dot": "#14B8A6", "bg": "#F0FDFA", "fg": "#0F766E", "bd": "#99F6E4"},
+    "draft": {"label": _("Draft"), "dot": "#A8A29E", "bg": "#F5F5F4", "fg": "#57534E", "bd": "#E7E5E4"},
+    "pending_review": {"label": _("Pending Review"), "dot": "#0F5D3E", "bg": "#ECF5F0", "fg": "#0A3F2A", "bd": "#A8D1BA"},
+    "pending_client": {"label": _("Pending Client"), "dot": "#0F5D3E", "bg": "#ECF5F0", "fg": "#0A3F2A", "bd": "#A8D1BA"},
+    "approved": {"label": _("Approved"), "dot": "#14B8A6", "bg": "#F0FDFA", "fg": "#0F766E", "bd": "#99F6E4"},
     "changes_requested": {
-        "label": "Changes Requested",
-        "dot": "#F97316",
-        "bg": "#FFF7ED",
-        "fg": "#C2410C",
-        "bd": "#FED7AA",
+        "label": _("Changes Requested"),
+        "dot": "#0F5D3E",
+        "bg": "#ECF5F0",
+        "fg": "#0A3F2A",
+        "bd": "#A8D1BA",
     },
-    "rejected": {"label": "Rejected", "dot": "#EF4444", "bg": "#FEF2F2", "fg": "#B91C1C", "bd": "#FECACA"},
-    "scheduled": {"label": "Scheduled", "dot": "#3B82F6", "bg": "#EFF6FF", "fg": "#1D4ED8", "bd": "#BFDBFE"},
-    "publishing": {"label": "Publishing", "dot": "#6366F1", "bg": "#EEF2FF", "fg": "#4338CA", "bd": "#C7D2FE"},
-    "published": {"label": "Published", "dot": "#22C55E", "bg": "#F0FDF4", "fg": "#15803D", "bd": "#BBF7D0"},
+    "rejected": {"label": _("Rejected"), "dot": "#EF4444", "bg": "#FEF2F2", "fg": "#B91C1C", "bd": "#FECACA"},
+    "scheduled": {"label": _("Scheduled"), "dot": "#3B82F6", "bg": "#EFF6FF", "fg": "#1D4ED8", "bd": "#BFDBFE"},
+    "publishing": {"label": _("Publishing"), "dot": "#6366F1", "bg": "#EEF2FF", "fg": "#4338CA", "bd": "#C7D2FE"},
+    "published": {"label": _("Published"), "dot": "#22C55E", "bg": "#F0FDF4", "fg": "#15803D", "bd": "#BBF7D0"},
     "partially_published": {
-        "label": "Partially Published",
+        "label": _("Partially Published"),
         "dot": "#F59E0B",
         "bg": "#FFFBEB",
         "fg": "#B45309",
         "bd": "#FDE68A",
     },
-    "failed": {"label": "Failed", "dot": "#EF4444", "bg": "#FEF2F2", "fg": "#B91C1C", "bd": "#FECACA"},
-    "on_hold": {"label": "Hold Requested", "dot": "#7C3AED", "bg": "#F5F3FF", "fg": "#6D28D9", "bd": "#DDD6FE"},
+    "failed": {"label": _("Failed"), "dot": "#EF4444", "bg": "#FEF2F2", "fg": "#B91C1C", "bd": "#FECACA"},
+    "on_hold": {"label": _("Hold Requested"), "dot": "#7C3AED", "bg": "#F5F3FF", "fg": "#6D28D9", "bd": "#DDD6FE"},
 }
 
 
 @register.inclusion_tag("approvals/partials/_status_badge.html")
-def status_badge(status):
-    """Render the editorial-status pill (dot + label) for *status*."""
-    return {"meta": STATUS_META.get(status, STATUS_META["draft"])}
+def status_badge(status, label=None):
+    """Render the editorial-status pill (dot + label) for *status*.
+
+    ``label`` overrides the text and keeps the colors, so the client portal can
+    say "Waiting for you" where the team sees "Pending Client".
+    """
+    meta = STATUS_META.get(status, STATUS_META["draft"])
+    if label:
+        meta = {**meta, "label": label}
+    return {"meta": meta}

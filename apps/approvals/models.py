@@ -10,18 +10,19 @@ import uuid
 
 from django.conf import settings
 from django.db import models
+from django.utils.translation import gettext_lazy as _
 
 
 class ApprovalAction(models.Model):
     """Audit trail entry for an approval workflow action on a post."""
 
     class ActionType(models.TextChoices):
-        SUBMITTED = "submitted", "Submitted"
-        APPROVED = "approved", "Approved"
-        CHANGES_REQUESTED = "changes_requested", "Changes Requested"
-        REJECTED = "rejected", "Rejected"
-        RESUBMITTED = "resubmitted", "Resubmitted"
-        HELD = "held", "Hold Requested"
+        SUBMITTED = "submitted", _("Submitted")
+        APPROVED = "approved", _("Approved")
+        CHANGES_REQUESTED = "changes_requested", _("Changes Requested")
+        REJECTED = "rejected", _("Rejected")
+        RESUBMITTED = "resubmitted", _("Resubmitted")
+        HELD = "held", _("Hold Requested")
 
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     post = models.ForeignKey(
@@ -64,8 +65,8 @@ class PostComment(models.Model):
     """Threaded comment on a post with internal/external visibility."""
 
     class Visibility(models.TextChoices):
-        INTERNAL = "internal", "Internal"
-        EXTERNAL = "external", "External"
+        INTERNAL = "internal", _("Internal")
+        EXTERNAL = "external", _("External")
 
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     post = models.ForeignKey(

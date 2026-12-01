@@ -5,6 +5,7 @@ from datetime import timedelta
 
 from background_task import background
 from django.utils import timezone
+from django.utils.translation import gettext as _
 
 from apps.composer.models import Post
 from apps.members.models import WorkspaceMembership
@@ -111,8 +112,9 @@ def _remind_reviewers(post):
             notify(
                 user=membership.user,
                 event_type=EventType.APPROVAL_REMINDER,
-                title="Post awaiting your review",
-                body=f'A post in {workspace.name} has been waiting for review: "{post.caption_snippet}"',
+                title=_("Post awaiting your review"),
+                body=_('A post in %(workspace)s has been waiting for review: "%(caption)s"')
+                % {"workspace": workspace.name, "caption": post.caption_snippet},
                 data={
                     "post_id": str(post.id),
                     "workspace_id": str(workspace.id),
@@ -132,8 +134,8 @@ def _remind_clients(post):
         notify(
             user=membership.user,
             event_type=EventType.APPROVAL_REMINDER,
-            title="Posts waiting for your approval",
-            body=f"Content in {workspace.name} is waiting for your review.",
+            title=_("Posts waiting for your approval"),
+            body=_("Content in %(workspace)s is waiting for your review.") % {"workspace": workspace.name},
             data={
                 "post_id": str(post.id),
                 "workspace_id": str(workspace.id),
@@ -152,14 +154,15 @@ def _escalate(post, stage):
         ],
     ).select_related("user")
 
-    stage_label = "internal review" if stage == "pending_review" else "client approval"
+    stage_label = _("internal review") if stage == "pending_review" else _("client approval")
 
     for membership in manager_memberships:
         notify(
             user=membership.user,
             event_type=EventType.APPROVAL_STALLED,
-            title="Stalled post needs attention",
-            body=f'A post in {workspace.name} has been stuck in {stage_label} after multiple reminders: "{post.caption_snippet}"',
+            title=_("Stalled post needs attention"),
+            body=_('A post in %(workspace)s has been stuck in %(stage)s after multiple reminders: "%(caption)s"')
+            % {"workspace": workspace.name, "stage": stage_label, "caption": post.caption_snippet},
             data={
                 "post_id": str(post.id),
                 "workspace_id": str(workspace.id),

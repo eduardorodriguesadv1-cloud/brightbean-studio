@@ -1,0 +1,527 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: brightbean calendario\n"
+"PO-Revision-Date: 2026-12-01 00:00-0300\n"
+"Last-Translator: Ciranda\n"
+"Language-Team: pt-BR\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Publish"
+msgstr "Publicar"
+
+msgid "List"
+msgstr "Lista"
+
+msgid "Calendar"
+msgstr "Calendário"
+
+msgid "selected"
+msgstr "selecionado(s)"
+
+msgid "Delete posts?"
+msgstr "Excluir posts?"
+
+msgid "Publish now?"
+msgstr "Publicar agora?"
+
+msgid "Delete"
+msgstr "Excluir"
+
+msgid "Permanently delete {n} selected post. This can't be undone."
+msgstr "Excluir de vez {n} post selecionado. Não dá pra desfazer."
+
+msgid "Permanently delete {n} selected posts. This can't be undone."
+msgstr "Excluir de vez {n} posts selecionados. Não dá pra desfazer."
+
+msgid "Publish {n} selected post now. It goes out on its platform shortly."
+msgstr "Publicar agora {n} post selecionado. Ele sai na rede em instantes."
+
+msgid "Publish {n} selected posts now. They go out on their platforms shortly."
+msgstr "Publicar agora {n} posts selecionados. Eles saem nas redes em instantes."
+
+msgid "Draft"
+msgstr "Rascunho"
+
+msgid "Clear selection"
+msgstr "Limpar seleção"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Could not complete that action."
+msgstr "Não deu pra concluir essa ação."
+
+msgid "Could not reschedule that post."
+msgstr "Não deu pra reagendar esse post."
+
+msgid "Queues"
+msgstr "Filas"
+
+msgid "Publishing Queues"
+msgstr "Filas de publicação"
+
+msgid "Auto-schedule posts into time slots by category and channel."
+msgstr "Agende posts sozinho em horários fixos, por categoria e conta."
+
+msgid "Back to Calendar"
+msgstr "Voltar ao calendário"
+
+msgid "Create Queue"
+msgstr "Criar fila"
+
+msgid "Queue Name"
+msgstr "Nome da fila"
+
+msgid "e.g., Educational - MWF 9am"
+msgstr "ex.: Educativo - seg, qua, sex 9h"
+
+msgid "Channel"
+msgstr "Conta"
+
+msgid "Select channel..."
+msgstr "Escolha a conta..."
+
+msgid "Category (optional)"
+msgstr "Categoria (opcional)"
+
+msgid "Any category"
+msgstr "Qualquer categoria"
+
+msgid "Create"
+msgstr "Criar"
+
+msgid "View"
+msgstr "Ver"
+
+msgid "Delete this queue?"
+msgstr "Excluir esta fila?"
+
+msgid "No queues yet"
+msgstr "Nenhuma fila ainda"
+
+msgid "Create a queue to auto-schedule posts into time slots."
+msgstr "Crie uma fila pra agendar posts sozinho em horários fixos."
+
+msgid "Posting Slots"
+msgstr "Horários de postagem"
+
+msgid "Posting Schedule"
+msgstr "Grade de postagem"
+
+msgid "Define recurring time slots for automatic queue scheduling"
+msgstr "Defina horários fixos pra fila agendar sozinha"
+
+msgid "Add Slot"
+msgstr "Pôr horário"
+
+msgid "No connected accounts to configure posting slots for."
+msgstr "Nenhuma conta conectada pra configurar horários."
+
+msgid "(no caption)"
+msgstr "(sem legenda)"
+
+msgid "No slot"
+msgstr "Sem horário"
+
+msgid "Remove this post from the queue? Its slot will free up."
+msgstr "Tirar este post da fila? O horário dele fica livre."
+
+msgid "Remove from queue"
+msgstr "Tirar da fila"
+
+msgid "Queue is empty"
+msgstr "Fila vazia"
+
+msgid "Add posts to this queue from the composer using \"Add to Queue\"."
+msgstr "Ponha posts nesta fila pelo editor, em \"Pôr na fila\"."
+
+msgid "Delete post?"
+msgstr "Excluir post?"
+
+msgid "This action cannot be undone. The post and all associated data will be permanently removed."
+msgstr "Não dá pra desfazer. O post e tudo ligado a ele some de vez."
+
+msgid "Deleting..."
+msgstr "Excluindo..."
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Caption"
+msgstr "Legenda"
+
+msgid "Platforms"
+msgstr "Redes"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Not scheduled"
+msgstr "Sem agendamento"
+
+msgid "No content scheduled yet"
+msgstr "Nada agendado ainda"
+
+msgid "Create your first post to see it on the calendar"
+msgstr "Crie o primeiro post pra ver ele no calendário"
+
+msgid "Create Post"
+msgstr "Criar post"
+
+msgid "Select"
+msgstr "Selecionar"
+
+msgid "Welcome"
+msgstr "Boas-vindas"
+
+msgid "Connect a channel to start posting and managing your comments"
+msgstr "Conecte uma conta pra começar a postar e cuidar dos comentários"
+
+msgid "Connect a Channel"
+msgstr "Conectar conta"
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Move or open"
+msgstr "Mover ou abrir"
+
+msgctxt "open the post"
+msgid "Open"
+msgstr "Abrir"
+
+msgctxt "free time slot"
+msgid "Open"
+msgstr "Livre"
+
+#, python-format
+msgid "Schedule post for %(conta)s at %(hora)s"
+msgstr "Agendar post pra %(conta)s às %(hora)s"
+
+msgid "Scheduled in a channel slot"
+msgstr "Agendado num horário da conta"
+
+msgid "Create post"
+msgstr "Criar post"
+
+#, python-format
+msgid "+%(n)s more"
+msgstr "+%(n)s mais"
+
+msgid "Edit Event"
+msgstr "Editar evento"
+
+msgid "Add Custom Event"
+msgstr "Novo evento"
+
+msgid "Title"
+msgstr "Título"
+
+msgid "e.g., Product Launch, Campaign Start"
+msgstr "ex.: Lançamento, Início de campanha"
+
+msgid "Start Date"
+msgstr "Início"
+
+msgid "End Date"
+msgstr "Fim"
+
+msgid "Color"
+msgstr "Cor"
+
+msgid "Description (optional)"
+msgstr "Descrição (opcional)"
+
+msgid "Notes about this event..."
+msgstr "Notas sobre o evento..."
+
+msgid "Delete this event?"
+msgstr "Excluir este evento?"
+
+msgid "Delete Event"
+msgstr "Excluir evento"
+
+msgid "Save Changes"
+msgstr "Salvar"
+
+msgid "Add Event"
+msgstr "Pôr evento"
+
+msgid "Already showing today"
+msgstr "Já está mostrando hoje"
+
+msgid "Today"
+msgstr "Hoje"
+
+msgid "Month"
+msgstr "Mês"
+
+msgid "Week"
+msgstr "Semana"
+
+msgid "Day"
+msgstr "Dia"
+
+msgid "All Posts"
+msgstr "Todos os posts"
+
+msgid "Channels"
+msgstr "Contas"
+
+msgid "Tags"
+msgstr "Etiquetas"
+
+msgid "Timezone"
+msgstr "Fuso horário"
+
+msgid "Pending Review"
+msgstr "Esperando revisão"
+
+msgid "Approved"
+msgstr "Aprovado"
+
+msgid "Scheduled"
+msgstr "Agendado"
+
+msgid "Publishing"
+msgstr "Publicando"
+
+msgid "Published"
+msgstr "Publicado"
+
+msgid "Failed"
+msgstr "Falhou"
+
+msgid "Queue"
+msgstr "Fila"
+
+msgid "Drafts"
+msgstr "Rascunhos"
+
+msgid "Approvals"
+msgstr "Aprovações"
+
+msgid "Sent"
+msgstr "Enviados"
+
+msgid "All Tags"
+msgstr "Todas as etiquetas"
+
+msgid "Custom"
+msgstr "Avulso"
+
+#, python-format
+msgid "%(t)s ago"
+msgstr "há %(t)s"
+
+msgid "No queued posts"
+msgstr "Nenhum post na fila"
+
+msgid "Queued posts will appear here when you queue them"
+msgstr "Os posts aparecem aqui quando você põe na fila"
+
+msgid "Media"
+msgstr "Mídia"
+
+msgid "Platform"
+msgstr "Rede"
+
+msgid "Last Updated"
+msgstr "Última edição"
+
+msgid "Proposed publishing time"
+msgstr "Horário sugerido de publicação"
+
+msgid "Proposed Publishing"
+msgstr "Sugestão de publicação"
+
+msgid "No drafts"
+msgstr "Nenhum rascunho"
+
+msgid "Draft posts will appear here as you create them"
+msgstr "Os rascunhos aparecem aqui conforme você cria"
+
+msgid "First comment failed"
+msgstr "Primeiro comentário falhou"
+
+msgid "No sent posts yet"
+msgstr "Nenhum post enviado ainda"
+
+msgid "Published posts will appear here after they go live"
+msgstr "Os posts publicados aparecem aqui depois que vão ao ar"
+
+msgid "All"
+msgstr "Todos"
+
+msgid "Pending Client"
+msgstr "Esperando cliente"
+
+msgid "Rejected"
+msgstr "Recusado"
+
+msgid "Changes Requested"
+msgstr "Ajuste pedido"
+
+msgid "Hold"
+msgstr "Em espera"
+
+msgid "No posts pending approval"
+msgstr "Nenhum post esperando aprovação"
+
+msgid "Posts submitted for review will appear here"
+msgstr "Os posts mandados pra revisão aparecem aqui"
+
+msgid "Approve all"
+msgstr "Aprovar todos"
+
+msgid "Reject all"
+msgstr "Recusar todos"
+
+msgid "Reject {n} posts"
+msgstr "Recusar {n} posts"
+
+msgid "Reject {n} post"
+msgstr "Recusar {n} post"
+
+msgid "Tell the creator why. This comment is shared with them."
+msgstr "Diga a quem criou o motivo. Esse comentário vai pra ele."
+
+msgid "Reason for rejection…"
+msgstr "Motivo da recusa…"
+
+msgid "Version changes"
+msgstr "Mudanças da versão"
+
+msgid "Loading…"
+msgstr "Carregando…"
+
+msgid "Version History"
+msgstr "Histórico de versões"
+
+msgid "Versions"
+msgstr "Versões"
+
+msgid "(initial)"
+msgstr "(inicial)"
+
+msgid "Unknown"
+msgstr "Desconhecido"
+
+#, python-format
+msgid "by %(nome)s"
+msgstr "por %(nome)s"
+
+msgid "No version history available"
+msgstr "Sem histórico de versões"
+
+msgid "Proposed"
+msgstr "Sugerido"
+
+msgid "Hide"
+msgstr "Esconder"
+
+msgid "Details"
+msgstr "Detalhes"
+
+msgid "shared with client"
+msgstr "visível pro cliente"
+
+msgid "View changes"
+msgstr "Ver mudanças"
+
+msgid "Approve"
+msgstr "Aprovar"
+
+msgid "Review"
+msgstr "Revisar"
+
+msgid "Resume"
+msgstr "Retomar"
+
+msgid "Request changes"
+msgstr "Pedir ajuste"
+
+msgid "Reject"
+msgstr "Recusar"
+
+msgid "Reason for rejection (required), shared with the creator…"
+msgstr "Motivo da recusa (obrigatório), vai pra quem criou…"
+
+msgid "What needs to change? (required)…"
+msgstr "O que precisa mudar? (obrigatório)…"
+
+msgid "Send back for changes"
+msgstr "Devolver pra ajuste"
+
+msgid "Reject post"
+msgstr "Recusar post"
+
+msgid "A comment is required"
+msgstr "Escreva um comentário"
+
+msgid "Write a comment... Use @name to mention someone"
+msgstr "Escreva um comentário... Use @nome pra marcar alguém"
+
+msgid "Visible to Client"
+msgstr "Visível pro cliente"
+
+msgid "Internal Only"
+msgstr "Só a equipe"
+
+msgid "Comment"
+msgstr "Comentar"
+
+msgid "Internal"
+msgstr "Equipe"
+
+msgid "Attachment"
+msgstr "Anexo"
+
+msgid "No comments yet"
+msgstr "Nenhum comentário ainda"
+
+msgid "Caption Changes"
+msgstr "Mudanças na legenda"
+
+msgid "Added"
+msgstr "Incluído"
+
+msgid "Removed"
+msgstr "Removido"
+
+msgid "No caption changes"
+msgstr "Legenda sem mudança"
+
+msgid "Media Changes"
+msgstr "Mudanças na mídia"
+
+msgid "Platform Changes"
+msgstr "Mudanças nas redes"
+
+msgid "Target platforms have been modified."
+msgstr "As redes de destino mudaram."
+
+#, python-format
+msgid "%(n)s post"
+msgid_plural "%(n)s posts"
+msgstr[0] "%(n)s post"
+msgstr[1] "%(n)s posts"
+
+#, python-format
+msgid "Previous (%(n)s item)"
+msgid_plural "Previous (%(n)s items)"
+msgstr[0] "Anterior (%(n)s item)"
+msgstr[1] "Anterior (%(n)s itens)"
+
+#, python-format
+msgid "Current (%(n)s item)"
+msgid_plural "Current (%(n)s items)"
+msgstr[0] "Atual (%(n)s item)"
+msgstr[1] "Atual (%(n)s itens)"

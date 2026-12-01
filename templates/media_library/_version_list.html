@@ -32,12 +32,12 @@
       {% if version.change_description %}
       <p class="text-xs mt-0.5 truncate" style="color: var(--text-secondary, #57534E);">{{ version.change_description }}</p>
       {% endif %}
-      <p class="text-xs mt-0.5" style="color: var(--text-ghost, #A8A29E);">{{ version.created_at|date:"M j, Y g:i A" }}</p>
+      <p class="text-xs mt-0.5" style="color: var(--text-ghost, #A8A29E);">{{ version.created_at|date:_("M j, Y g:i A") }}</p>
     </div>
 
     {% if asset.current_version_id != version.id and not asset.is_shared %}
     <button class="text-xs font-semibold px-2.5 py-1 rounded-full flex-shrink-0 ml-version-restore"
-            style="color: var(--primary, #F97316);"
+            style="color: var(--primary, #0F5D3E);"
             hx-post="{% url 'media_library:version_restore' workspace_id=workspace.id asset_id=asset.id version_id=version.id %}"
             hx-target="#version-list-{{ asset.id }}"
             hx-confirm="Restore version {{ version.version_number }}? This will create a new version.">

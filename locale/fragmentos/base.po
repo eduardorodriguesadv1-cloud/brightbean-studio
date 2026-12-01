@@ -1,0 +1,669 @@
+# Fragmento base (base.html, layouts, partials, components, account, accounts, allauth, workspaces, settings_manager)
+msgid ""
+msgstr ""
+"Project-Id-Version: brightbean-studio\n"
+"PO-Revision-Date: 2026-12-01 00:00-0300\n"
+"Last-Translator: Ciranda Juridica\n"
+"Language-Team: pt_BR\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Accept Terms"
+msgstr "Aceitar termos"
+
+msgid "Brightbean logo"
+msgstr "Logo da Brightbean"
+
+msgid "Almost there"
+msgstr "Falta pouco"
+
+msgid "Please review and accept our terms to continue"
+msgstr "Leia e aceite os termos para continuar"
+
+msgid "One quick step before you get started."
+msgstr "Só um passo antes de começar."
+
+msgid "I agree to the"
+msgstr "Concordo com os"
+
+msgid "Terms of Service"
+msgstr "Termos de Uso"
+
+msgid "and"
+msgstr "e"
+
+msgid "Privacy Policy"
+msgstr "Política de Privacidade"
+
+msgid "Continue"
+msgstr "Continuar"
+
+msgid "Sign out"
+msgstr "Sair"
+
+#, python-format
+msgid "Hi %(user_display)s,"
+msgstr "Olá, %(user_display)s,"
+
+msgid "Please confirm this email address for your Brightbean Studio account by clicking the link below:"
+msgstr "Confirme este e-mail da sua conta no Brightbean Studio clicando no link abaixo:"
+
+msgid "If you didn't add this email, you can safely ignore this message."
+msgstr "Se você não cadastrou este e-mail, pode ignorar esta mensagem."
+
+msgid "- The Brightbean team"
+msgstr "Equipe Brightbean"
+
+msgid "Thanks for signing up for Brightbean. Please confirm your email address by clicking the link below:"
+msgstr "Obrigado por criar sua conta no Brightbean. Confirme seu e-mail clicando no link abaixo:"
+
+msgid "If you didn't sign up, you can safely ignore this email."
+msgstr "Se você não criou conta, pode ignorar este e-mail."
+
+msgid "— The Brightbean team"
+msgstr "Equipe Brightbean"
+
+msgid "Confirm your email for Brightbean"
+msgstr "Confirme seu e-mail no Brightbean"
+
+msgid "Confirm Email"
+msgstr "Confirmar e-mail"
+
+msgid "Confirm email address"
+msgstr "Confirmar e-mail"
+
+msgid "Please confirm that"
+msgstr "Confirme que"
+
+msgid "is your email address."
+msgstr "é o seu e-mail."
+
+msgid "This email address has already been confirmed by a different account."
+msgstr "Este e-mail já foi confirmado por outra conta."
+
+msgid "This confirmation link has expired or is invalid."
+msgstr "Este link de confirmação expirou ou não vale mais."
+
+msgid "Sign In"
+msgstr "Entrar"
+
+msgid "Back to sign in"
+msgstr "Voltar para o login"
+
+msgid "Log in"
+msgstr "Entrar"
+
+msgid "BrightBean Studio logo"
+msgstr "Logo do BrightBean Studio"
+
+msgid "Welcome back"
+msgstr "Que bom ver você de novo"
+
+msgid "Log in to BrightBean Studio | Social media scheduling & approvals."
+msgstr "Entre no BrightBean Studio | Agendamento e aprovação de posts."
+
+#, python-format
+msgid "Log in with %(name)s"
+msgstr "Entrar com %(name)s"
+
+msgid "or"
+msgstr "ou"
+
+msgid "Forgot your password?"
+msgstr "Esqueceu a senha?"
+
+msgid "Don't have an account?"
+msgstr "Ainda não tem conta?"
+
+msgid "Sign up"
+msgstr "Criar conta"
+
+msgid "Sign Out"
+msgstr "Sair"
+
+msgid "Are you sure you want to sign out?"
+msgstr "Quer mesmo sair?"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Reset Password"
+msgstr "Redefinir senha"
+
+msgid "Reset your password"
+msgstr "Redefina sua senha"
+
+msgid "Enter your email and we'll send you a reset link"
+msgstr "Digite seu e-mail e mandamos um link para redefinir a senha"
+
+msgid "you@example.com"
+msgstr "voce@exemplo.com.br"
+
+msgid "Send Reset Link"
+msgstr "Enviar link"
+
+msgid "Remember your password?"
+msgstr "Lembrou a senha?"
+
+msgid "Sign in"
+msgstr "Entrar"
+
+msgid "Check Your Email"
+msgstr "Veja seu e-mail"
+
+msgid "Check your email"
+msgstr "Veja seu e-mail"
+
+msgid "We've sent you a password reset link. If you don't see the email, check your spam folder."
+msgstr "Mandamos um link para redefinir a senha. Se o e-mail não chegou, olhe a pasta de spam."
+
+msgid "Didn't receive the email?"
+msgstr "Não recebeu o e-mail?"
+
+msgid "Try again"
+msgstr "Tentar de novo"
+
+msgid "Set New Password"
+msgstr "Definir nova senha"
+
+msgid "Invalid Reset Link"
+msgstr "Link inválido"
+
+msgid "Set new password"
+msgstr "Defina a nova senha"
+
+msgid "Choose a strong password for your account"
+msgstr "Escolha uma senha forte para sua conta"
+
+msgid "This password reset link is invalid or has expired."
+msgstr "Este link para redefinir a senha é inválido ou expirou."
+
+msgid "Request a New Link"
+msgstr "Pedir novo link"
+
+msgid "Password Changed"
+msgstr "Senha alterada"
+
+msgid "Password changed"
+msgstr "Senha alterada"
+
+msgid "Your password has been updated successfully"
+msgstr "Sua senha foi atualizada"
+
+msgid "Create your account"
+msgstr "Crie sua conta"
+
+msgid "Sign up for BrightBean Studio | Schedule posts and run approvals across 10+ platforms."
+msgstr "Crie sua conta no BrightBean Studio | Agende posts e aprove conteúdo em mais de 10 redes."
+
+#, python-format
+msgid "Continue with %(name)s"
+msgstr "Continuar com %(name)s"
+
+msgid "Create Account"
+msgstr "Criar conta"
+
+msgid "By signing up, you agree to our"
+msgstr "Ao criar a conta, você concorda com os"
+
+msgid "Already have an account?"
+msgstr "Já tem conta?"
+
+msgid "Sign Up Closed"
+msgstr "Cadastro fechado"
+
+msgid "Sign-up is closed"
+msgstr "O cadastro está fechado"
+
+msgid "Your invitation has expired or was already used. Ask the person who invited you to send a new one."
+msgstr "Seu convite expirou ou já foi usado. Peça um novo a quem convidou você."
+
+msgid "New accounts need an invitation. If you have one, open the invitation link in this browser, then sign up."
+msgstr "Conta nova precisa de convite. Se você tem um, abra o link do convite neste navegador e depois crie a conta."
+
+msgid "This installation does not accept new accounts. Ask an administrator to create one for you."
+msgstr "Esta instalação não aceita contas novas. Peça a um administrador para criar a sua."
+
+msgid "Verify Your Email"
+msgstr "Confirme seu e-mail"
+
+msgid "Verify your email"
+msgstr "Confirme seu e-mail"
+
+msgid "We've sent a verification email to your address. Please follow the link in the email to activate your account."
+msgstr "Mandamos um e-mail de confirmação. Clique no link do e-mail para ativar sua conta."
+
+msgid "Check your inbox for the verification link."
+msgstr "Procure o link de confirmação na sua caixa de entrada."
+
+msgid "If you don't see it, check your spam folder."
+msgstr "Se não achar, olhe a pasta de spam."
+
+msgid "Dashboard"
+msgstr "Painel"
+
+msgid "No workspaces yet"
+msgstr "Nenhum escritório ainda"
+
+msgid "Create a workspace to start scheduling posts, managing content, and collaborating with your team."
+msgstr "Crie um escritório para começar a agendar posts com a sua equipe."
+
+msgid "Workspace name"
+msgstr "Nome do escritório"
+
+msgid "e.g. My Brand, Client Name"
+msgstr "ex.: Silva Advocacia"
+
+msgid "Create Workspace"
+msgstr "Criar escritório"
+
+msgid "Profile"
+msgstr "Perfil"
+
+msgid "Settings"
+msgstr "Configurações"
+
+msgid "Profile photo"
+msgstr "Foto de perfil"
+
+msgid "Remove photo"
+msgstr "Remover foto"
+
+msgid "Photo"
+msgstr "Foto"
+
+msgid "Please choose a photo that is at least 180×180 pixels in size."
+msgstr "Escolha uma foto de pelo menos 180×180 pixels."
+
+msgid "Upload Photo"
+msgstr "Enviar foto"
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "Save Changes"
+msgstr "Salvar"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Current password"
+msgstr "Senha atual"
+
+msgid "New password"
+msgstr "Nova senha"
+
+msgid "Confirm new password"
+msgstr "Confirme a nova senha"
+
+msgid "Change Password"
+msgstr "Trocar senha"
+
+msgid "Role"
+msgstr "Papel"
+
+#, python-format
+msgid "in %(org)s"
+msgstr "em %(org)s"
+
+msgid "Delete your account"
+msgstr "Excluir sua conta"
+
+msgid "When you delete your account, you lose access to Brightbean Studio account services, and we permanently delete your personal data."
+msgstr "Ao excluir sua conta, você perde o acesso ao Brightbean Studio e seus dados pessoais são apagados para sempre."
+
+msgid "Delete Account"
+msgstr "Excluir conta"
+
+msgid "Are you sure you want to delete your account? This action is permanent and cannot be undone. You will lose access to all Brightbean Studio services, and your personal data will be permanently deleted."
+msgstr "Quer mesmo excluir sua conta? Não dá para desfazer. Você perde o acesso ao Brightbean Studio e seus dados pessoais são apagados para sempre."
+
+msgid "Yes, delete my account"
+msgstr "Sim, excluir minha conta"
+
+msgid "Dismiss"
+msgstr "Fechar"
+
+msgid "Something went wrong. Please try again."
+msgstr "Algo deu errado. Tente de novo."
+
+msgid "No workspaces"
+msgstr "Nenhum escritório"
+
+msgid "Create workspace"
+msgstr "Criar escritório"
+
+msgid "Workspace settings"
+msgstr "Configurações do escritório"
+
+msgid "New"
+msgstr "Novo"
+
+msgid "Post"
+msgstr "Post"
+
+msgid "Publish content to a channel"
+msgstr "Publicar conteúdo numa conta"
+
+msgid "Idea"
+msgstr "Ideia"
+
+msgid "Capture a content idea"
+msgstr "Anotar uma ideia de conteúdo"
+
+msgid "Close"
+msgstr "Fechar"
+
+msgid "Create Idea"
+msgstr "Criar ideia"
+
+msgid "Tags"
+msgstr "Etiquetas"
+
+msgid "Search or create tag..."
+msgstr "Busque ou crie uma etiqueta..."
+
+msgid "No tags yet. Type to create one."
+msgstr "Nenhuma etiqueta ainda. Digite para criar."
+
+msgid "Create"
+msgstr "Criar"
+
+msgid "Create new tag"
+msgstr "Criar etiqueta"
+
+msgid "Give your idea a title"
+msgstr "Dê um título à ideia"
+
+msgid "Let it flow... or"
+msgstr "Escreva à vontade... ou"
+
+msgid "Preview"
+msgstr "Prévia"
+
+msgid "Remove"
+msgstr "Remover"
+
+msgid "Drag & drop"
+msgstr "Arraste e solte"
+
+msgid "Add another file"
+msgstr "Adicionar outro arquivo"
+
+msgid "select a file"
+msgstr "escolha um arquivo"
+
+msgid "Emoji"
+msgstr "Emoji"
+
+msgid "Search emoji..."
+msgstr "Buscar emoji..."
+
+msgid "Save Idea"
+msgstr "Salvar ideia"
+
+msgid "Tag name..."
+msgstr "Nome da etiqueta..."
+
+msgid "Publish"
+msgstr "Publicar"
+
+msgid "Social Inbox"
+msgstr "Caixa de entrada"
+
+msgid "Notifications"
+msgstr "Notificações"
+
+msgid "Analytics"
+msgstr "Resultados"
+
+msgid "Intelligence"
+msgstr "Inteligência"
+
+msgid "Channels"
+msgstr "Contas"
+
+msgid "Connect a channel"
+msgstr "Conectar uma conta"
+
+#, python-format
+msgid "%(n)s upcoming post"
+msgid_plural "%(n)s upcoming posts"
+msgstr[0] "%(n)s post agendado"
+msgstr[1] "%(n)s posts agendados"
+
+#, python-format
+msgid "Reconnect %(name)s"
+msgstr "Reconectar %(name)s"
+
+msgid "Reconnect"
+msgstr "Reconectar"
+
+msgid "Connect channels"
+msgstr "Conectar contas"
+
+msgid "More channels"
+msgstr "Mais contas"
+
+msgid "My Organization"
+msgstr "Minha organização"
+
+msgid "Collapse sidebar"
+msgstr "Recolher menu"
+
+msgid "Expand sidebar"
+msgstr "Abrir menu"
+
+msgid "Manage Team"
+msgstr "Gerenciar equipe"
+
+msgid "Log out"
+msgstr "Sair"
+
+msgid "Toggle menu"
+msgstr "Abrir ou fechar o menu"
+
+msgid "Select date…"
+msgstr "Escolha a data…"
+
+msgid "Select time…"
+msgstr "Escolha o horário…"
+
+msgid "Security token missing. Please reload the page."
+msgstr "Falta o token de segurança. Recarregue a página."
+
+msgid "Could not save the idea. Please try again."
+msgstr "Não deu para salvar a ideia. Tente de novo."
+
+msgid "Unassigned"
+msgstr "Sem coluna"
+
+msgid "One of the files failed to upload. Please try again."
+msgstr "Um dos arquivos não subiu. Tente de novo."
+
+msgid "selected"
+msgstr "selecionados"
+
+#, python-format
+msgid "%(placeholder)s — all"
+msgstr "%(placeholder)s: todos"
+
+msgid "Account"
+msgstr "Sua conta"
+
+msgid "Preferences"
+msgstr "Preferências"
+
+msgid "Organization"
+msgstr "Organização"
+
+msgid "General"
+msgstr "Geral"
+
+msgid "Workspaces"
+msgstr "Escritórios"
+
+msgid "Team Members"
+msgstr "Membros da equipe"
+
+msgid "API Keys"
+msgstr "Chaves de API"
+
+msgid "All Calendars"
+msgstr "Todos os calendários"
+
+msgid "Media Library"
+msgstr "Biblioteca de mídia"
+
+msgid "Workspace Settings"
+msgstr "Configurações do escritório"
+
+msgid "Social Accounts"
+msgstr "Contas"
+
+msgid "Approvals"
+msgstr "Aprovações"
+
+msgid "Client Portal"
+msgstr "Portal do cliente"
+
+msgid "Enjoying BrightBean?"
+msgstr "Está gostando do BrightBean?"
+
+msgid "It's free for everyone. A short review on Trustpilot helps other teams find us."
+msgstr "É gratuito para todo mundo. Uma avaliação curta no Trustpilot ajuda outras equipes a achar a gente."
+
+msgid "Leave a review"
+msgstr "Deixar avaliação"
+
+msgid "Open on YouTube"
+msgstr "Abrir no YouTube"
+
+msgid "Open YouTube"
+msgstr "Abrir o YouTube"
+
+msgid "Settings management coming soon."
+msgstr "Configurações em breve."
+
+msgid "Control whether posts need to be reviewed before they can be scheduled or published."
+msgstr "Defina se o post precisa de revisão antes de ser agendado ou publicado."
+
+msgid "No approvals"
+msgstr "Sem aprovação"
+
+msgid "Optional approvals"
+msgstr "Aprovação opcional"
+
+msgid "Internal review required"
+msgstr "Revisão da equipe obrigatória"
+
+msgid "Internal review + client approval"
+msgstr "Revisão da equipe + aprovação do cliente"
+
+msgid "Anyone with publishing rights can schedule or publish directly."
+msgstr "Quem pode publicar agenda ou publica direto."
+
+msgid "Creators can choose to submit a post for review, but it's not required."
+msgstr "Quem cria pode mandar o post para revisão, mas não é obrigatório."
+
+msgid "Every post must be approved by a team member with review rights before it can go out."
+msgstr "Todo post precisa ser aprovado por um membro da equipe com permissão de revisão antes de sair."
+
+msgid "Posts go through internal review, then are sent to the client portal for final sign-off."
+msgstr "O post passa pela revisão da equipe e depois vai para o portal do cliente para a aprovação final."
+
+msgid "Reviewers are workspace members with the \"Approve posts\" permission."
+msgstr "Quem revisa são os membros do escritório com a permissão \"Aprovar posts\"."
+
+#, python-format
+msgid "Manage them on the <a href=\"%(members_url)s\" class=\"underline\" style=\"color: var(--text-secondary);\">Members</a> page."
+msgstr "Gerencie na página <a href=\"%(members_url)s\" class=\"underline\" style=\"color: var(--text-secondary);\">Membros</a>."
+
+msgid "No workspaces yet. Create your first workspace to get started."
+msgstr "Nenhum escritório ainda. Crie o primeiro para começar."
+
+msgid "New workspace"
+msgstr "Novo escritório"
+
+msgid "Workspace Name"
+msgstr "Nome do escritório"
+
+msgid "Workspace logo"
+msgstr "Logo do escritório"
+
+msgid "Remove logo"
+msgstr "Remover logo"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "JPEG, PNG, WebP, or GIF. Max 2 MB."
+msgstr "JPEG, PNG, WebP ou GIF. Até 2 MB."
+
+msgid "Upload Logo"
+msgstr "Enviar logo"
+
+msgid "Restore this workspace"
+msgstr "Restaurar este escritório"
+
+msgid "Archive this workspace"
+msgstr "Arquivar este escritório"
+
+msgid "This workspace is currently archived. Restoring it will make it visible in the sidebar and accessible to all members again."
+msgstr "Este escritório está arquivado. Ao restaurar, ele volta ao menu lateral e todos os membros voltam a ter acesso."
+
+msgid "Archiving hides this workspace from the sidebar and prevents new posts. All existing data is preserved and the workspace can be restored at any time."
+msgstr "Arquivar tira este escritório do menu lateral e impede posts novos. Nada é apagado e dá para restaurar quando quiser."
+
+msgid "You cannot archive the last active workspace in the organization. Create another workspace first."
+msgstr "Não dá para arquivar o último escritório ativo da organização. Crie outro antes."
+
+msgid "Restore Workspace"
+msgstr "Restaurar escritório"
+
+msgid "Archive Workspace"
+msgstr "Arquivar escritório"
+
+#, python-format
+msgid "Are you sure you want to archive <strong>%(name)s</strong>? The workspace will be hidden from the sidebar and no new posts can be created. All existing data will be preserved."
+msgstr "Quer mesmo arquivar <strong>%(name)s</strong>? O escritório sai do menu lateral e não aceita posts novos. Nada é apagado."
+
+msgid "Yes, archive this workspace"
+msgstr "Sim, arquivar este escritório"
+
+msgid "Delete this workspace"
+msgstr "Excluir este escritório"
+
+msgid "Permanently delete this workspace and all of its data. This includes all posts, connected social accounts, media assets, and workspace memberships. This action cannot be undone."
+msgstr "Exclui para sempre este escritório e tudo o que há nele, inclusive posts, contas conectadas, mídia e membros. Não dá para desfazer."
+
+msgid "You cannot delete the last active workspace in the organization. Create another workspace first."
+msgstr "Não dá para excluir o último escritório ativo da organização. Crie outro antes."
+
+msgid "Delete Workspace"
+msgstr "Excluir escritório"
+
+#, python-format
+msgid "Are you sure you want to permanently delete <strong>%(name)s</strong>? This action cannot be undone."
+msgstr "Quer mesmo excluir <strong>%(name)s</strong> para sempre? Não dá para desfazer."
+
+msgid "All of the following will be permanently removed:"
+msgstr "Isto tudo será apagado para sempre:"
+
+msgid "All scheduled and published posts"
+msgstr "Todos os posts agendados e publicados"
+
+msgid "Connected social accounts"
+msgstr "Contas conectadas"
+
+msgid "Media assets and files"
+msgstr "Mídia e arquivos"
+
+msgid "Workspace memberships"
+msgstr "Membros do escritório"
+
+msgid "Yes, delete this workspace"
+msgstr "Sim, excluir este escritório"

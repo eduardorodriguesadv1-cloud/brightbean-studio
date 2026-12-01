@@ -8,6 +8,7 @@ from django.core.mail import EmailMultiAlternatives
 from django.db.models import F, Q
 from django.template.loader import render_to_string
 from django.utils import timezone
+from django.utils.translation import gettext as _
 
 from apps.common.mail import EmailNotSentError, send_or_raise, transactional
 from apps.workspaces.models import Workspace
@@ -560,7 +561,7 @@ def _send_invite_email(invitation) -> bool:
         "app_url": app_url,
     }
 
-    subject = f"You've been invited to join {invitation.organization.name} on Brightbean"
+    subject = _("You've been invited to join %(org)s on Brightbean") % {"org": invitation.organization.name}
     text_content = render_to_string("members/email/invite.txt", context)
     html_content = render_to_string("members/email/invite.html", context)
 
